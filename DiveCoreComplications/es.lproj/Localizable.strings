@@ -1,0 +1,27 @@
+/* DiveCore watch complications — minimum wait / surface interval / launcher */
+
+/* 2.2 lane E */
+"widget.min_wait.title" = "ESPERA MÍN.";
+"widget.min_wait.ends_fmt" = "Termina a las %@";
+"widget.min_wait.ended" = "Espera terminada";
+"widget.min_wait.ended_at_fmt" = "Terminó a las %@";
+"widget.min_wait.none" = "Ninguna registrada";
+"widget.min_wait.gallery_name" = "Espera mínima para volar";
+"widget.min_wait.gallery_desc" = "Tiempo restante hasta que termine la espera mínima para volar de tus inmersiones registradas. Esperar más es más conservador.";
+"widget.inline.min_wait" = "Espera mín.";
+"widget.inline.min_wait_ended" = "Espera mín. terminada";
+"widget.inline.min_wait_none" = "Sin espera registrada";
+"widget.si.title" = "INT. SUPERFICIE";
+"widget.si.none" = "Sin inmersiones";
+"widget.si.over_48h" = "Más de 48 h";
+"widget.si.gallery_name" = "Intervalo en superficie";
+"widget.si.gallery_desc" = "Tiempo desde tu última inmersión con botella, con un resumen de esa inmersión.";
+"widget.inline.si" = "Superficie";
+"widget.last_dive" = "Última inmersión";
+"widget.compact.hours_fmt" = "%d h";
+"widget.compact.under_hour" = "<1 h";
+"widget.compact.over_48h" = ">48 h";
+"widget.duration_min_fmt" = "%d min";
+"widget.launcher.gallery_name" = "Abrir DiveCore";
+"widget.launcher.gallery_desc" = "Abre DiveCore desde la esfera, práctico antes de bucear.";
+"widget.launcher.subtitle" = "Ordenador de buceo";

@@ -1,0 +1,6 @@
+/* Watch permission usage descriptions — English override (v5 r 2026-05-29) */
+"NSHealthShareUsageDescription" = "Dostęp do danych Zdrowia jest wymagany do rejestrowania tętna i głębokości podczas nurkowań.";
+"NSHealthUpdateUsageDescription" = "Wymagane do zapisywania danych treningu nurkowego w aplikacji Zdrowie.";
+"NSLocationWhenInUseUsageDescription" = "Dostęp do lokalizacji i czujników jest wymagany do rejestrowania miejsc wejścia/wyjścia z wody oraz wyświetlania kursu kompasu.";
+"NSMotionUsageDescription" = "Dostęp do akcelerometru i żyroskopu jest wymagany do szacowania trasy podwodnej.";
+"CMWaterSubmersionUsageDescription" = "Dostęp do czujnika podwodnego jest wymagany do automatycznego wykrywania zanurzenia oraz danych głębokości/temperatury.";

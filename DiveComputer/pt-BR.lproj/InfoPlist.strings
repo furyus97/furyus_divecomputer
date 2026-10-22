@@ -1,0 +1,5 @@
+/* iPhone permission usage descriptions — Brazilian Portuguese */
+"NSLocationWhenInUseUsageDescription" = "Usado para identificar seus pontos de mergulho com nomes de locais próximos.";
+"NSPhotoLibraryAddUsageDescription" = "O acesso é necessário para salvar fotos subaquáticas aprimoradas na sua biblioteca de Fotos.";
+/* v1.2 (2026-06 audit fix): was missing → English users saw the Korean base string for the profile-photo picker. */
+"NSPhotoLibraryUsageDescription" = "O acesso é necessário para escolher uma foto de perfil na sua biblioteca de fotos.";

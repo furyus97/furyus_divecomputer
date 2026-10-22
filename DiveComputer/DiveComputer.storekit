@@ -1,0 +1,158 @@
+{
+  "identifier" : "DIVECORE-STOREKIT-CONFIG",
+  "nonRenewingSubscriptions" : [
+    {
+      "displayPrice" : "2.99",
+      "familyShareable" : false,
+      "internalID" : "1A2B3C4D",
+      "localizations" : [
+        {
+          "description" : "24-hour full access. Does not renew.",
+          "displayName" : "DiveCore Pro (1-Day Pass)",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "24시간 전체 이용, 자동 갱신 없음.",
+          "displayName" : "DiveCore Pro (1일권)",
+          "locale" : "ko"
+        }
+      ],
+      "productID" : "dev.furyus.divecomputer.pro.pass1day",
+      "referenceName" : "DiveCore Pro 1-Day Pass",
+      "type" : "NonRenewingSubscription"
+    }
+  ],
+  "products" : [],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_US",
+    "_storefront" : "USA",
+    "_storeKitErrors" : [
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Load Products"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Purchase"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Verification"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Store Sync"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Subscription Status"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "App Transaction"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Manage Subscriptions Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Refund Request Sheet"
+      },
+      {
+        "current" : null,
+        "enabled" : false,
+        "name" : "Offer Code Redeem Sheet"
+      }
+    ]
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "E1A6BC2D",
+      "localizations" : [
+        {
+          "description" : "Full access to DiveCore professional dive computer features",
+          "displayName" : "DiveCore Pro",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "DiveCore 프로 다이빙 컴퓨터 전체 기능 이용",
+          "displayName" : "DiveCore Pro",
+          "locale" : "ko"
+        }
+      ],
+      "name" : "DiveCore Pro Subscription",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "29.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "F4A2D1B7",
+          "introductoryOffer" : {
+            "internalID" : "A8C9E3F2",
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P1W"
+          },
+          "localizations" : [
+            {
+              "description" : "Full access to the pro dive computer.",
+              "displayName" : "DiveCore Pro (Yearly)",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "프로 다이브 컴퓨터 전체 기능 이용.",
+              "displayName" : "DiveCore Pro (연간)",
+              "locale" : "ko"
+            }
+          ],
+          "productID" : "dev.furyus.divecomputer.pro.annual",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "DiveCore Pro Yearly",
+          "subscriptionGroupID" : "E1A6BC2D",
+          "type" : "RecurringSubscription"
+        },
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "4.99",
+          "familyShareable" : false,
+          "groupNumber" : 2,
+          "internalID" : "B7C8D9E0",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Full pro access, billed monthly.",
+              "displayName" : "DiveCore Pro (Monthly)",
+              "locale" : "en_US"
+            },
+            {
+              "description" : "전체 기능 이용, 매월 자동 갱신.",
+              "displayName" : "DiveCore Pro (월간)",
+              "locale" : "ko"
+            }
+          ],
+          "productID" : "dev.furyus.divecomputer.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "DiveCore Pro Monthly",
+          "subscriptionGroupID" : "E1A6BC2D",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}

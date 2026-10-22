@@ -1,0 +1,27 @@
+/* DiveCore watch complications — minimum wait / surface interval / launcher */
+
+/* 2.2 lane E */
+"widget.min_wait.title" = "ATTENTE MIN.";
+"widget.min_wait.ends_fmt" = "Fin à %@";
+"widget.min_wait.ended" = "Attente min. écoulée";
+"widget.min_wait.ended_at_fmt" = "Terminée à %@";
+"widget.min_wait.none" = "Aucune enregistrée";
+"widget.min_wait.gallery_name" = "Attente min. avant vol";
+"widget.min_wait.gallery_desc" = "Temps restant avant la fin de l'attente minimale avant vol de vos plongées enregistrées. Attendre plus longtemps est plus conservateur.";
+"widget.inline.min_wait" = "Attente min.";
+"widget.inline.min_wait_ended" = "Attente min. écoulée";
+"widget.inline.min_wait_none" = "Aucune attente notée";
+"widget.si.title" = "INTERV. SURFACE";
+"widget.si.none" = "Aucune plongée";
+"widget.si.over_48h" = "Plus de 48 h";
+"widget.si.gallery_name" = "Intervalle de surface";
+"widget.si.gallery_desc" = "Temps écoulé depuis votre dernière plongée en scaphandre, avec un résumé de cette plongée.";
+"widget.inline.si" = "Surface";
+"widget.last_dive" = "Dernière plongée";
+"widget.compact.hours_fmt" = "%d h";
+"widget.compact.under_hour" = "<1 h";
+"widget.compact.over_48h" = ">48 h";
+"widget.duration_min_fmt" = "%d min";
+"widget.launcher.gallery_name" = "Ouvrir DiveCore";
+"widget.launcher.gallery_desc" = "Ouvre DiveCore depuis le cadran — pratique avant une plongée.";
+"widget.launcher.subtitle" = "Ordi de plongée";

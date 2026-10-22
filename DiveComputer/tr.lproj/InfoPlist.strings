@@ -1,0 +1,5 @@
+/* iPhone permission usage descriptions — English override (v5 r 2026-05-29) */
+"NSLocationWhenInUseUsageDescription" = "Dalış noktalarınızı yakındaki yer adlarıyla etiketlemek için kullanılır.";
+"NSPhotoLibraryAddUsageDescription" = "İyileştirilmiş su altı fotoğraflarını Fotoğraflar kitaplığınıza kaydetmek için erişim gereklidir.";
+/* v1.2 (2026-06 audit fix): was missing → English users saw the Korean base string for the profile-photo picker. */
+"NSPhotoLibraryUsageDescription" = "Fotoğraf kitaplığınızdan bir profil fotoğrafı seçmek için erişim gereklidir.";

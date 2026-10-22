@@ -1,0 +1,35 @@
+/* No-Fly Live Activity / Dynamic Island labels — v1.1.4 (2026-06) */
+"TIME REMAINING" = "RESTERENDE TIJD";
+"NO FLY" = "NIET VLIEGEN";
+"ACTIVE" = "ACTIEF";
+"FINAL HOUR" = "LAATSTE UUR";
+"MAX DEPTH" = "MAX. DIEPTE";
+"DURATION" = "DUUR";
+"min" = "min";
+
+/* 2.2 lane E */
+"widget.min_wait.title" = "MIN. WACHTTIJD";
+"widget.min_wait.ends_fmt" = "Eindigt om %@";
+"widget.min_wait.ended" = "Wachttijd voorbij";
+"widget.min_wait.ended_at_fmt" = "Voorbij om %@";
+"widget.min_wait.none" = "Geen vastgelegd";
+"widget.min_wait.gallery_name" = "Min. wachttijd voor vliegen";
+"widget.min_wait.gallery_desc" = "Resterende tijd tot de minimale wachttijd voor vliegen van je vastgelegde duiken voorbij is. Langer wachten is conservatiever.";
+"widget.inline.min_wait" = "Min. wachttijd";
+"widget.inline.min_wait_ended" = "Min. wachttijd voorbij";
+"widget.inline.min_wait_none" = "Geen wachttijd gelogd";
+"widget.si.title" = "OPP.-INTERVAL";
+"widget.si.none" = "Nog geen duik";
+"widget.si.over_48h" = "Meer dan 48 u";
+"widget.si.gallery_name" = "Oppervlakte-interval";
+"widget.si.gallery_desc" = "Tijd sinds je laatste scubaduik, met een samenvatting van die duik.";
+"widget.inline.si" = "Oppervlakte";
+"widget.last_dive" = "Laatste duik";
+"widget.compact.hours_fmt" = "%d u";
+"widget.compact.under_hour" = "<1 u";
+"widget.compact.over_48h" = ">48 u";
+"widget.duration_min_fmt" = "%d min";
+"MIN. WAIT ENDS IN" = "MIN. WACHTTIJD EINDIGT OVER";
+"MIN. WAIT ENDED" = "WACHTTIJD VOORBIJ";
+"MIN. ENDED" = "MIN. VOORBIJ";
+"MIN. WAIT ENDS" = "WACHTEN TOT";

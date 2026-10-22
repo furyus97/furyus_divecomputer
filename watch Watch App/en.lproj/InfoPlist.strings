@@ -1,0 +1,6 @@
+/* Watch permission usage descriptions — English override (v5 r 2026-05-29) */
+"NSHealthShareUsageDescription" = "Access to Health data is required to record heart rate and depth during your dives.";
+"NSHealthUpdateUsageDescription" = "Required to save your dive workout data to the Health app.";
+"NSLocationWhenInUseUsageDescription" = "Location and sensor access is required to log your dive entry/exit locations and display the compass heading.";
+"NSMotionUsageDescription" = "Access to the accelerometer and gyroscope is required to estimate your underwater route.";
+"CMWaterSubmersionUsageDescription" = "Access to the underwater sensor is required for automatic submersion detection and depth/temperature data.";

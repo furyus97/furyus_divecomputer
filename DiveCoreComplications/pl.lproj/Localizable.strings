@@ -1,0 +1,27 @@
+/* DiveCore watch complications — minimum wait / surface interval / launcher */
+
+/* 2.2 lane E */
+"widget.min_wait.title" = "MIN. CZAS";
+"widget.min_wait.ends_fmt" = "Koniec o %@";
+"widget.min_wait.ended" = "Min. czas minął";
+"widget.min_wait.ended_at_fmt" = "Minął o %@";
+"widget.min_wait.none" = "Brak zapisu";
+"widget.min_wait.gallery_name" = "Min. czas przed lotem";
+"widget.min_wait.gallery_desc" = "Czas pozostały do końca minimalnego oczekiwania przed lotem po zapisanych nurkowaniach. Dłuższe oczekiwanie jest bardziej zachowawcze.";
+"widget.inline.min_wait" = "Min. czas";
+"widget.inline.min_wait_ended" = "Min. czas minął";
+"widget.inline.min_wait_none" = "Nie zapisano min. czasu";
+"widget.si.title" = "PRZERWA POW.";
+"widget.si.none" = "Brak nurkowań";
+"widget.si.over_48h" = "Ponad 48 h";
+"widget.si.gallery_name" = "Przerwa powierzchniowa";
+"widget.si.gallery_desc" = "Czas od ostatniego nurkowania z akwalungiem wraz z podsumowaniem tego nurkowania.";
+"widget.inline.si" = "Przerwa";
+"widget.last_dive" = "Ostatnie nurkowanie";
+"widget.compact.hours_fmt" = "%d h";
+"widget.compact.under_hour" = "<1 h";
+"widget.compact.over_48h" = ">48 h";
+"widget.duration_min_fmt" = "%d min";
+"widget.launcher.gallery_name" = "Otwórz DiveCore";
+"widget.launcher.gallery_desc" = "Otwiera DiveCore z tarczy zegarka — przydatne przed nurkowaniem.";
+"widget.launcher.subtitle" = "Komputer nurkowy";

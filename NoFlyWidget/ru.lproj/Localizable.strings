@@ -1,0 +1,35 @@
+/* No-Fly Live Activity / Dynamic Island labels — v1.1.4 (2026-06) */
+"TIME REMAINING" = "ОСТАЛОСЬ ВРЕМЕНИ";
+"NO FLY" = "НЕ ЛЕТАТЬ";
+"ACTIVE" = "АКТИВНО";
+"FINAL HOUR" = "ПОСЛЕДНИЙ ЧАС";
+"MAX DEPTH" = "МАКС. ГЛУБИНА";
+"DURATION" = "ДЛИТЕЛЬНОСТЬ";
+"min" = "мин";
+
+/* 2.2 lane E */
+"widget.min_wait.title" = "МИН. ОЖИДАНИЕ";
+"widget.min_wait.ends_fmt" = "Окончание в %@";
+"widget.min_wait.ended" = "Ожидание истекло";
+"widget.min_wait.ended_at_fmt" = "Истекло в %@";
+"widget.min_wait.none" = "Не записано";
+"widget.min_wait.gallery_name" = "Мин. ожидание перед полётом";
+"widget.min_wait.gallery_desc" = "Сколько осталось до конца минимального ожидания перед полётом после записанных погружений. Ждать дольше консервативнее.";
+"widget.inline.min_wait" = "Мин. ожид.";
+"widget.inline.min_wait_ended" = "Мин. ожид. истекло";
+"widget.inline.min_wait_none" = "Нет записи ожидания";
+"widget.si.title" = "ПОВ. ИНТЕРВАЛ";
+"widget.si.none" = "Нет погружений";
+"widget.si.over_48h" = "Более 48 ч";
+"widget.si.gallery_name" = "Поверхностный интервал";
+"widget.si.gallery_desc" = "Время с последнего погружения с аквалангом и сводка этого погружения.";
+"widget.inline.si" = "Интервал";
+"widget.last_dive" = "Последний дайв";
+"widget.compact.hours_fmt" = "%d ч";
+"widget.compact.under_hour" = "<1 ч";
+"widget.compact.over_48h" = ">48 ч";
+"widget.duration_min_fmt" = "%d мин";
+"MIN. WAIT ENDS IN" = "МИН. ОЖИДАНИЕ ЗАКОНЧИТСЯ ЧЕРЕЗ";
+"MIN. WAIT ENDED" = "ОЖИДАНИЕ ИСТЕКЛО";
+"MIN. ENDED" = "МИН. ИСТЁК";
+"MIN. WAIT ENDS" = "ОЖИДАНИЕ ДО";

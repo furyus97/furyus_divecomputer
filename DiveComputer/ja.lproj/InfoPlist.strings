@@ -1,0 +1,5 @@
+/* iPhone permission usage descriptions — Japanese */
+"NSLocationWhenInUseUsageDescription" = "ダイブサイトに近くの地名を表示するために使用されます。";
+"NSPhotoLibraryAddUsageDescription" = "補正した水中写真を写真ライブラリに保存するためにアクセスが必要です。";
+/* v1.2 (2026-06 audit fix): was missing → English users saw the Korean base string for the profile-photo picker. */
+"NSPhotoLibraryUsageDescription" = "写真ライブラリからプロフィール写真を選択するためにアクセスが必要です。";

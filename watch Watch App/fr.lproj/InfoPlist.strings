@@ -1,0 +1,6 @@
+/* Watch permission usage descriptions — French (v5 r 2026-05-29) */
+"NSHealthShareUsageDescription" = "L'accès aux données de Santé est requis pour enregistrer la fréquence cardiaque et la profondeur pendant vos plongées.";
+"NSHealthUpdateUsageDescription" = "Requis pour enregistrer les données de votre séance de plongée dans l'app Santé.";
+"NSLocationWhenInUseUsageDescription" = "L'accès à la localisation et aux capteurs est requis pour enregistrer vos points d'entrée/sortie de plongée et afficher le cap du compas.";
+"NSMotionUsageDescription" = "L'accès à l'accéléromètre et au gyroscope est requis pour estimer votre trajet sous-marin.";
+"CMWaterSubmersionUsageDescription" = "L'accès au capteur sous-marin est requis pour la détection automatique d'immersion et les données de profondeur/température.";

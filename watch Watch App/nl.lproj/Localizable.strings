@@ -1,0 +1,820 @@
+/*
+  Localizable.strings (English)
+  Watch App — DiveComputer
+*/
+
+// App
+"app.name" = "DiveCore";
+
+// Home
+"home.no_dive_history" = "Geen duikgeschiedenis";
+
+// Tab Bar
+"tab.home" = "Start";
+"tab.logbook" = "Logboek";
+"tab.plan" = "Plan";
+"tab.settings" = "Instellingen";
+
+// Settings
+"settings.title" = "Instellingen";
+"settings.dive_mode" = "Duikmodus";
+"settings.algorithm" = "Algoritme";
+"settings.gas" = "Gas";
+"settings.water_type" = "Watertype";
+"water_type.saltwater" = "Zee";
+"water_type.freshwater" = "Zwembad / zoet";
+"settings.units" = "Eenheden";
+"settings.alarms" = "Alarmen";
+"settings.depth_unit" = "Diepte";
+"settings.temp_unit" = "Temperatuur";
+"settings.pressure_unit" = "Druk";
+"settings.target_time" = "Doeltijd";
+"settings.target_depth" = "Doeldiepte";
+"settings.min_temp" = "Min. temp.";
+"settings.restart_onboarding" = "Configuratie opnieuw";
+"settings.reset_defaults" = "Standaardwaarden herstellen";
+"settings.alarm_settings" = "Alarminstellingen";
+"settings.target_dive_time" = "Doelduiktijd";
+"settings.min_temp_alert" = "Min. temp.-melding";
+
+// Dive Modes
+"dive_mode.scuba" = "Scuba";
+"dive_mode.freedive" = "Freediven";
+"freedive.discipline.depth" = "Diepte";
+"freedive.profile.pending" = "Opnemen…";
+"freedive.metric.session" = "Sessie";
+"freedive.metric.lowest_hr" = "Laagste hartslag";
+"freedive.metric.hold" = "Houdtijd";
+"freedive.metric.pace" = "Tempo";
+"freedive.metric.distance" = "Afstand";
+"freedive.discipline.static" = "Statisch (STA)";
+"freedive.discipline.dynamic" = "Dynamisch (DYN)";
+
+// Freedive in-dive screen (FreediveMainScreen)
+"freedive.status.diving" = "Duik %d";
+"freedive.status.surface" = "Oppervlak";
+"freedive.status.static" = "Statisch STA";
+"freedive.status.dynamic" = "Dynamisch DYN";
+"freedive.ready.hint" = "Daal af om de duik te starten";
+"freedive.rest.enough" = "Rust OK";
+"freedive.rest.surface" = "Oppervlakterust";
+"freedive.rest.elapsed" = "Rust verstreken";
+"freedive.rest.recommend" = "%@ over / aanb. %@";
+"freedive.control.resting" = "Rust";
+"freedive.control.rest_ok" = "Rust OK";
+"freedive.control.rest_left" = "Resterende rust";
+"freedive.control.rest_time" = "Rusttijd";
+"freedive.control.last_dive" = "Laatste duik";
+"freedive.control.water_lock" = "VERGRENDELD";
+"freedive.stat.last_dive" = "Laatste duik";
+"freedive.stat.dives" = "Voltooid";
+"freedive.stat.max" = "Max.";
+"freedive.stat.last" = "Laatste";
+"freedive.stat.reps" = "Reps";
+"freedive.stat.best" = "Beste";
+"freedive.stat.longest" = "Langste";
+"freedive.col.depth" = "Diepte";
+"freedive.col.distance" = "Afstand";
+"freedive.col.target" = "Doel";
+"freedive.strip.limit" = "Limiet";
+"freedive.ascent.label" = "Opstijgen";
+"a11y.freedive_ascent_rate" = "Stijgsnelheid";
+"freedive.alert.target" = "Doel bereikt";
+"freedive.alert.timelimit" = "Duiktijdlimiet";
+"freedive.alert.blackout" = "Snelle stijging gedetecteerd";
+"freedive.alert.si_short" = "Oppervlakte-interval kort";
+"disclaimer.point5_title" = "Freediven heeft eigen risico's";
+"disclaimer.point5_desc" = "Freeduik nooit alleen. Een blackout kan tijdens het opstijgen zonder waarschuwing optreden en deze app kan dat niet detecteren. In freedive-modus zijn decompressie-, NDL- en gasalarmen uitgeschakeld. Duik alleen onder direct, getraind toezicht.";
+"disclaimer.accept" = "Ik begrijp het en ga akkoord";
+"freedive.waterlock.crown" = "KROON";
+"freedive.waterlock.end_hint" = "Houd kroon ingedrukt: stop";
+"freedive.alert.still_in_water" = "Nog in het water — sessie loopt";
+"freedive.alert.residual_n2" = "Rest-N₂ — recente duik";
+"freedive.alert.end_surface" = "Kom boven om de sessie te beëindigen";
+"freedive.discipline.title" = "Freedive-discipline";
+"freedive.set.header" = "Doelen & alarmen";
+"freedive.set.target_depth" = "Doeldiepte";
+"freedive.set.max_time" = "Max. duiktijd";
+"freedive.set.si_min" = "Min. oppervlakte-interval";
+"freedive.set.si_multiplier" = "Rustfactor";
+"freedive.set.edit_on_phone" = "Waarden bewerk je op de iPhone";
+"freedive.set.sta_target" = "Doel-holdtijd";
+"freedive.set.dyn_target" = "Doelafstand";
+"freedive.set.alarm_target" = "Melding bij bereiken doel";
+"freedive.set.alarm_blackout" = "Stijgingswaarschuwing";
+"freedive.set.alarm_si" = "Waarschuwing korte rust";
+"freedive.sta.label" = "Adempauzetijd";
+"freedive.dyn.label" = "Horizontale duiktijd";
+"freedive.tap.start" = "Tik om te starten";
+"freedive.tap.stop" = "Tik om te stoppen";
+"freedive.tap.restart" = "Tik om opnieuw te starten";
+"freedive.end_session" = "Sessie beëindigen";
+"freedive.end_prompt.continue" = "Doorgaan";
+"freedive.end_prompt.press_again" = "Druk nogmaals om te stoppen";
+"freedive.end_prompt.title" = "Sessie beëindigen?";
+
+// Freedive Sub-Modes
+
+// Static Apnea (STA)
+"sta.header" = "STATISCH";
+"sta.ready" = "GEREED";
+"sta.hold_number" = "HOLD #%d";
+"sta.breathe" = "ADEM";
+"sta.recovery" = "HERSTEL";
+"sta.best" = "BESTE";
+"sta.total" = "TOTAAL";
+"sta.reps" = "REPS";
+"sta.last" = "LAATSTE";
+"sta.stop" = "STOP";
+"sta.start" = "START";
+"sta.next_rep" = "VOLGENDE REP";
+"sta.end_session" = "SESSIE BEËINDIGEN";
+"sta.tap_to_start" = "Tik op START om te beginnen";
+
+// Dynamic Apnea (DYN)
+"dyn.header" = "DYNAMISCH";
+"dyn.distance" = "AFSTAND";
+"dyn.total_format" = "TOTAAL %dm";
+"dyn.recovery" = "HERSTEL";
+"dyn.time" = "TIJD";
+"dyn.pool" = "ZWEMBAD";
+"dyn.best" = "BESTE";
+"dyn.start" = "START";
+"dyn.lap" = "BAAN";
+"dyn.lap_count" = "BAAN %d";
+"dyn.rep_count" = "REP %d";
+"dyn.stop" = "STOP";
+"dyn.last" = "LAATSTE";
+"dyn.last_time" = "LAATSTE TIJD";
+"dyn.next_rep" = "VOLGENDE REP";
+"dyn.end" = "EINDE";
+
+// Onboarding — Welcome
+"onboarding.welcome" = "Welkom";
+"onboarding.tap_to_start" = "Start";
+"onboarding.tap_screen" = "Tik op het scherm om te beginnen";
+
+// Onboarding — Mode Selection
+"onboarding.dive_mode" = "Duikmodus";
+"onboarding.scuba_diving" = "Scubaduiken";
+"onboarding.scuba_desc" = "Decompressie · Gasschatting";
+"onboarding.freedive_desc" = "Diepte · STA · DYN";
+"onboarding.select_mode" = "Selecteer een modus";
+"onboarding.select_or_swipe" = "Selecteer of veeg";
+
+// Onboarding — Gas Settings
+"onboarding.gas_settings" = "Gasinstellingen";
+"onboarding.gas_type" = "Gastype";
+"onboarding.normal_air" = "Normale lucht";
+"onboarding.air_desc" = "Standaard luchtmengsel.\nGeschikt voor recreatief duiken.";
+"onboarding.nitrox_desc" = "Zuurstofverrijkte lucht.\nBlijf binnen de MOD hieronder.";
+"onboarding.confirm_settings" = "Bevestig instellingen";
+// v1.2 (2026-06 UX): 가스(TankSetup) 페이지는 탭 진행 제거 — 스와이프 전용 문구로 정정
+"onboarding.tap_or_swipe" = "Veeg omhoog";
+"onboarding.no_gas_needed" = "Gasinstellingen zijn niet vereist";
+
+// Onboarding — Ready
+"onboarding.ready" = "Gereed!";
+"onboarding.ready_desc" = "Je duikcomputer is klaar.\nDruk op start om te beginnen.";
+"onboarding.start" = "Start";
+
+// Gas Selection
+"gas.type" = "Gastype";
+"gas.title" = "Gas";
+"gas.air" = "Lucht";
+"gas.nitrox" = "Nitrox";
+"gas.normal_air" = "Normale lucht";
+"gas.current_gas" = "Huidig gas";
+"gas.selection_title" = "Gasselectie";
+
+// Logbook
+"logbook.title" = "Logboek";
+"logbook.no_records" = "Geen duikregistraties";
+"logbook.start_first" = "Begin je eerste duik!";
+"logbook.dive_number" = "Duik #%d";
+"logbook.max_depth" = "Max. diepte";
+"logbook.avg_depth" = "Gem. diepte";
+"logbook.dive_time" = "Duiktijd";
+"logbook.water_temp" = "Watertemp.";
+"logbook.note" = "Notities";
+"logbook.min_format" = "%dmin";
+"label.ready" = "GEREED";
+"common.start" = "Start";
+"waterlock.title" = "Waterblokkering";
+"waterlock.unlock" = "Houd de Digital Crown ingedrukt\nom te ontgrendelen";
+"alarm.chip.target_depth" = "Doeldiepte";
+"alarm.chip.target_time" = "Doeltijd";
+"alarm.chip.low_temp" = "Lage temp.";
+"alarm.chip.depth_limit" = "Dieptelimiet";
+
+// Temperature Settings
+"temp.current" = "Huidige temp.";
+"temp.source" = "Bron";
+"temp.info" = "Temperatuurinfo";
+"temp.manual_toggle" = "Gebruik handmatige invoer";
+"temp.manual_value" = "Temp.: %d°C";
+"temp.manual_settings" = "Handmatige instellingen";
+"temp.manual_desc" = "Handmatige invoer gebruikt een vaste temperatuur.";
+"temp.surface_value" = "Oppervlaktetemp.: %d°C";
+"temp.auto_calibration" = "Kalibratie autoschatting";
+"temp.calibration_desc" = "Het kalibreren van de oppervlaktetemperatuur verbetert de op diepte gebaseerde autoschatting.";
+"temp.settings_title" = "Temperatuurinstellingen";
+"temp.done" = "Gereed";
+
+// Home View
+"home.total_dive_time" = "Totale duiktijd (scuba)";
+"home.total_dives" = "Totaal\nduiken";
+"home.activity_map" = "Activiteitenkaart";
+"home.cumulative_depth" = "Cumulatieve diepte";
+"home.view_all_data" = "Toon alle gegevens";
+"home.start_dive" = "Start duik";
+"home.sync_watch" = "Synchroniseer met Watch";
+
+// Units
+"unit.min" = "min";
+"unit.min_suffix" = "min";
+"unit.meter" = "m";
+"unit.meters" = "m";
+"unit.feet" = "voet";
+"unit.celsius" = "°C";
+"unit.fahrenheit" = "°F";
+"unit.bar" = "bar";
+"unit.psi" = "psi";
+"unit.liter" = "L";
+"unit.liters" = "L";
+"unit.cubic_feet" = "kubieke voet";
+"unit.hour" = "u";
+"unit.minute" = "min";
+"unit.second" = "s";
+
+// Dive Log
+"log.dive_detail" = "Duikdetails";
+"log.dive_profile" = "Duikprofiel";
+"log.details" = "Details";
+"log.max_depth" = "Max. diepte";
+"log.avg_depth" = "Gem. diepte";
+"log.duration" = "Duur";
+"log.temp" = "Temp.";
+"log.no_depth_data" = "Geen dieptegegevens";
+"log.depth_on_iphone" = "Profiel bewaard op iPhone";
+"log.avg_hr" = "Gem. HR";
+"log.max_hr" = "Max. HR";
+"log.max_ascent" = "Max. opstijging";
+"log.dive_time" = "Duiktijd";
+"log.avg_sac" = "Gem. SAC";
+"log.gas_usage" = "Gasverbruik";
+"log.start_pressure" = "Begindruk";
+"log.end_pressure" = "Einddruk";
+"log.usage" = "Verbruik";
+"log.tank_type" = "Flestype";
+"log.tank_volume" = "Flesvolume";
+"log.dive_number" = "Duik #";
+"log.time" = "Tijd";
+"log.start_time" = "Starttijd";
+
+// Conservative Settings
+"conservative.algorithm_factor" = "Algoritmefactor";
+"conservative.ppo2_dive" = "PPO₂ duik";
+"conservative.aggressive" = "Agressief";
+"conservative.moderate" = "Gematigd";
+"conservative.safe" = "Conservatief";
+"conservative.conservative" = "Conservatief";
+"conservative.standard" = "Standaard";
+"conservative.conservative_desc" = "Meest conservatief. Aanbevolen voor beginners.";
+"conservative.standard_desc" = "Gebalanceerd conservatisme voor recreatief duiken.";
+"conservative.aggressive_desc" = "Minst conservatief. Alleen voor ervaren duikers.";
+
+// Alarm Settings
+"alarm.target_dive_time" = "Doelduiktijd";
+"alarm.target_depth" = "Doeldiepte";
+"alarm.deco_time_remaining" = "Resterende decotijd";
+"alarm.min_temperature" = "Min. temperatuur";
+
+// General Settings
+"general.depth" = "Diepte";
+"general.weight" = "Gewicht";
+"general.temperature" = "Temperatuur";
+"general.pressure" = "Druk";
+"general.volume" = "Volume";
+"general.reset_defaults" = "Standaardwaarden herstellen";
+
+// Buttons
+"button.ok" = "OK";
+"button.cancel" = "Annuleer";
+"button.save" = "Bewaar";
+"button.delete" = "Verwijder";
+"button.done" = "Gereed";
+"button.apply" = "Toepassen";
+"button.reset" = "Herstel";
+
+// AI Analysis — Scuba Summary
+"analysis.summary.excellent" = "Een zeer stabiele en goed beheerde duik.";
+"analysis.summary.good" = "Een over het algemeen goede duik.";
+"analysis.summary.caution" = "Sommige delen van deze duik vereisten voorzichtigheid.";
+"analysis.summary.warning" = "In meerdere delen zijn risicosignalen gedetecteerd.";
+
+// AI Analysis — Stress Triggers
+"analysis.stress.hr_spike" = "Er werd een hartslagpiek waargenomen in de zone van %dm.";
+"analysis.stress.rapid_ascent" = "Er waren delen waar de aanbevolen stijgsnelheid werd overschreden.";
+"analysis.stress.cold_exposure" = "Stress door blootstelling aan koud water is gedetecteerd.";
+"analysis.stress.ndl_approach" = "Er waren delen die de nuldecompressielimiet naderden.";
+"analysis.stress.depth_oscillation" = "Aanzienlijke diepteschommeling is gedetecteerd.";
+
+// AI Analysis — SAC Comparison
+"analysis.sac.high" = "Je verbruikte %d%% meer lucht dan je gemiddelde.";
+"analysis.sac.low" = "Je verbruikte %d%% minder lucht dan je gemiddelde.";
+
+// AI Analysis — Scuba Recommendations
+"analysis.rec.rapid_ascent" = "Oefen het aanhouden van een stijgsnelheid onder 9 m/min.";
+"analysis.rec.hr_spike" = "Oefen gecontroleerde ademhaling tijdens stressvolle delen.";
+"analysis.rec.ndl_approach" = "Begin met opstijgen terwijl er nog voldoende NDL over is.";
+"analysis.rec.cold_exposure" = "Blootstelling aan koud water is gedetecteerd. Zorg voor goede thermische bescherming.";
+"analysis.rec.depth_oscillation" = "Diepteschommeling is gedetecteerd. Oefen met het aanhouden van een constante diepte.";
+"analysis.rec.high_sac" = "Je luchtverbruik was hoger dan gebruikelijk. Oefen rustigere bewegingen onder water.";
+"analysis.rec.excellent" = "Uitstekende duik. Houd je huidige patroon vast.";
+"analysis.rec.rest_2h" = "Een oppervlakte-interval van minimaal 2 uur wordt aanbevolen vóór de volgende duik.";
+"analysis.rec.rest_1h" = "Een oppervlakte-interval van minimaal 1 uur wordt aanbevolen vóór de volgende duik.";
+
+// AI Analysis — Empty Reports
+"analysis.empty.summary" = "Niet genoeg gegevens voor analyse.";
+"analysis.empty.recommendation" = "Analyse wordt beschikbaar zodra er duikgegevens zijn verzameld.";
+
+// AI Analysis — Freedive Summary
+
+// AI Analysis — Freedive Recommendations
+
+// AI Analysis — Freedive Empty Reports
+
+// Watch Auth Gate
+"watch.auth_gate.title" = "iPhone-configuratie vereist";
+"watch.auth_gate.signin" = "Inloggen met Apple";
+"watch.auth_gate.subscription" = "Pro-abonnement";
+"watch.auth_gate.done" = "Gereed";
+"watch.auth_gate.required" = "Log in op iPhone";
+"watch.auth_gate.active" = "Actief";
+"watch.auth_gate.needed" = "Abonnement vereist";
+"watch.auth_gate.instruction" = "Log in en abonneer je\nin de DiveCore-app op de iPhone.";
+"watch.auth_gate.signin_instruction" = "Log in met Apple\nin de DiveCore-app op de iPhone.\nAl gedaan? Open DiveCore\néén keer op de iPhone om te synchroniseren.";
+"watch.auth_gate.phone_connected" = "iPhone verbonden";
+"watch.auth_gate.phone_disconnected" = "iPhone niet verbonden";
+
+// Display Customization — Layout Styles
+"display.layout.gauge" = "Meter";
+"display.layout.minimal" = "Minimaal";
+"display.layout.technical" = "Technisch";
+
+// Display Customization — Color Themes
+"display.theme.classic_dark" = "Klassiek donker";
+"display.theme.ocean_blue" = "Oceaanblauw";
+"display.theme.garmin" = "Garmin";
+"display.theme.mk3i" = "Shearwater";
+"display.theme.high_contrast" = "Hoog contrast";
+
+// Display Customization — Data Fields
+"display.field.depth" = "Diepte";
+"display.field.max_depth" = "Max. diepte";
+"display.field.avg_depth" = "Gem. diepte";
+"display.field.ndl" = "NDL";
+"display.field.dive_time" = "Duiktijd";
+"display.field.water_temp" = "Watertemp.";
+"display.field.ascent_rate" = "Stijgsnelheid";
+"display.field.heart_rate" = "Hartslag";
+"display.field.tissue_load" = "Weefselbelasting";
+"display.field.safety_stop" = "Veiligheidsstop";
+"display.field.gf" = "GF";
+"display.field.dive_count" = "Aantal duiken";
+"display.field.surface_interval" = "Oppervlakte-interval";
+
+// Disclaimer
+"disclaimer.not_certified" = "Deze app vervangt geen gecertificeerde duikcomputer. Gebruik alleen voor recreatieve duikondersteuning en logboekregistratie.";
+
+// Display Customization — Alert Styles
+"display.alert.vibration" = "Alleen trillen";
+"display.alert.color_flash" = "Kleurflits";
+"display.alert.text_banner" = "Tekstbanner";
+"display.alert.all" = "Alles";
+
+// v3.3/v3.4 — Common Actions
+"common.ok" = "OK";
+"common.cancel" = "Annuleer";
+"common.close" = "Sluiten";
+"common.i_understand" = "Ik begrijp het";
+"common.reset" = "Herstel";
+
+// v3.3/v3.4 — Dive Flow
+"dive.end_confirmation" = "DUIK BEËINDIGEN?";
+"dive.end_button" = "BEËINDIG DUIK";
+"dive.continue_button" = "DUIK VOORTZETTEN";
+
+// v3.3/v3.4 — Deco Violation
+"deco.violation.body" = "Oppervlak bereikt zonder\nvoltooien van decompressiestops";
+"deco.violation.lockout" = "24-uur duikvergrendeling";
+"deco.violation.advisory" = "Rust voldoende uit voor je volgende duik";
+
+// v3.3/v3.4 — Alarm Banner
+"alarm.tap_to_ack" = "TIK";
+"alarm.ppo2_high" = "PPO₂ HOOG";
+"alarm.ppo2_danger" = "PPO₂ HOOG · PPO₂ VERLAGEN INDIEN VEILIG";
+"alarm.safety_stop_fmt" = "VEILIGHEIDSSTOP %d:%02d";
+"alarm.safety_stop_return_fmt" = "TERUG NAAR %@ %d:%02d";
+"alarm.safety_stop_complete" = "VEILIGHEIDSSTOP VOLTOOID";
+
+// v3.3/v3.4 — Battery Warnings
+"battery.critical_warning" = "BEËINDIG DUIK — BATTERIJ %d%%";
+"battery.low_warning" = "LAGE BATTERIJ %d%%";
+"battery.caution_warning" = "BATTERIJ %d%%";
+
+// v3.3/v3.4 — Alert Dialogs
+"alert.ppo2_toxicity.title" = "⚠️ Risico op zuurstofvergiftiging";
+"alert.ppo2_dive.body" = "PPO₂ 1.50+ ligt boven de recreatieve limieten.\nZuurstofvergiftiging kan onder water een CNS-aanval veroorzaken.\nAlleen voor ervaren technische duikers.";
+"alert.ppo2_deco.title" = "⚠️ Hoge deco-PPO₂";
+"alert.ppo2_deco.body" = "PPO₂ 1.60 tijdens decostops is agressief.\nVerhoogd risico op CNS-zuurstofvergiftiging.\nZorg dat je deco-training hebt.";
+"alert.reset_defaults.title" = "Standaardwaarden herstellen?";
+"alert.reset_defaults.body" = "Alle instellingen worden teruggezet naar de standaardwaarden:\n• Fles: Lucht 21%, 12L, 200bar\n• GF 40/80\n• PPO₂ 1.40 / 1.60\n\nDit kan niet ongedaan worden gemaakt.";
+"common.restart" = "Herstart";
+"alert.restart_onboarding.title" = "Onboarding opnieuw starten?";
+"alert.restart_onboarding.body" = "De onboardingschermen worden opnieuw getoond. Na voltooiing keer je terug naar het hoofdscherm.";
+
+/* v1.2 (2026-06 실사용 잔여) — Retention cleanup (synced detail data) */
+"settings.storage" = "Opslag";
+"settings.cleanup_synced" = "Gesynchroniseerde detailgegevens opschonen";
+"settings.cleanup_synced.desc" = "Verwijdert route-/dieptedetailgegevens van duiken die al naar de iPhone zijn verzonden en ouder zijn dan 6 maanden. Hartslaggegevens en duiksamenvattingen blijven altijd behouden.";
+"common.clean_up" = "Opschonen";
+"alert.cleanup_synced.title" = "Detailgegevens opschonen?";
+"alert.cleanup_synced.body" = "Detailgegevens (route/diepte) van %d duik(en) ouder dan 6 maanden en al naar de iPhone verzonden, worden van de watch verwijderd — ongeveer %.1f MB vrijgemaakt.\nSamenvattingen, hartslaggegevens en de logboeken zelf blijven behouden. Detailgegevens blijven in de iPhone-app.";
+"alert.cleanup_synced.done.title" = "Opschonen voltooid";
+"alert.cleanup_synced.done.body" = "%d duik(en) opgeschoond — ongeveer %.1f MB vrijgemaakt.";
+"alert.cleanup_synced.failed.body" = "Opschonen kon niet worden bewaard. Er zijn geen gegevens gewijzigd. Probeer het opnieuw.";
+"alert.cleanup_synced.none.title" = "Niets om op te schonen";
+"alert.cleanup_synced.none.body" = "Er komen nog geen duiken in aanmerking. Alleen route-/dieptedetailgegevens van duiken die naar de iPhone zijn verzonden en ouder zijn dan 6 maanden kunnen worden opgeschoond.";
+
+// v3.3/v3.4 — Settings Warnings
+"settings.ppo2.dive_warning" = "⚠️ Risico op zuurstofvergiftiging — alleen voor ervaren duikers";
+
+// Accessibility — VoiceOver labels
+"a11y.current_depth" = "Huidige diepte";
+"a11y.max_depth" = "Maximale diepte";
+"a11y.dive_time" = "Duiktijd";
+"a11y.ndl" = "Nuldecompressielimiet";
+"a11y.ascent_rate" = "Stijgsnelheid";
+"a11y.ascending" = "stijgend";
+"a11y.descending" = "dalend";
+"a11y.water_temp" = "Watertemperatuur";
+"a11y.heart_rate" = "Hartslag";
+"a11y.open_circuit_mode" = "Open Circuit-duikmodus";
+"a11y.start_dive" = "Start duik";
+"a11y.start_dive_hint" = "Opent de duikcomputer";
+"a11y.logbook" = "Duiklogboek";
+"a11y.logbook_hint" = "Bekijk eerdere duiken";
+"a11y.settings" = "Instellingen";
+"a11y.alarm_banner" = "Alarm: %@. Dubbeltik om te bevestigen.";
+"a11y.battery_warning" = "Batterijwaarschuwing: %d procent";
+"a11y.unlimited" = "Onbeperkt";
+"a11y.meters_per_minute" = "%@ meter per minuut";
+"a11y.minutes_value" = "%d minuten";
+"a11y.signin_required" = "Inloggen vereist. Voltooi het inloggen met Apple op de iPhone.";
+"a11y.phone_connected" = "iPhone verbonden";
+"a11y.phone_disconnected" = "iPhone niet verbonden";
+"a11y.freedive_timer" = "Freedive-timer";
+"a11y.freedive_timer_running" = "Loopt";
+"a11y.freedive_timer_stopped" = "Gestopt";
+"a11y.freedive_timer_hint" = "Dubbeltik om te starten";
+"a11y.freedive_end" = "Sessie beëindigen";
+"a11y.freedive_end_hint" = "Bewaart de sessie en keert terug naar het menu";
+"a11y.freedive_cancel_hint" = "Annuleert de sessie en keert terug naar het menu";
+
+/* Logbook (v3.4) */
+"logbook.empty.title" = "Geen duiklogboeken";
+"logbook.empty.body" = "Begin je eerste duik\nom je logboek vast te leggen";
+"logbook.start_dive_button" = "START DUIK";
+"logbook.unsaved.title" = "%d duik(en) niet bewaard";
+"logbook.unsaved.body" = "Wordt opnieuw geprobeerd zodra opslag beschikbaar is";
+"logbook.unsaved.retry_now" = "Tik om nu opnieuw te proberen";
+/* v1.1.2 (2026-06): 워치 로그북 단건 삭제 확인 */
+"logbook.delete.confirm_title" = "Dit duiklogboek verwijderen?";
+"logbook.delete.failed_title" = "Verwijderen mislukt";
+"logbook.delete.failed_body" = "Het logboek staat nog op dit horloge. Controleer de opslag en probeer het opnieuw.";
+
+/* v1.2 (2026-06 실사용 잔여): SwiftData 스토어 격리 1회 고지 */
+"logbook.quarantine.notice" = "Eerdere logboeken gearchiveerd — er bestaat mogelijk een back-up op je iPhone";
+
+/* Ready Mode water type indicator (v4.0.3) */
+"ready.water_sea" = "ZEE";
+"ready.water_fresh" = "ZOET";
+
+/* Auth Gate retry (v3.4) */
+"authgate.retry_button" = "Verbinding opnieuw proberen";
+
+/* v4.0.8 (audit fixes U2/U4/U5/U6/U7/U8/M9) */
+"label.depth" = "DIEPTE";
+"label.ndl" = "NDL";
+"compass.unavailable" = "Kompas niet beschikbaar";
+"compass.permission_needed" = "Locatietoegang nodig";
+"label.ascent_rate" = "STIJGSNELHEID";
+"label.breathing_gas" = "ADEMGAS";
+"label.compass" = "KOMPAS";
+"label.lockout" = "VERGRENDELING";
+"label.deco_violation" = "DECO-OVERTREDING";
+"label.dive_blocked" = "Duik geblokkeerd";
+"label.depth_profile" = "DIEPTEPROFIEL";
+"label.ppo2_dive" = "PPO₂ duik";
+"label.ppo2_deco" = "PPO₂ deco";
+"label.ndl_warning" = "LAGE NDL";
+"label.ndl_critical" = "GEVAAR";
+
+/* v5 p (2026-05-28): V5 design labels */
+"label.tts" = "TTS";
+"label.stop_at" = "STOP OP";
+"label.max" = "MAX";
+"label.temp" = "TEMP";
+"label.gas" = "GAS";
+"label.safety_stop" = "VEILIGHEIDSSTOP";
+"label.deco_stop" = "DECOSTOP";
+"label.bearing" = "KOERS";
+"label.tank" = "FLES";
+"label.surface" = "OPPERVLAK";
+"label.no_fly_time" = "NIET-VLIEGEN-TIJD";
+"label.desat" = "DESAT";
+"ready.action_button_hint" = "Actieknop → Duik";
+"ready.crown_unlock_hint" = "Houd de Digital Crown ingedrukt: ontgrendelen en Gereed verlaten";
+"recovery.no_sensor_title" = "GEEN DIEPTESENSOR";
+"recovery.no_sensor_ascend" = "Schakel over op je back-upcomputer en volg die, inclusief stops.";
+"recovery.no_sensor_end_hint" = "Houd de Digital Crown ingedrukt om te ontgrendelen, tik dan om te stoppen.";
+"alarm.safety_stop_incomplete" = "VEILIGHEIDSSTOP ONVOLLEDIG";
+"settings.gf_locked_during_dive" = "GF vergrendeld tijdens duik — geldt voor volgende duik";
+"watch.auth_gate.pro_subscription" = "Pro-abonnement";
+"watch.auth_gate.pro_active" = "Actief";
+"watch.auth_gate.pro_required" = "Vereist (abonneer op iPhone)";
+"watch.auth_gate.pro_expired" = "Verlopen (verleng op iPhone)";
+"watch.action_button_onboarding_required" = "Voltooi eerst de onboarding";
+"watch.action_button_pro_required" = "Pro-abonnement vereist";
+"lockout.long_press_override" = "Houd 5 sec ingedrukt om te negeren (alleen bij vals alarm)";
+
+/* PPO₂ onboarding step (M3) */
+"onboarding.ppo2.title" = "Zuurstoflimieten";
+"onboarding.ppo2.desc" = "Een hogere PPO₂ verkort de toegestane zuurstofblootstelling op diepte. NOAA beveelt 1.40 werk / 1.60 deco-contingentie aan.";
+"onboarding.ppo2.working_default" = "1.40 bar — aanbevolen voor normaal duiken";
+"onboarding.ppo2.deco_default" = "1.60 bar — contingentie voor decompressiegas";
+
+"gas.pressure" = "Druk";
+
+/* Permission / sensor overlay (v5 r 2026-05-29) */
+"permission.denied.title" = "Gezondheidstoestemmingen vereist";
+"permission.unsupported.title" = "Dieptesensor niet ondersteund";
+"permission.status.title" = "Sensorstatus";
+"permission.denied.guidance" = "Instellingen → Gezondheid → DiveCore →\nsta toegang toe tot diepte, hartslag en workout";
+"permission.unsupported.guidance" = "Exclusieve functie voor Apple Watch Ultra\nAndere modellen ondersteunen alleen simulatie";
+"permission.denied.blocked" = "Duikmodus geblokkeerd";
+"permission.unsupported.blocked" = "Echt duiken niet beschikbaar";
+"permission.row.depth_cm" = "Dieptemeting (CM)";
+"permission.row.hr" = "Hartslagmeting";
+"permission.row.depth_hk" = "Diepteregistratie (HK)";
+"permission.row.workout" = "Workout opslaan";
+"permission.row.depth_sensor" = "Dieptesensor";
+"permission.row.temp_sensor" = "Watertemp.-sensor";
+"permission.row.hr_hk" = "Hartslag (HK)";
+/* v1.2 (2026-06 판정): permission-denied recovery — retry + iPhone-side guidance (watchOS has no Settings deep-link) */
+"permission.denied.open_settings_hint" = "Op iPhone: Watch-app -> Gezondheid -> DiveCore (of Gezondheid -> Delen) om toegang toe te staan";
+"permission.denied.retry" = "Opnieuw proberen";
+"sensor.status.ready" = "Alle sensoren gereed — duiken ingeschakeld";
+"sensor.status.permission_pending" = "Toestemmingen aanvragen...";
+"sensor.status.permission_denied" = "Toestemming Gezondheid-app vereist";
+"sensor.status.debug" = "Debugmodus — simulatie";
+"sensor.status.unsupported" = "Dieptesensor niet ondersteund op dit apparaat";
+
+/* v1.2 (2026-06 실사용 점검): Motion & Fitness denied — auto dive detection unavailable toast */
+"permission.motion.denied.toast" = "Beweging & fitness uit — automatische duikdetectie uitgeschakeld. Start met de actieknop.";
+
+/* v1.2 (2026-06 점검9): Altitude detected at Ready entry — conservative-mode notice toast */
+"toast.altitude_conservative" = "Hoogte gedetecteerd — conservatieve modus";
+
+/* v1.2 (2026-06 P0): HealthKit required to start a scuba dive — CM water submersion caps ~6m, deeper depth needs the .underwaterDiving HK workout */
+"toast.healthkit_required_scuba" = "HealthKit vereist — schakel in op iPhone (Instellingen) voor diepte voorbij %@";
+"label.dive_complete" = "DUIK VOLTOOID";
+"label.diving" = "DUIKEN";
+"label.water_lock_on" = "WATERBLOKKERING AAN";
+"label.unlocked" = "ONTGRENDELD";
+"label.still_submerged" = "NOG ONDER WATER";
+"predive.healthkit_off_hint" = "HealthKit uit — duikstart uitgeschakeld";
+
+/* Alarm banner messages (v5 r 2026-05-29) */
+"alarm.ascent_caution" = "RUSTIGER AAN";
+"alarm.ascent_warning" = "STIJGT TE SNEL";
+"alarm.ascent_critical" = "GEVAAR: SNELLE OPSTIJGING";
+"alarm.ndl_low" = "NDL LAAG";
+"alarm.ndl_critical_msg" = "NDL KRITIEK";
+"alarm.ndl_zero" = "NDL 0 — DECO BEGINT · VOLG DE STOPS";
+"alarm.ndl_dropping" = "NDL DAALT";
+"alarm.deco_required" = "DECO VEREIST";
+"alarm.ceiling_violation" = "PLAFOND — NIET OPSTIJGEN";
+"alarm.sensor_delay" = "SENSORVERTRAGING";
+"alarm.sensor_lost" = "SENSOR VERLOREN";
+"alarm.depth_sensor_limit_near" = "BIJ %@ METERLIMIET";
+"alarm.depth_sensor_limit" = "METERLIMIET %@ — MINDER DIEP · BACK-UP";
+
+/* Onboarding — Safety disclaimer & How to dive (v5 r 2026-05-29) */
+"onboarding.disclaimer.title" = "Veiligheid voorop";
+"onboarding.disclaimer.body" = "DiveCore is een RESERVE-hulpmiddel, geen vervanging voor een gecertificeerde duikcomputer. Duik altijd met een gecertificeerde primaire computer en een buddy, binnen je opleidingsgrenzen, met conservatieve profielen.";
+"onboarding.disclaimer.agree_hint" = "Ga hieronder akkoord om door te gaan";
+"onboarding.disclaimer.agree_button" = "Akkoord & doorgaan";
+"onboarding.howto.title" = "Hoe start je een duik";
+"onboarding.howto.start_title" = "Actieknop → Ready";
+"onboarding.howto.start_desc" = "Druk op de actieknop (of tik op Start) om de Ready-modus in te gaan. Afdalen voorbij %@ start de duik automatisch.";
+"onboarding.howto.waterlock_title" = "Waterblokkering wordt ingeschakeld";
+"onboarding.howto.waterlock_desc" = "Bij het water in vergrendelt het scherm. Houd de Digital Crown ingedrukt om te ontgrendelen.";
+"onboarding.howto.end_title" = "De duik beëindigen";
+"onboarding.howto.end_desc" = "Kom naar de oppervlakte en blijf ondiep — de duik eindigt automatisch en wordt opgeslagen.";
+"ready.auto_cancel" = "AUTO-ANNULEREN";
+"ready.auto_start_fmt" = "AUTOSTART %d/%d s";
+"label.tank_start" = "START BAR";
+"label.tank_no_transmitter" = "Geconfigureerde start — geen live meter";
+
+/* v1.2 (2026-06 P1) — Localize hardcoded in-dive deco/stop instructions (KO locale was showing English) */
+"label.total_to_surface" = "TOTAAL TOT OPPERVLAK";
+"label.surface_interval" = "OPPERVLAKTE-INTERVAL";
+"instr.ascend_to_5m" = "STIJG NAAR 5M";
+"instr.descend_to_5m" = "DAAL NAAR 5M";
+"instr.above_ceiling" = "BOVEN PLAFOND! DAAL NU AF";
+"instr.ceiling_violation" = "PLAFONDOVERTREDING!";
+"instr.ascend_to_fmt" = "STIJG NAAR %@M";
+"instr.descend_to_fmt" = "DAAL NAAR %@M";
+
+/* v1.2 (2026-06 P1) — in-dive DECO bottom-card labels (KO locale was showing English). Format keys take pre-built depth+unit string (m/ft) as %@. */
+"deco.ascend_to_fmt" = "STIJG NAAR %@";
+"deco.descend_to_fmt" = "DAAL NAAR %@";
+"deco.hold_at_fmt" = "HOUD %@";
+"deco.at" = "OP";
+"deco.remaining" = "RESTEREND";
+"deco.stops" = "STOPS";
+"deco.more_stops_fmt" = "+%d meer";
+"deco.total_fmt" = "Totaal %d min naar opp.";
+"a11y.ascent_rate_mps_fmt" = "Stijgsnelheid %@ meter per seconde";
+
+/* v1.1.4 logbook relative date */
+"logbook.today" = "Vandaag";
+"logbook.yesterday" = "Gisteren";
+
+
+/* v1.1.x — 예상 잔여 가스(GTR) / estimated gas-time-remaining */
+"label.gas_est_time" = "GASTIJD";
+"label.gas_est_reserve" = "incl. 50 bar reserve · schatting";
+"label.gas_est_verify" = "Altijd met je manometer controleren";
+
+/* v2.0 — 프리다이빙 완성(DNF/스타일/랩 거리/길게 누르기/세션 시간) */
+"freedive.discipline.dnf" = "Dynamisch zonder vinnen (DNF)";
+"freedive.status.dnf" = "Dynamisch DNF";
+"freedive.dnf.label" = "Horizontale duiktijd";
+"freedive.style.cwt" = "CWT — Constant Weight";
+"freedive.style.cwtb" = "CWTB — Bi-Fins";
+"freedive.style.fim" = "FIM — Free Immersion";
+"freedive.set.depth_style" = "Dieptestijl";
+"freedive.set.pool_length" = "Badlengte";
+"freedive.hold.stop" = "Houd vast om te stoppen";
+"freedive.hold.end_session" = "Houd vast om te beëindigen";
+"freedive.lap.label" = "Banen";
+"freedive.lap.target_ref" = "Doel %1$d %2$@";
+"a11y.freedive_stop_action" = "Stoppen";
+"a11y.freedive_end_action" = "Sessie beëindigen";
+"a11y.freedive_laps" = "Aantal banen";
+"freedive.alert.sensor_lost" = "Sensorsignaal verloren — diepte bevroren";
+"a11y.freedive_timer_hint_running" = "Gebruik de actie Stoppen om te stoppen";
+"a11y.freedive_lap_minus" = "Banen verminderen";
+"a11y.freedive_lap_plus" = "Banen verhogen";
+"toast.healthkit_required_freedive_depth" = "Diepte vereist HealthKit — schakel in op iPhone";
+"logbook.dive_count_one" = "1 duik";
+"logbook.dive_count_other" = "%d duiken";
+
+// ── Phase 4 (Pressure Slate): VNext 종료·요약 ──
+"vnext.hold_to_end" = "Houd vast om te beëindigen";
+"vnext.saving" = "Opslaan…";
+"vnext.saved" = "Opgeslagen";
+"vnext.not_saved" = "Niet opgeslagen";
+"vnext.done" = "Gereed";
+
+// ── Phase 6 (Pressure Slate): VNext 조작 온보딩 ──
+"onboarding.howto.controls_title" = "Bediening tijdens de duik";
+"onboarding.howto.controls_desc" = "Actieknop = markering plaatsen (tijd en diepte, in het logboek) · Digital Crown = pagina's wisselen zodra ontgrendeld. Bij waterblokkering negeert het scherm aanraking; houd de kroon ingedrukt om te ontgrendelen.";
+"onboarding.howto.manual_end_title" = "Handmatig beëindigen";
+"onboarding.howto.manual_end_desc" = "Houd aan de oppervlakte de Digital Crown ingedrukt om de waterblokkering op te heffen — daarmee eindigt de duik. Na 2 minuten uit het water eindigt hij ook vanzelf.";
+
+// ── P2: VNext VoiceOver 로케일 ──
+"a11y.vnext.depth_format" = "Diepte %@%@";
+"a11y.vnext.gas_format" = "Gas %d minuten geschat — controleer de SPG";
+"a11y.vnext.brief_format" = "Briefing: %@, %d minuten, %@, GF %@ — alleen weergave, niet toegepast";
+
+// ── P2 재검증: VoiceOver 로케일 ──
+"a11y.vnext.status_ok" = "OK — geen actieve alarmen";
+"a11y.dive_ended_unlock" = "Duik beëindigd — houd de kroon ingedrukt om te ontgrendelen";
+
+// 2026-07-25: VNext 센서 신선도 칩 VoiceOver (표시 텍스트는 계기 영문 고정 — 낭독만 로컬라이즈)
+"a11y.vnext.sensor_lost" = "Sensor verloren — diepte wordt niet bijgewerkt";
+"a11y.vnext.sensor_stale" = "Sensor vertraagd, %d seconden";
+
+// ── v1.1.7 (2026-08): 최초 실행 권한 사전 허용 시트 (PermissionPrimer) ──
+"permission.primer.title" = "Toestemmingen nu geven";
+"permission.primer.desc" = "Met waterslot reageert het scherm niet op aanraking, waardoor toestemmingsvragen tijdens de duik lastig te beantwoorden zijn. Geef ze nu en je duik start meteen.";
+"permission.primer.row_health" = "Gezondheid — work-out, diepte, hartslag, watertemperatuur";
+"permission.primer.row_motion" = "Beweging en fitness — dieptesensor en automatische duikdetectie";
+"permission.primer.row_location" = "Locatie — in-/uitstappunten in het logboek";
+"permission.primer.allow" = "Nu toestaan";
+"permission.primer.requesting" = "Aanvragen…";
+"permission.primer.later" = "Later";
+"permission.primer.footnote" = "Altijd te wijzigen op de iPhone: Watch-app → Privacy / Gezondheid.";
+
+// ── v1.1.7 (2차 감사): 하드코딩 영어/미터 제거 (안전정지 카드·수심한계 알람 칩) ──
+"label.complete" = "VOLTOOID";
+"label.holding" = "HOUDEN";
+"alarm.depth_limit_fmt" = "%@ ONDIEPER";
+
+/* v2.0 전체 감사: 지도 카드 하드코딩 영어 정정 */
+"map.dive_location" = "DUIKLOCATIE";
+"log.entry" = "Instap";
+"log.exit" = "Uitstap";
+"map.in" = "IN";
+"map.out" = "UIT";
+
+/* v2.0.1 (감사): 오버레이 LAST 로컬라이즈 · 워크아웃 시작 실패 알림 · SURFACE 접근성 */
+"label.last_depth_fmt" = "LAATST %@";
+"toast.workout_unavailable_depth_fmt" = "Geen nieuwe diepte onder %@ — gebruik je back-upcomputer.";
+"a11y.surface_mode_fmt" = "Oppervlaktemodus. Vliegverbod nog %@";
+
+
+/* v2.0.1 (감사 3라운드): 프리다이브 계기 페이지 **전용** 축약 라벨.
+   일반 문구 키(log.dive_time / log.max_depth 등)를 그대로 쓰면 78~88pt 셀에서
+   minimumScaleFactor(0.75)가 걸려 렌더가 8pt 아래로 떨어진다(마스크 너머로 읽히지 않는 크기).
+   그래서 계기 전용으로 분리한다 — 설명 문구까지 짧아지지 않게 하려는 것이다. */
+"freedive.compact.dive_time" = "DUIKTIJD";
+"freedive.compact.surface" = "RUST";
+"freedive.compact.max_depth" = "MAX DIEPTE";
+"freedive.compact.avg_depth" = "GEM. DIEPTE";
+"freedive.compact.last_dive" = "VOR. DUIK";
+"freedive.compact.last_max" = "VOR. MAX";
+"freedive.compact.last_avg" = "VOR. GEM.";
+"freedive.compact.hr" = "HS";
+// 프리다이브 계기 전용 축약 라벨(폭 실측 검증) — 일반 설명 문구와 분리한다.
+"freedive.compact.depth" = "DIEPTE";
+"freedive.compact.dives" = "DUIKEN";
+// 프리다이브 정지·다이나믹 계기 전용 축약 라벨(폭 실측 검증) — 일반 설명 문구와 분리한다.
+"freedive.compact.start_hr" = "START HS";
+"freedive.compact.lowest_hr" = "LAAGSTE HS";
+"freedive.compact.avg_hr" = "GEM. HS";
+"freedive.compact.holds" = "APNEUS";
+"freedive.compact.rest_time" = "RUSTTIJD";
+"freedive.compact.total_time" = "TOTALE TIJD";
+"freedive.compact.hold_time" = "APNEU";
+"freedive.compact.last_hold" = "VOR. APNEU";
+"freedive.compact.rep_dist" = "AFSTAND";
+"freedive.compact.last_rep" = "VOR. AFSTAND";
+"freedive.compact.last_time" = "VOR. TIJD";
+"freedive.compact.avg_pace" = "GEM.TEMPO";
+"freedive.compact.laps" = "BANEN";
+"freedive.compact.last_laps" = "VOR. BANEN";
+"freedive.compact.pace" = "TEMPO";
+"freedive.compact.session" = "SESSIE";
+"freedive.compact.best_rep" = "BESTE AFST.";
+"freedive.compact.total_laps" = "TOT. BANEN";
+// v2.0.1 (오너 결정 #2): 센서 상실 hold 오버레이 — 액션 버튼은 오버레이만 접는다(경고는 계속).
+"recovery.no_sensor_action_hint" = "Actieknop toont de instrumenten; de waarschuwing blijft actief.";
+
+/* 2.2 lane D */
+/* 테크니컬 히어로 하단 바 — VoiceOver 낭독(화면에는 MAX·AVG·GTR 코드와 값만 그린다) */
+"a11y.bar.gas_mix" = "Ademgas";
+"a11y.bar.avg_depth" = "Gemiddelde diepte";
+"a11y.bar.gtr_unavailable" = "Geschatte gastijd niet beschikbaar";
+
+/* 2.2 lane C */
+// 프리다이빙 정보 알림 — 한 줄 배너 라벨(FreediveAlertCue, 폭은 FreediveAlertCueTests가 잰다)과 워치 설정 토글.
+// 휴식 배너는 계기의 휴식 경과 칸과 같은 freedive.compact.rest_time을 쓴다('REST 2:00'이 남은 시간으로 읽혔다).
+"freedive.cue.depth" = "DIEPTE";
+"freedive.cue.target" = "DOEL";
+"freedive.cue.time" = "TIJD";
+"freedive.alerts.depth" = "Dieptemeldingen";
+"freedive.alerts.time" = "Duiktijdmeldingen";
+"freedive.alerts.rest" = "Rusttijdmelding";
+
+/* 2.2 lane B */
+"alarm.cns_warning" = "CNS 80% · VOORWAARSCHUWING";
+"alarm.cns_critical" = "CNS 100% · PPO₂ VERLAGEN INDIEN VEILIG";
+"a11y.cns_exposure" = "CNS-zuurstofblootstelling";
+"a11y.otu_24h" = "Zuurstoftolerantie-eenheden, afgelopen 24 uur";
+
+/* v2.2 cns 레인 (오너 결정 2026-09-27 §3) — CNS/OTU */
+"a11y.o2_insufficient_data" = "Niet beschikbaar – te weinig gegevens van eerdere duiken";
+"a11y.o2_model_range_exceeded" = "PPO₂ boven 1,6 – buiten het bereik van het CNS-model";
+"o2.insufficient_data_explanation" = "De CNS van eerdere duiken kan niet worden hersteld, omdat een recente duik geen volledig diepteprofiel of gasgegevens heeft. DiveCore toont — in plaats van 0 aan te nemen. Dit verdwijnt 24 uur na die duik.";
+
+/* 2.2 wave1 watchui (오너 결정 2026-09-27 §12 — 워크아웃 복구 캡슐) */
+"toast.dive_session_restored" = "Dieptemeting hervat";
+
+/* ==== 2.2 deviceaudit §15 — scuba device gate — begin ==== */
+"device.scuba_unavailable.title" = "Scuba niet beschikbaar";
+"device.scuba_unavailable.card" = "Vereist Apple Watch Ultra";
+"device.scuba_unavailable.body" = "Deze Apple Watch kan geen duikdieptes voor scuba meten, daarom staat de scuba-duikcomputer uit. Daarvoor is een Apple Watch Ultra nodig. De freedivemodi die deze watch ondersteunt, blijven beschikbaar.";
+"device.scuba_unavailable.use_freedive" = "Freediven gebruiken";
+"device.scuba_unavailable.hint" = "Scuba vereist Apple Watch Ultra";
+/* ==== 2.2 deviceaudit §15 — scuba device gate — end ==== */
+
+/* 2.3 Datum (datum-watch 레인, 오너 결정 2026-09-27 §1.9) — Ready 점검표. 라벨은 워치 폰트로 폭을 잰다(DatumReadyOverlayTests). ready.alert.motion_off는 안전 문구 — pl/de/nl 원어민 검토 대상. */
+"ready.check.mode" = "MODUS";
+"ready.check.water" = "WATER";
+"ready.alert.motion_off" = "Beweging & fitness uit — geen autostart";

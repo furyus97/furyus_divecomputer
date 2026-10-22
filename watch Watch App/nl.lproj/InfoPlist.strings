@@ -1,0 +1,6 @@
+/* Watch permission usage descriptions — English override (v5 r 2026-05-29) */
+"NSHealthShareUsageDescription" = "Toegang tot gezondheidsgegevens is vereist om hartslag en diepte tijdens je duiken vast te leggen.";
+"NSHealthUpdateUsageDescription" = "Vereist om je duikworkoutgegevens op te slaan in de Gezondheid-app.";
+"NSLocationWhenInUseUsageDescription" = "Toegang tot locatie en sensoren is vereist om je in- en uitstaplocaties te loggen en de kompaskoers weer te geven.";
+"NSMotionUsageDescription" = "Toegang tot de versnellingsmeter en gyroscoop is vereist om je onderwaterroute te schatten.";
+"CMWaterSubmersionUsageDescription" = "Toegang tot de onderwatersensor is vereist voor automatische onderdompelingsdetectie en diepte-/temperatuurgegevens.";

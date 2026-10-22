@@ -1,0 +1,27 @@
+/* DiveCore watch complications — minimum wait / surface interval / launcher */
+
+/* 2.2 lane E */
+"widget.min_wait.title" = "MINDESTZEIT";
+"widget.min_wait.ends_fmt" = "Endet um %@";
+"widget.min_wait.ended" = "Mindestzeit beendet";
+"widget.min_wait.ended_at_fmt" = "Beendet um %@";
+"widget.min_wait.none" = "Keine erfasst";
+"widget.min_wait.gallery_name" = "Flugverbot-Mindestzeit";
+"widget.min_wait.gallery_desc" = "Restzeit bis zum Ende der Flugverbot-Mindestzeit deiner aufgezeichneten Tauchgänge. Länger zu warten ist konservativer.";
+"widget.inline.min_wait" = "Mindestzeit";
+"widget.inline.min_wait_ended" = "Mindestzeit beendet";
+"widget.inline.min_wait_none" = "Keine Wartezeit erfasst";
+"widget.si.title" = "OBERFLÄCHENPAUSE";
+"widget.si.none" = "Kein Tauchgang";
+"widget.si.over_48h" = "Über 48 h";
+"widget.si.gallery_name" = "Oberflächenpause";
+"widget.si.gallery_desc" = "Zeit seit deinem letzten Gerätetauchgang, mit einer Zusammenfassung dieses Tauchgangs.";
+"widget.inline.si" = "OFP";
+"widget.last_dive" = "Letzter Tauchgang";
+"widget.compact.hours_fmt" = "%d h";
+"widget.compact.under_hour" = "<1 h";
+"widget.compact.over_48h" = ">48 h";
+"widget.duration_min_fmt" = "%d Min.";
+"widget.launcher.gallery_name" = "DiveCore öffnen";
+"widget.launcher.gallery_desc" = "Öffnet DiveCore direkt vom Zifferblatt – praktisch vor dem Tauchgang.";
+"widget.launcher.subtitle" = "Tauchcomputer";

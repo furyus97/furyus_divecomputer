@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- 기본 앱 정보 -->
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Dive Computer</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	
+	<!-- watchOS 관련 -->
+	<key>WKWatchKitApp</key>
+	<true/>
+	<key>WKApplication</key>
+	<true/>
+	
+	<!-- 동작 버튼 지원 (Apple Watch Ultra) -->
+	<key>WKSupportsActionButton</key>
+	<true/>
+	
+	<!-- Live Activities 지원 -->
+	<key>NSSupportsLiveActivities</key>
+	<true/>
+	
+	<!-- 백그라운드 모드 (1.0: workout만 필수, location은 WhenInUse로 충분) -->
+	<!-- audio: 실제 오디오 기능 없음 — 제거 -->
+	<!-- processing: BGTask 미사용 — 제거 -->
+	<!--
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>workout</string>
+	</array>
+	-->
+	<!-- 참고: iOS 앱은 Watch 동반 앱이므로 background modes 불필요.
+	     Watch 앱이 workout-processing + underwater-depth 사용. -->
+	
+	<!-- 워크아웃 활동 유형 -->
+	<key>NSWorkoutActivityTypes</key>
+	<array>
+		<string>WaterSports</string>
+		<string>OpenWaterSwimming</string>
+		<string>Swimming</string>
+		<string>TraditionalStrengthTraining</string>
+	</array>
+	
+	<!-- 수중 감지 권한 (Apple Watch Ultra) -->
+	<key>NSMotionUsageDescription</key>
+	<string>다이빙 중 움직임과 수심을 측정하여 안전한 다이빙을 지원합니다.</string>
+	
+	<key>CMWaterSubmersionUsageDescription</key>
+	<string>이 앱은 다이빙 중 수심과 수온을 측정하여 안전한 다이빙을 지원합니다.</string>
+	
+	<!-- HealthKit (선택사항) -->
+	<key>NSHealthShareUsageDescription</key>
+	<string>다이빙 활동 데이터를 Health 앱과 공유하여 건강 기록을 유지합니다.</string>
+	
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>다이빙 워크아웃 데이터를 Health 앱에 저장합니다.</string>
+	
+	<!-- 위치 권한 (다이빙 위치 기록용, 선택사항) -->
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>다이빙 위치를 기록하여 다이빙 로그에 포함합니다.</string>
+	
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>백그라운드에서 다이빙 위치를 기록합니다.</string>
+	
+	<!-- 앱 기능 선언 -->
+	<key>UIRequiredDeviceCapabilities</key>
+	<array>
+		<string>arm64</string>
+		<string>watch-companion</string>
+	</array>
+	
+	<!-- App Intents 지원 -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<false/>
+	</dict>
+	
+	<!-- 다이빙 앱 카테고리 -->
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.sports</string>
+	
+	<!-- 앱 아이콘 표시 -->
+	<key>CFBundleIconName</key>
+	<string>AppIcon</string>
+	
+	<!-- 최소 시스템 요구사항 -->
+	<key>MinimumOSVersion</key>
+	<string>10.0</string>
+	
+	<!-- 수중 활동 지원 명시 -->
+	<key>WKSupportsUnderwaterMode</key>
+	<true/>
+	
+	<!-- 깊이 측정 지원 -->
+	<key>WKSupportsDepthMeasurement</key>
+	<true/>
+	
+	<!-- 물 감지 자동 시작 -->
+	<key>WKAutoStartsOnWaterDetection</key>
+	<true/>
+</dict>
+</plist>

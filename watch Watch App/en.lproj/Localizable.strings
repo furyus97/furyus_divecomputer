@@ -1,0 +1,820 @@
+/*
+  Localizable.strings (English)
+  Watch App — DiveComputer
+*/
+
+// App
+"app.name" = "DiveCore";
+
+// Home
+"home.no_dive_history" = "No dive history";
+
+// Tab Bar
+"tab.home" = "Home";
+"tab.logbook" = "Logbook";
+"tab.plan" = "Plan";
+"tab.settings" = "Settings";
+
+// Settings
+"settings.title" = "Settings";
+"settings.dive_mode" = "Dive Mode";
+"settings.algorithm" = "Algorithm";
+"settings.gas" = "Gas";
+"settings.water_type" = "Water Type";
+"water_type.saltwater" = "Ocean";
+"water_type.freshwater" = "Pool / Fresh";
+"settings.units" = "Units";
+"settings.alarms" = "Alarms";
+"settings.depth_unit" = "Depth";
+"settings.temp_unit" = "Temperature";
+"settings.pressure_unit" = "Pressure";
+"settings.target_time" = "Target Time";
+"settings.target_depth" = "Target Depth";
+"settings.min_temp" = "Min Temp";
+"settings.restart_onboarding" = "Restart Setup";
+"settings.reset_defaults" = "Reset to Defaults";
+"settings.alarm_settings" = "Alarm Settings";
+"settings.target_dive_time" = "Target Dive Time";
+"settings.min_temp_alert" = "Min Temp Alert";
+
+// Dive Modes
+"dive_mode.scuba" = "Scuba";
+"dive_mode.freedive" = "Freedive";
+"freedive.discipline.depth" = "Depth";
+"freedive.profile.pending" = "Recording…";
+"freedive.metric.session" = "Session";
+"freedive.metric.lowest_hr" = "Lowest heart rate";
+"freedive.metric.hold" = "Hold time";
+"freedive.metric.pace" = "Pace";
+"freedive.metric.distance" = "Distance";
+"freedive.discipline.static" = "Static (STA)";
+"freedive.discipline.dynamic" = "Dynamic (DYN)";
+
+// Freedive in-dive screen (FreediveMainScreen)
+"freedive.status.diving" = "Dive %d";
+"freedive.status.surface" = "Surface";
+"freedive.status.static" = "Static STA";
+"freedive.status.dynamic" = "Dynamic DYN";
+"freedive.ready.hint" = "Descend to start dive";
+"freedive.rest.enough" = "Rest OK";
+"freedive.rest.surface" = "Surface rest";
+"freedive.rest.elapsed" = "Rest elapsed";
+"freedive.rest.recommend" = "%@ left / rec %@";
+"freedive.control.resting" = "Resting";
+"freedive.control.rest_ok" = "Rest OK";
+"freedive.control.rest_left" = "Rest left";
+"freedive.control.rest_time" = "Rest time";
+"freedive.control.last_dive" = "Last dive";
+"freedive.control.water_lock" = "LOCKED";
+"freedive.stat.last_dive" = "Last dive";
+"freedive.stat.dives" = "Completed";
+"freedive.stat.max" = "Max";
+"freedive.stat.last" = "Last";
+"freedive.stat.reps" = "Reps";
+"freedive.stat.best" = "Best";
+"freedive.stat.longest" = "Longest";
+"freedive.col.depth" = "Depth";
+"freedive.col.distance" = "Distance";
+"freedive.col.target" = "Target";
+"freedive.strip.limit" = "Limit";
+"freedive.ascent.label" = "Ascent";
+"a11y.freedive_ascent_rate" = "Ascent rate";
+"freedive.alert.target" = "Target reached";
+"freedive.alert.timelimit" = "Dive time limit";
+"freedive.alert.blackout" = "Fast ascent detected";
+"freedive.alert.si_short" = "Surface interval short";
+"disclaimer.point5_title" = "Freediving Carries Its Own Risk";
+"disclaimer.point5_desc" = "Never freedive alone. Shallow-water blackout can strike without warning on ascent, and this app cannot detect it. Freedive mode disables decompression, NDL and gas alarms. Dive only with direct, trained supervision.";
+"disclaimer.accept" = "I Understand and Accept";
+"freedive.waterlock.crown" = "CROWN";
+"freedive.waterlock.end_hint" = "Hold Crown to finish";
+"freedive.alert.still_in_water" = "Still in water — session kept";
+"freedive.alert.residual_n2" = "Residual N₂ — recent scuba dive";
+"freedive.alert.end_surface" = "Surface to end session";
+"freedive.discipline.title" = "Freedive Discipline";
+"freedive.set.header" = "Targets & Alarms";
+"freedive.set.target_depth" = "Target depth";
+"freedive.set.max_time" = "Max dive time";
+"freedive.set.si_min" = "Min surface interval";
+"freedive.set.si_multiplier" = "Rest multiplier";
+"freedive.set.edit_on_phone" = "Values are edited on iPhone";
+"freedive.set.sta_target" = "Target hold time";
+"freedive.set.dyn_target" = "Target distance";
+"freedive.set.alarm_target" = "Target reached alert";
+"freedive.set.alarm_blackout" = "Ascent caution alert";
+"freedive.set.alarm_si" = "Short rest warning";
+"freedive.sta.label" = "Breath-hold time";
+"freedive.dyn.label" = "Horizontal dive time";
+"freedive.tap.start" = "Tap to start";
+"freedive.tap.stop" = "Tap to stop";
+"freedive.tap.restart" = "Tap to restart";
+"freedive.end_session" = "End Session";
+"freedive.end_prompt.continue" = "Keep diving";
+"freedive.end_prompt.press_again" = "Press again to end";
+"freedive.end_prompt.title" = "End session?";
+
+// Freedive Sub-Modes
+
+// Static Apnea (STA)
+"sta.header" = "STATIC";
+"sta.ready" = "READY";
+"sta.hold_number" = "HOLD #%d";
+"sta.breathe" = "BREATHE";
+"sta.recovery" = "RECOVERY";
+"sta.best" = "BEST";
+"sta.total" = "TOTAL";
+"sta.reps" = "REPS";
+"sta.last" = "LAST";
+"sta.stop" = "STOP";
+"sta.start" = "START";
+"sta.next_rep" = "NEXT REP";
+"sta.end_session" = "END SESSION";
+"sta.tap_to_start" = "Tap START to begin";
+
+// Dynamic Apnea (DYN)
+"dyn.header" = "DYNAMIC";
+"dyn.distance" = "DISTANCE";
+"dyn.total_format" = "TOTAL %dm";
+"dyn.recovery" = "RECOVERY";
+"dyn.time" = "TIME";
+"dyn.pool" = "POOL";
+"dyn.best" = "BEST";
+"dyn.start" = "START";
+"dyn.lap" = "LAP";
+"dyn.lap_count" = "LAP %d";
+"dyn.rep_count" = "REP %d";
+"dyn.stop" = "STOP";
+"dyn.last" = "LAST";
+"dyn.last_time" = "LAST TIME";
+"dyn.next_rep" = "NEXT REP";
+"dyn.end" = "END";
+
+// Onboarding — Welcome
+"onboarding.welcome" = "Welcome";
+"onboarding.tap_to_start" = "Start";
+"onboarding.tap_screen" = "Tap screen to begin";
+
+// Onboarding — Mode Selection
+"onboarding.dive_mode" = "Dive Mode";
+"onboarding.scuba_diving" = "Scuba Diving";
+"onboarding.scuba_desc" = "Decompression · Gas estimate";
+"onboarding.freedive_desc" = "Depth · STA · DYN";
+"onboarding.select_mode" = "Select a mode";
+"onboarding.select_or_swipe" = "Select or Swipe";
+
+// Onboarding — Gas Settings
+"onboarding.gas_settings" = "Gas Settings";
+"onboarding.gas_type" = "Gas Type";
+"onboarding.normal_air" = "Normal Air";
+"onboarding.air_desc" = "Standard air mixture.\nSuitable for recreational diving.";
+"onboarding.nitrox_desc" = "Oxygen-enriched air.\nStay shallower than the MOD below.";
+"onboarding.confirm_settings" = "Confirm Settings";
+// v1.2 (2026-06 UX): 가스(TankSetup) 페이지는 탭 진행 제거 — 스와이프 전용 문구로 정정
+"onboarding.tap_or_swipe" = "Swipe up";
+"onboarding.no_gas_needed" = "Gas settings are not required";
+
+// Onboarding — Ready
+"onboarding.ready" = "Ready!";
+"onboarding.ready_desc" = "Your dive computer is ready.\nPress start to begin.";
+"onboarding.start" = "Start";
+
+// Gas Selection
+"gas.type" = "Gas Type";
+"gas.title" = "Gas";
+"gas.air" = "Air";
+"gas.nitrox" = "Nitrox";
+"gas.normal_air" = "Normal Air";
+"gas.current_gas" = "Current Gas";
+"gas.selection_title" = "Gas Selection";
+
+// Logbook
+"logbook.title" = "Logbook";
+"logbook.no_records" = "No dive records";
+"logbook.start_first" = "Start your first dive!";
+"logbook.dive_number" = "Dive #%d";
+"logbook.max_depth" = "Max Depth";
+"logbook.avg_depth" = "Avg Depth";
+"logbook.dive_time" = "Dive Time";
+"logbook.water_temp" = "Water Temp";
+"logbook.note" = "Notes";
+"logbook.min_format" = "%dmin";
+"label.ready" = "READY";
+"common.start" = "Start";
+"waterlock.title" = "Water Lock";
+"waterlock.unlock" = "Hold the Digital Crown\nto unlock";
+"alarm.chip.target_depth" = "Target depth";
+"alarm.chip.target_time" = "Target time";
+"alarm.chip.low_temp" = "Low temp";
+"alarm.chip.depth_limit" = "Depth limit";
+
+// Temperature Settings
+"temp.current" = "Current Temp";
+"temp.source" = "Source";
+"temp.info" = "Temperature Info";
+"temp.manual_toggle" = "Use Manual Input";
+"temp.manual_value" = "Temp: %d°C";
+"temp.manual_settings" = "Manual Settings";
+"temp.manual_desc" = "Manual input uses a fixed temperature.";
+"temp.surface_value" = "Surface Temp: %d°C";
+"temp.auto_calibration" = "Auto Estimation Calibration";
+"temp.calibration_desc" = "Calibrating the surface temperature improves depth-based auto estimation.";
+"temp.settings_title" = "Temperature Settings";
+"temp.done" = "Done";
+
+// Home View
+"home.total_dive_time" = "Total Dive Time (Scuba)";
+"home.total_dives" = "Total\nDives";
+"home.activity_map" = "Activity Map";
+"home.cumulative_depth" = "Cumulative Depth";
+"home.view_all_data" = "View All Data";
+"home.start_dive" = "Start Dive";
+"home.sync_watch" = "Sync with Watch";
+
+// Units
+"unit.min" = "min";
+"unit.min_suffix" = "min";
+"unit.meter" = "m";
+"unit.meters" = "m";
+"unit.feet" = "feet";
+"unit.celsius" = "°C";
+"unit.fahrenheit" = "°F";
+"unit.bar" = "bar";
+"unit.psi" = "psi";
+"unit.liter" = "L";
+"unit.liters" = "L";
+"unit.cubic_feet" = "cubic feet";
+"unit.hour" = "h";
+"unit.minute" = "min";
+"unit.second" = "s";
+
+// Dive Log
+"log.dive_detail" = "Dive Detail";
+"log.dive_profile" = "Dive Profile";
+"log.details" = "Details";
+"log.max_depth" = "Max Depth";
+"log.avg_depth" = "Avg Depth";
+"log.duration" = "Duration";
+"log.temp" = "Temp";
+"log.no_depth_data" = "No depth data";
+"log.depth_on_iphone" = "Profile kept on iPhone";
+"log.avg_hr" = "Avg HR";
+"log.max_hr" = "Max HR";
+"log.max_ascent" = "Max Ascent";
+"log.dive_time" = "Dive Time";
+"log.avg_sac" = "Avg SAC";
+"log.gas_usage" = "Gas Usage";
+"log.start_pressure" = "Start Pressure";
+"log.end_pressure" = "End Pressure";
+"log.usage" = "Usage";
+"log.tank_type" = "Tank Type";
+"log.tank_volume" = "Tank Volume";
+"log.dive_number" = "Dive #";
+"log.time" = "Time";
+"log.start_time" = "Start Time";
+
+// Conservative Settings
+"conservative.algorithm_factor" = "Algorithm Factor";
+"conservative.ppo2_dive" = "PPO₂ Dive";
+"conservative.aggressive" = "Aggressive";
+"conservative.moderate" = "Moderate";
+"conservative.safe" = "Conservative";
+"conservative.conservative" = "Conservative";
+"conservative.standard" = "Standard";
+"conservative.conservative_desc" = "Most conservative. Recommended for beginners.";
+"conservative.standard_desc" = "Balanced conservatism for recreational diving.";
+"conservative.aggressive_desc" = "Least conservative. For experienced divers only.";
+
+// Alarm Settings
+"alarm.target_dive_time" = "Target Dive Time";
+"alarm.target_depth" = "Target Depth";
+"alarm.deco_time_remaining" = "Deco Time Remaining";
+"alarm.min_temperature" = "Min Temperature";
+
+// General Settings
+"general.depth" = "Depth";
+"general.weight" = "Weight";
+"general.temperature" = "Temperature";
+"general.pressure" = "Pressure";
+"general.volume" = "Volume";
+"general.reset_defaults" = "Reset to Defaults";
+
+// Buttons
+"button.ok" = "OK";
+"button.cancel" = "Cancel";
+"button.save" = "Save";
+"button.delete" = "Delete";
+"button.done" = "Done";
+"button.apply" = "Apply";
+"button.reset" = "Reset";
+
+// AI Analysis — Scuba Summary
+"analysis.summary.excellent" = "A very stable and well-managed dive.";
+"analysis.summary.good" = "An overall good dive.";
+"analysis.summary.caution" = "Some sections required caution during this dive.";
+"analysis.summary.warning" = "Risk signals were detected in multiple sections.";
+
+// AI Analysis — Stress Triggers
+"analysis.stress.hr_spike" = "A heart rate spike was observed at the %dm zone.";
+"analysis.stress.rapid_ascent" = "There were sections where the recommended ascent rate was exceeded.";
+"analysis.stress.cold_exposure" = "Stress from cold water exposure was detected.";
+"analysis.stress.ndl_approach" = "There were sections approaching the no-decompression limit.";
+"analysis.stress.depth_oscillation" = "Significant depth oscillation was detected.";
+
+// AI Analysis — SAC Comparison
+"analysis.sac.high" = "You consumed %d%% more air than your average.";
+"analysis.sac.low" = "You consumed %d%% less air than your average.";
+
+// AI Analysis — Scuba Recommendations
+"analysis.rec.rapid_ascent" = "Practice maintaining an ascent rate below 9m/min.";
+"analysis.rec.hr_spike" = "Practice controlled breathing during stressful sections.";
+"analysis.rec.ndl_approach" = "Start ascending with sufficient NDL remaining.";
+"analysis.rec.cold_exposure" = "Cold water exposure was detected. Ensure proper thermal protection.";
+"analysis.rec.depth_oscillation" = "Depth oscillation was detected. Practice holding a steady depth.";
+"analysis.rec.high_sac" = "Your air consumption was higher than usual. Practice slower movements underwater.";
+"analysis.rec.excellent" = "Excellent dive. Keep up your current pattern.";
+"analysis.rec.rest_2h" = "A minimum 2-hour surface interval is recommended before the next dive.";
+"analysis.rec.rest_1h" = "A minimum 1-hour surface interval is recommended before the next dive.";
+
+// AI Analysis — Empty Reports
+"analysis.empty.summary" = "Not enough data for analysis.";
+"analysis.empty.recommendation" = "Analysis will be available once dive data is collected.";
+
+// AI Analysis — Freedive Summary
+
+// AI Analysis — Freedive Recommendations
+
+// AI Analysis — Freedive Empty Reports
+
+// Watch Auth Gate
+"watch.auth_gate.title" = "iPhone Setup Required";
+"watch.auth_gate.signin" = "Apple Sign In";
+"watch.auth_gate.subscription" = "Pro Subscription";
+"watch.auth_gate.done" = "Done";
+"watch.auth_gate.required" = "Sign in on iPhone";
+"watch.auth_gate.active" = "Active";
+"watch.auth_gate.needed" = "Subscription needed";
+"watch.auth_gate.instruction" = "Please sign in and subscribe\nin the DiveCore app on iPhone.";
+"watch.auth_gate.signin_instruction" = "Please sign in with Apple\nin the DiveCore app on iPhone.\nAlready done? Open DiveCore\non iPhone once to sync.";
+"watch.auth_gate.phone_connected" = "iPhone connected";
+"watch.auth_gate.phone_disconnected" = "iPhone not connected";
+
+// Display Customization — Layout Styles
+"display.layout.gauge" = "Gauge";
+"display.layout.minimal" = "Minimal";
+"display.layout.technical" = "Technical";
+
+// Display Customization — Color Themes
+"display.theme.classic_dark" = "Classic Dark";
+"display.theme.ocean_blue" = "Ocean Blue";
+"display.theme.garmin" = "Garmin";
+"display.theme.mk3i" = "Shearwater";
+"display.theme.high_contrast" = "High Contrast";
+
+// Display Customization — Data Fields
+"display.field.depth" = "Depth";
+"display.field.max_depth" = "Max Depth";
+"display.field.avg_depth" = "Avg Depth";
+"display.field.ndl" = "NDL";
+"display.field.dive_time" = "Dive Time";
+"display.field.water_temp" = "Water Temp";
+"display.field.ascent_rate" = "Ascent Rate";
+"display.field.heart_rate" = "Heart Rate";
+"display.field.tissue_load" = "Tissue Load";
+"display.field.safety_stop" = "Safety Stop";
+"display.field.gf" = "GF";
+"display.field.dive_count" = "Dive Count";
+"display.field.surface_interval" = "Surface Interval";
+
+// Disclaimer
+"disclaimer.not_certified" = "This app does not replace a certified dive computer. Use for recreational dive assistance and logging only.";
+
+// Display Customization — Alert Styles
+"display.alert.vibration" = "Vibration Only";
+"display.alert.color_flash" = "Color Flash";
+"display.alert.text_banner" = "Text Banner";
+"display.alert.all" = "All";
+
+// v3.3/v3.4 — Common Actions
+"common.ok" = "OK";
+"common.cancel" = "Cancel";
+"common.close" = "Close";
+"common.i_understand" = "I Understand";
+"common.reset" = "Reset";
+
+// v3.3/v3.4 — Dive Flow
+"dive.end_confirmation" = "END DIVE?";
+"dive.end_button" = "END DIVE";
+"dive.continue_button" = "CONTINUE DIVE";
+
+// v3.3/v3.4 — Deco Violation
+"deco.violation.body" = "Reached the surface without\ncompleting decompression stops";
+"deco.violation.lockout" = "24h Dive Lockout";
+"deco.violation.advisory" = "Rest adequately before your next dive";
+
+// v3.3/v3.4 — Alarm Banner
+"alarm.tap_to_ack" = "TAP";
+"alarm.ppo2_high" = "PPO₂ HIGH";
+"alarm.ppo2_danger" = "PPO₂ HIGH · REDUCE PPO₂ WHEN SAFE";
+"alarm.safety_stop_fmt" = "SAFETY STOP %d:%02d";
+"alarm.safety_stop_return_fmt" = "RETURN TO %@ %d:%02d";
+"alarm.safety_stop_complete" = "SAFETY STOP COMPLETE";
+
+// v3.3/v3.4 — Battery Warnings
+"battery.critical_warning" = "END DIVE — BATTERY %d%%";
+"battery.low_warning" = "LOW BATTERY %d%%";
+"battery.caution_warning" = "BATTERY %d%%";
+
+// v3.3/v3.4 — Alert Dialogs
+"alert.ppo2_toxicity.title" = "⚠️ Oxygen Toxicity Risk";
+"alert.ppo2_dive.body" = "PPO₂ 1.50+ is above recreational limits.\nOxygen toxicity can cause CNS seizure underwater.\nFor experienced technical divers only.";
+"alert.ppo2_deco.title" = "⚠️ High Deco PPO₂";
+"alert.ppo2_deco.body" = "PPO₂ 1.60 during deco stops is aggressive.\nIncreased CNS oxygen toxicity risk.\nEnsure you have deco training.";
+"alert.reset_defaults.title" = "Reset to Defaults?";
+"alert.reset_defaults.body" = "All settings will be restored to defaults:\n• Tank: Air 21%, 12L, 200bar\n• GF 40/80\n• PPO₂ 1.40 / 1.60\n\nThis cannot be undone.";
+"common.restart" = "Restart";
+"alert.restart_onboarding.title" = "Restart Onboarding?";
+"alert.restart_onboarding.body" = "The onboarding screens will be shown again. You will return to the main screen after completion.";
+
+/* v1.2 (2026-06 실사용 잔여) — Retention cleanup (synced detail data) */
+"settings.storage" = "Storage";
+"settings.cleanup_synced" = "Clean Up Synced Detail Data";
+"settings.cleanup_synced.desc" = "Removes route/depth detail data from dives already delivered to iPhone and older than 6 months. Heart-rate data and dive summaries are always kept.";
+"common.clean_up" = "Clean Up";
+"alert.cleanup_synced.title" = "Clean Up Detail Data?";
+"alert.cleanup_synced.body" = "Detail data (route/depth) of %d dive(s) older than 6 months and already delivered to iPhone will be removed from the watch — about %.1f MB freed.\nSummaries, heart-rate data and the logs themselves are kept. Detail data remains in the iPhone app.";
+"alert.cleanup_synced.done.title" = "Cleanup Complete";
+"alert.cleanup_synced.done.body" = "%d dive(s) cleaned — about %.1f MB freed.";
+"alert.cleanup_synced.failed.body" = "Cleanup could not be saved. No data was changed. Please try again.";
+"alert.cleanup_synced.none.title" = "Nothing to Clean Up";
+"alert.cleanup_synced.none.body" = "No dives are eligible yet. Only route/depth detail data from dives delivered to iPhone and older than 6 months can be cleaned.";
+
+// v3.3/v3.4 — Settings Warnings
+"settings.ppo2.dive_warning" = "⚠️ Oxygen toxicity risk — experienced divers only";
+
+// Accessibility — VoiceOver labels
+"a11y.current_depth" = "Current depth";
+"a11y.max_depth" = "Maximum depth";
+"a11y.dive_time" = "Dive time";
+"a11y.ndl" = "No-decompression limit";
+"a11y.ascent_rate" = "Ascent rate";
+"a11y.ascending" = "ascending";
+"a11y.descending" = "descending";
+"a11y.water_temp" = "Water temperature";
+"a11y.heart_rate" = "Heart rate";
+"a11y.open_circuit_mode" = "Open Circuit dive mode";
+"a11y.start_dive" = "Start dive";
+"a11y.start_dive_hint" = "Opens dive computer";
+"a11y.logbook" = "Dive log";
+"a11y.logbook_hint" = "View past dives";
+"a11y.settings" = "Settings";
+"a11y.alarm_banner" = "Alarm: %@. Double tap to acknowledge.";
+"a11y.battery_warning" = "Battery warning: %d percent";
+"a11y.unlimited" = "Unlimited";
+"a11y.meters_per_minute" = "%@ meters per minute";
+"a11y.minutes_value" = "%d minutes";
+"a11y.signin_required" = "Sign-in required. Complete Apple Sign-in on iPhone.";
+"a11y.phone_connected" = "iPhone connected";
+"a11y.phone_disconnected" = "iPhone disconnected";
+"a11y.freedive_timer" = "Freedive timer";
+"a11y.freedive_timer_running" = "Running";
+"a11y.freedive_timer_stopped" = "Stopped";
+"a11y.freedive_timer_hint" = "Double tap to start the timer";
+"a11y.freedive_end" = "End session";
+"a11y.freedive_end_hint" = "Saves the session and returns to the menu";
+"a11y.freedive_cancel_hint" = "Cancels the session and returns to the menu";
+
+/* Logbook (v3.4) */
+"logbook.empty.title" = "No Dive Logs";
+"logbook.empty.body" = "Start your first dive\nto record your log";
+"logbook.start_dive_button" = "START DIVE";
+"logbook.unsaved.title" = "%d dive(s) not saved";
+"logbook.unsaved.body" = "Will retry when storage is available";
+"logbook.unsaved.retry_now" = "Tap to retry now";
+/* v1.1.2 (2026-06): 워치 로그북 단건 삭제 확인 */
+"logbook.delete.confirm_title" = "Delete this dive log?";
+"logbook.delete.failed_title" = "Couldn't Delete";
+"logbook.delete.failed_body" = "The log is still on this watch. Check storage and try again.";
+
+/* v1.2 (2026-06 실사용 잔여): SwiftData 스토어 격리 1회 고지 */
+"logbook.quarantine.notice" = "Previous logs archived — a backup may exist on your iPhone";
+
+/* Ready Mode water type indicator (v4.0.3) */
+"ready.water_sea" = "SEA";
+"ready.water_fresh" = "FRESH";
+
+/* Auth Gate retry (v3.4) */
+"authgate.retry_button" = "Retry Connection";
+
+/* v4.0.8 (audit fixes U2/U4/U5/U6/U7/U8/M9) */
+"label.depth" = "DEPTH";
+"label.ndl" = "NDL";
+"compass.unavailable" = "Compass unavailable";
+"compass.permission_needed" = "Location access needed";
+"label.ascent_rate" = "ASCENT RATE";
+"label.breathing_gas" = "BREATHING GAS";
+"label.compass" = "COMPASS";
+"label.lockout" = "LOCKOUT";
+"label.deco_violation" = "DECO VIOLATION";
+"label.dive_blocked" = "Dive blocked";
+"label.depth_profile" = "DEPTH PROFILE";
+"label.ppo2_dive" = "PPO₂ Dive";
+"label.ppo2_deco" = "PPO₂ Deco";
+"label.ndl_warning" = "LOW NDL";
+"label.ndl_critical" = "DANGER";
+
+/* v5 p (2026-05-28): V5 design labels */
+"label.tts" = "TTS";
+"label.stop_at" = "STOP AT";
+"label.max" = "MAX";
+"label.temp" = "TEMP";
+"label.gas" = "GAS";
+"label.safety_stop" = "SAFETY STOP";
+"label.deco_stop" = "DECO STOP";
+"label.bearing" = "BEARING";
+"label.tank" = "TANK";
+"label.surface" = "SURFACE";
+"label.no_fly_time" = "NO-FLY TIME";
+"label.desat" = "DESAT";
+"ready.action_button_hint" = "Action Button → Dive";
+"ready.crown_unlock_hint" = "Hold the Digital Crown to unlock and exit Ready";
+"recovery.no_sensor_title" = "NO DEPTH SENSOR";
+"recovery.no_sensor_ascend" = "Switch to your backup computer and follow it, including any stops.";
+"recovery.no_sensor_end_hint" = "Hold the Digital Crown to unlock, then tap to end.";
+"alarm.safety_stop_incomplete" = "SAFETY STOP INCOMPLETE";
+"settings.gf_locked_during_dive" = "GF locked during dive — applies to next dive";
+"watch.auth_gate.pro_subscription" = "Pro Subscription";
+"watch.auth_gate.pro_active" = "Active";
+"watch.auth_gate.pro_required" = "Required (subscribe on iPhone)";
+"watch.auth_gate.pro_expired" = "Expired (renew on iPhone)";
+"watch.action_button_onboarding_required" = "Complete onboarding first";
+"watch.action_button_pro_required" = "Pro subscription required";
+"lockout.long_press_override" = "Long-press 5s to override (use only on false trigger)";
+
+/* PPO₂ onboarding step (M3) */
+"onboarding.ppo2.title" = "Oxygen Limits";
+"onboarding.ppo2.desc" = "Higher PPO₂ allows less oxygen exposure time at depth. NOAA recommends 1.40 working / 1.60 deco contingency.";
+"onboarding.ppo2.working_default" = "1.40 bar — recommended for normal diving";
+"onboarding.ppo2.deco_default" = "1.60 bar — contingency for decompression gas";
+
+"gas.pressure" = "Pressure";
+
+/* Permission / sensor overlay (v5 r 2026-05-29) */
+"permission.denied.title" = "Health Permissions Required";
+"permission.unsupported.title" = "Depth Sensor Unsupported";
+"permission.status.title" = "Sensor Status";
+"permission.denied.guidance" = "Settings → Health → DiveCore →\nallow Depth, Heart Rate, and Workout access";
+"permission.unsupported.guidance" = "Apple Watch Ultra exclusive feature\nOther models support simulation only";
+"permission.denied.blocked" = "Dive mode blocked";
+"permission.unsupported.blocked" = "Real diving unavailable";
+"permission.row.depth_cm" = "Depth sensing (CM)";
+"permission.row.hr" = "Heart rate monitoring";
+"permission.row.depth_hk" = "Depth logging (HK)";
+"permission.row.workout" = "Workout saving";
+"permission.row.depth_sensor" = "Depth sensor";
+"permission.row.temp_sensor" = "Water temp sensor";
+"permission.row.hr_hk" = "Heart rate (HK)";
+/* v1.2 (2026-06 판정): permission-denied recovery — retry + iPhone-side guidance (watchOS has no Settings deep-link) */
+"permission.denied.open_settings_hint" = "On iPhone: Watch app -> Health -> DiveCore (or Health -> Sharing) to allow access";
+"permission.denied.retry" = "Retry";
+"sensor.status.ready" = "All sensors ready — dive enabled";
+"sensor.status.permission_pending" = "Requesting permissions...";
+"sensor.status.permission_denied" = "Health app permission required";
+"sensor.status.debug" = "Debug mode — simulation";
+"sensor.status.unsupported" = "Depth sensor not supported on this device";
+
+/* v1.2 (2026-06 실사용 점검): Motion & Fitness denied — auto dive detection unavailable toast */
+"permission.motion.denied.toast" = "Motion & Fitness off — auto dive detection disabled. Start with the Action Button.";
+
+/* v1.2 (2026-06 점검9): Altitude detected at Ready entry — conservative-mode notice toast */
+"toast.altitude_conservative" = "Altitude detected — conservative mode";
+
+/* v1.2 (2026-06 P0): HealthKit required to start a scuba dive — CM water submersion caps ~6m, deeper depth needs the .underwaterDiving HK workout */
+"toast.healthkit_required_scuba" = "HealthKit required — enable on iPhone (Settings) for depth beyond %@";
+"label.dive_complete" = "DIVE COMPLETE";
+"label.diving" = "DIVING";
+"label.water_lock_on" = "WATER LOCK ON";
+"label.unlocked" = "UNLOCKED";
+"label.still_submerged" = "STILL SUBMERGED";
+"predive.healthkit_off_hint" = "HealthKit off — scuba dive start disabled";
+
+/* Alarm banner messages (v5 r 2026-05-29) */
+"alarm.ascent_caution" = "SLOW DOWN";
+"alarm.ascent_warning" = "ASCENT TOO FAST";
+"alarm.ascent_critical" = "DANGER: RAPID ASCENT";
+"alarm.ndl_low" = "NDL LOW";
+"alarm.ndl_critical_msg" = "NDL CRITICAL";
+"alarm.ndl_zero" = "NDL 0 — DECO STARTS · FOLLOW STOPS";
+"alarm.ndl_dropping" = "NDL DROPPING";
+"alarm.deco_required" = "DECO REQUIRED";
+"alarm.ceiling_violation" = "CEILING — DO NOT ASCEND";
+"alarm.sensor_delay" = "SENSOR DELAY";
+"alarm.sensor_lost" = "SENSOR LOST";
+"alarm.depth_sensor_limit_near" = "NEAR %@ GAUGE LIMIT";
+"alarm.depth_sensor_limit" = "GAUGE LIMIT %@ — REDUCE DEPTH · USE BACKUP";
+
+/* Onboarding — Safety disclaimer & How to dive (v5 r 2026-05-29) */
+"onboarding.disclaimer.title" = "Safety First";
+"onboarding.disclaimer.body" = "DiveCore is a BACKUP tool, not a replacement for a certified dive computer. Always dive with a certified primary computer and a buddy, within your training limits, using conservative profiles.";
+"onboarding.disclaimer.agree_hint" = "Agree below to continue";
+"onboarding.disclaimer.agree_button" = "Agree & Continue";
+"onboarding.howto.title" = "How to Start a Dive";
+"onboarding.howto.start_title" = "Action Button → Ready";
+"onboarding.howto.start_desc" = "Press the Action Button (or tap Start) to enter Ready Mode. Descending past %@ auto-starts the dive.";
+"onboarding.howto.waterlock_title" = "Water Lock turns on";
+"onboarding.howto.waterlock_desc" = "On entry the screen locks against water. Press and hold the Digital Crown to unlock.";
+"onboarding.howto.end_title" = "Ending the dive";
+"onboarding.howto.end_desc" = "Surface and stay shallow — the dive ends automatically and is saved.";
+"ready.auto_cancel" = "AUTO-CANCEL";
+"ready.auto_start_fmt" = "AUTO-START %d/%ds";
+"label.tank_start" = "START BAR";
+"label.tank_no_transmitter" = "Configured start — no live gauge";
+
+/* v1.2 (2026-06 P1) — Localize hardcoded in-dive deco/stop instructions (KO locale was showing English) */
+"label.total_to_surface" = "TOTAL TO SURFACE";
+"label.surface_interval" = "SURFACE INTERVAL";
+"instr.ascend_to_5m" = "ASCEND TO 5M";
+"instr.descend_to_5m" = "DESCEND TO 5M";
+"instr.above_ceiling" = "ABOVE CEILING! DESCEND NOW";
+"instr.ceiling_violation" = "CEILING VIOLATION!";
+"instr.ascend_to_fmt" = "ASCEND TO %@M";
+"instr.descend_to_fmt" = "DESCEND TO %@M";
+
+/* v1.2 (2026-06 P1) — in-dive DECO bottom-card labels (KO locale was showing English). Format keys take pre-built depth+unit string (m/ft) as %@. */
+"deco.ascend_to_fmt" = "ASCEND TO %@";
+"deco.descend_to_fmt" = "DESCEND TO %@";
+"deco.hold_at_fmt" = "HOLD %@";
+"deco.at" = "AT";
+"deco.remaining" = "REMAINING";
+"deco.stops" = "STOPS";
+"deco.more_stops_fmt" = "+%d more";
+"deco.total_fmt" = "Total %d min to surface";
+"a11y.ascent_rate_mps_fmt" = "Ascent rate %@ meters per second";
+
+/* v1.1.4 logbook relative date */
+"logbook.today" = "Today";
+"logbook.yesterday" = "Yesterday";
+
+
+/* v1.1.x — 예상 잔여 가스(GTR) / estimated gas-time-remaining */
+"label.gas_est_time" = "GAS TIME";
+"label.gas_est_reserve" = "incl. 50 bar reserve · estimate";
+"label.gas_est_verify" = "Always verify with your SPG";
+
+/* v2.0 — 프리다이빙 완성(DNF/스타일/랩 거리/길게 누르기/세션 시간) */
+"freedive.discipline.dnf" = "Dynamic No-Fins (DNF)";
+"freedive.status.dnf" = "Dynamic DNF";
+"freedive.dnf.label" = "Horizontal dive time";
+"freedive.style.cwt" = "CWT — Constant Weight";
+"freedive.style.cwtb" = "CWTB — Bi-Fins";
+"freedive.style.fim" = "FIM — Free Immersion";
+"freedive.set.depth_style" = "Depth style";
+"freedive.set.pool_length" = "Pool length";
+"freedive.hold.stop" = "Hold to stop";
+"freedive.hold.end_session" = "Hold to end session";
+"freedive.lap.label" = "Laps";
+"freedive.lap.target_ref" = "Target %1$d %2$@";
+"a11y.freedive_stop_action" = "Stop";
+"a11y.freedive_end_action" = "End session";
+"a11y.freedive_laps" = "Lap count";
+"freedive.alert.sensor_lost" = "Depth sensor signal lost — depth frozen";
+"a11y.freedive_timer_hint_running" = "Use the Stop action to stop the timer";
+"a11y.freedive_lap_minus" = "Decrease laps";
+"a11y.freedive_lap_plus" = "Increase laps";
+"toast.healthkit_required_freedive_depth" = "Depth freediving needs HealthKit — enable it in iPhone settings";
+"logbook.dive_count_one" = "1 dive";
+"logbook.dive_count_other" = "%d dives";
+
+// ── Phase 4 (Pressure Slate): VNext 종료·요약 ──
+"vnext.hold_to_end" = "Hold to End";
+"vnext.saving" = "Saving…";
+"vnext.saved" = "Saved";
+"vnext.not_saved" = "Not saved";
+"vnext.done" = "Done";
+
+// ── Phase 6 (Pressure Slate): VNext 조작 온보딩 ──
+"onboarding.howto.controls_title" = "Controls While Diving";
+"onboarding.howto.controls_desc" = "Action Button = drop a marker (time + depth, saved to the log) · Digital Crown = switch pages once unlocked. Under Water Lock the screen ignores touch; hold the Crown to unlock it.";
+"onboarding.howto.manual_end_title" = "Manual End";
+"onboarding.howto.manual_end_desc" = "At the surface, hold the Digital Crown to release Water Lock — that ends the dive. It also ends by itself after 2 minutes out of the water.";
+
+// ── P2: VNext VoiceOver 로케일 ──
+"a11y.vnext.depth_format" = "Depth %@%@";
+"a11y.vnext.gas_format" = "Gas %d minutes estimated — verify SPG";
+"a11y.vnext.brief_format" = "Dive brief: %@, %d minutes, %@, GF %@ — plan only, not applied to settings";
+
+// ── P2 재검증: VoiceOver 로케일 ──
+"a11y.vnext.status_ok" = "OK — no active alarms";
+"a11y.dive_ended_unlock" = "Dive ended — hold the Digital Crown to unlock";
+
+// 2026-07-25: VNext 센서 신선도 칩 VoiceOver (표시 텍스트는 계기 영문 고정 — 낭독만 로컬라이즈)
+"a11y.vnext.sensor_lost" = "Sensor lost — depth not updating";
+"a11y.vnext.sensor_stale" = "Sensor delayed %d seconds";
+
+// ── v1.1.7 (2026-08): 최초 실행 권한 사전 허용 시트 (PermissionPrimer) ──
+"permission.primer.title" = "Allow permissions now";
+"permission.primer.desc" = "Under Water Lock the screen can't be touched, so permission prompts during a dive are hard to answer. Allow them now and your dive starts right away.";
+"permission.primer.row_health" = "Health — workout, depth, heart rate, water temperature";
+"permission.primer.row_motion" = "Motion & Fitness — depth sensor and automatic dive detection";
+"permission.primer.row_location" = "Location — entry/exit points in the log";
+"permission.primer.allow" = "Allow now";
+"permission.primer.requesting" = "Requesting…";
+"permission.primer.later" = "Later";
+"permission.primer.footnote" = "You can change these anytime on iPhone: Watch app → Privacy / Health.";
+
+// ── v1.1.7 (2차 감사): 하드코딩 영어/미터 제거 (안전정지 카드·수심한계 알람 칩) ──
+"label.complete" = "COMPLETE";
+"label.holding" = "HOLDING";
+"alarm.depth_limit_fmt" = "%@ SHALLOWER";
+
+/* v2.0 전체 감사: 지도 카드 하드코딩 영어 정정 */
+"map.dive_location" = "DIVE LOCATION";
+"log.entry" = "Entry";
+"log.exit" = "Exit";
+"map.in" = "IN";
+"map.out" = "OUT";
+
+/* v2.0.1 (감사): 오버레이 LAST 로컬라이즈 · 워크아웃 시작 실패 알림 · SURFACE 접근성 */
+"label.last_depth_fmt" = "LAST %@";
+"toast.workout_unavailable_depth_fmt" = "No new depth below %@ — use your backup computer.";
+"a11y.surface_mode_fmt" = "Surface mode. No-fly time %@";
+
+
+/* v2.0.1 (감사 3라운드): 프리다이브 계기 페이지 **전용** 축약 라벨.
+   일반 문구 키(log.dive_time / log.max_depth 등)를 그대로 쓰면 78~88pt 셀에서
+   minimumScaleFactor(0.75)가 걸려 렌더가 8pt 아래로 떨어진다(마스크 너머로 읽히지 않는 크기).
+   그래서 계기 전용으로 분리한다 — 설명 문구까지 짧아지지 않게 하려는 것이다. */
+"freedive.compact.dive_time" = "DIVE TIME";
+"freedive.compact.surface" = "SURFACE";
+"freedive.compact.max_depth" = "MAX DEPTH";
+"freedive.compact.avg_depth" = "AVG DEPTH";
+"freedive.compact.last_dive" = "LAST DIVE";
+"freedive.compact.last_max" = "LAST MAX";
+"freedive.compact.last_avg" = "LAST AVG";
+"freedive.compact.hr" = "HR";
+// 프리다이브 계기 전용 축약 라벨(폭 실측 검증) — 일반 설명 문구와 분리한다.
+"freedive.compact.depth" = "DEPTH";
+"freedive.compact.dives" = "DIVES";
+// 프리다이브 정지·다이나믹 계기 전용 축약 라벨(폭 실측 검증) — 일반 설명 문구와 분리한다.
+"freedive.compact.start_hr" = "START HR";
+"freedive.compact.lowest_hr" = "LOWEST HR";
+"freedive.compact.avg_hr" = "AVG HR";
+"freedive.compact.holds" = "HOLDS";
+"freedive.compact.rest_time" = "REST TIME";
+"freedive.compact.total_time" = "TOTAL TIME";
+"freedive.compact.hold_time" = "HOLD TIME";
+"freedive.compact.last_hold" = "LAST HOLD";
+"freedive.compact.rep_dist" = "REP DIST";
+"freedive.compact.last_rep" = "LAST REP";
+"freedive.compact.last_time" = "LAST TIME";
+"freedive.compact.avg_pace" = "AVG PACE";
+"freedive.compact.laps" = "LAPS";
+"freedive.compact.last_laps" = "LAST LAPS";
+"freedive.compact.pace" = "PACE";
+"freedive.compact.session" = "SESSION";
+"freedive.compact.best_rep" = "BEST REP";
+"freedive.compact.total_laps" = "TOTAL LAPS";
+// v2.0.1 (오너 결정 #2): 센서 상실 hold 오버레이 — 액션 버튼은 오버레이만 접는다(경고는 계속).
+"recovery.no_sensor_action_hint" = "Action Button: view instruments. Warning stays on.";
+
+/* 2.2 lane D */
+/* 테크니컬 히어로 하단 바 — VoiceOver 낭독(화면에는 MAX·AVG·GTR 코드와 값만 그린다) */
+"a11y.bar.gas_mix" = "Breathing gas";
+"a11y.bar.avg_depth" = "Average depth";
+"a11y.bar.gtr_unavailable" = "Estimated gas time not available";
+
+/* 2.2 lane C */
+// 프리다이빙 정보 알림 — 한 줄 배너 라벨(FreediveAlertCue, 폭은 FreediveAlertCueTests가 잰다)과 워치 설정 토글.
+// 휴식 배너는 계기의 휴식 경과 칸과 같은 freedive.compact.rest_time을 쓴다('REST 2:00'이 남은 시간으로 읽혔다).
+"freedive.cue.depth" = "DEPTH";
+"freedive.cue.target" = "TARGET";
+"freedive.cue.time" = "TIME";
+"freedive.alerts.depth" = "Depth alerts";
+"freedive.alerts.time" = "Dive time alerts";
+"freedive.alerts.rest" = "Rest time alert";
+
+/* 2.2 lane B */
+"alarm.cns_warning" = "CNS 80% · EARLY WARNING";
+"alarm.cns_critical" = "CNS 100% · REDUCE PPO₂ WHEN SAFE";
+"a11y.cns_exposure" = "CNS oxygen exposure";
+"a11y.otu_24h" = "Oxygen tolerance units, last 24 hours";
+
+/* v2.2 cns 레인 (오너 결정 2026-09-27 §3) — CNS/OTU */
+"a11y.o2_insufficient_data" = "Not available — not enough data from earlier dives";
+"a11y.o2_model_range_exceeded" = "ppO₂ went above 1.6 — outside the CNS model range";
+"o2.insufficient_data_explanation" = "CNS from earlier dives can't be restored because a recent dive has no complete depth profile or gas record. DiveCore shows — instead of assuming 0. This clears 24 hours after that dive.";
+
+/* 2.2 wave1 watchui (오너 결정 2026-09-27 §12 — 워크아웃 복구 캡슐) */
+"toast.dive_session_restored" = "Depth readings resumed";
+
+/* ==== 2.2 deviceaudit §15 — scuba device gate — begin ==== */
+"device.scuba_unavailable.title" = "Scuba unavailable";
+"device.scuba_unavailable.card" = "Requires Apple Watch Ultra";
+"device.scuba_unavailable.body" = "This Apple Watch can't measure scuba depths, so the scuba dive computer is turned off. It needs Apple Watch Ultra. The freediving modes this watch supports stay available.";
+"device.scuba_unavailable.use_freedive" = "Use Freediving";
+"device.scuba_unavailable.hint" = "Scuba needs Apple Watch Ultra";
+/* ==== 2.2 deviceaudit §15 — scuba device gate — end ==== */
+
+/* 2.3 Datum (datum-watch 레인, 오너 결정 2026-09-27 §1.9) — Ready 점검표. 라벨은 워치 폰트로 폭을 잰다(DatumReadyOverlayTests). ready.alert.motion_off는 안전 문구 — pl/de/nl 원어민 검토 대상. */
+"ready.check.mode" = "MODE";
+"ready.check.water" = "WATER";
+"ready.alert.motion_off" = "Motion & Fitness off — no auto-start";

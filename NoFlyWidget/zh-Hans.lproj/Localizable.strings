@@ -1,0 +1,35 @@
+/* No-Fly Live Activity / Dynamic Island labels — v1.1.4 (2026-06) */
+"TIME REMAINING" = "剩余时间";
+"NO FLY" = "禁止飞行";
+"ACTIVE" = "进行中";
+"FINAL HOUR" = "最后一小时";
+"MAX DEPTH" = "最大深度";
+"DURATION" = "时长";
+"min" = "分钟";
+
+/* 2.2 lane E */
+"widget.min_wait.title" = "最短等待";
+"widget.min_wait.ends_fmt" = "%@ 结束";
+"widget.min_wait.ended" = "最短等待已结束";
+"widget.min_wait.ended_at_fmt" = "已于 %@ 结束";
+"widget.min_wait.none" = "无等待记录";
+"widget.min_wait.gallery_name" = "禁飞最短等待";
+"widget.min_wait.gallery_desc" = "显示已记录潜水的禁飞最短等待还剩多长时间结束。等待越久越保守。";
+"widget.inline.min_wait" = "最短等待";
+"widget.inline.min_wait_ended" = "最短等待结束";
+"widget.inline.min_wait_none" = "无最短等待记录";
+"widget.si.title" = "水面休息";
+"widget.si.none" = "无潜水记录";
+"widget.si.over_48h" = "超过 48 小时";
+"widget.si.gallery_name" = "水面休息";
+"widget.si.gallery_desc" = "显示距上次水肺潜水已过去的时间，以及那次潜水的摘要。";
+"widget.inline.si" = "水面休息";
+"widget.last_dive" = "上次潜水";
+"widget.compact.hours_fmt" = "%d小时";
+"widget.compact.under_hour" = "<1小时";
+"widget.compact.over_48h" = ">48小时";
+"widget.duration_min_fmt" = "%d分钟";
+"MIN. WAIT ENDS IN" = "距最短等待结束";
+"MIN. WAIT ENDED" = "最短等待结束";
+"MIN. ENDED" = "最短已过";
+"MIN. WAIT ENDS" = "最短等待结束时间";

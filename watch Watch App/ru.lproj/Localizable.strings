@@ -1,0 +1,820 @@
+/*
+  Localizable.strings (English)
+  Watch App — DiveComputer
+*/
+
+// App
+"app.name" = "DiveCore";
+
+// Home
+"home.no_dive_history" = "Нет истории погружений";
+
+// Tab Bar
+"tab.home" = "Главная";
+"tab.logbook" = "Журнал";
+"tab.plan" = "План";
+"tab.settings" = "Настройки";
+
+// Settings
+"settings.title" = "Настройки";
+"settings.dive_mode" = "Режим погружения";
+"settings.algorithm" = "Алгоритм";
+"settings.gas" = "Газ";
+"settings.water_type" = "Тип воды";
+"water_type.saltwater" = "Море";
+"water_type.freshwater" = "Бассейн / Пресная";
+"settings.units" = "Единицы";
+"settings.alarms" = "Сигналы";
+"settings.depth_unit" = "Глубина";
+"settings.temp_unit" = "Температура";
+"settings.pressure_unit" = "Давление";
+"settings.target_time" = "Целевое время";
+"settings.target_depth" = "Целевая глубина";
+"settings.min_temp" = "Мин. темп.";
+"settings.restart_onboarding" = "Перезапустить настройку";
+"settings.reset_defaults" = "Сбросить к умолчаниям";
+"settings.alarm_settings" = "Настройки сигналов";
+"settings.target_dive_time" = "Целевое время погружения";
+"settings.min_temp_alert" = "Сигнал мин. темп.";
+
+// Dive Modes
+"dive_mode.scuba" = "Акваланг";
+"dive_mode.freedive" = "Фридайвинг";
+"freedive.discipline.depth" = "Глубина";
+"freedive.profile.pending" = "Запись…";
+"freedive.metric.session" = "Сессия";
+"freedive.metric.lowest_hr" = "Минимальный пульс";
+"freedive.metric.hold" = "Время задержки";
+"freedive.metric.pace" = "Темп";
+"freedive.metric.distance" = "Дистанция";
+"freedive.discipline.static" = "Статика (STA)";
+"freedive.discipline.dynamic" = "Динамика (DYN)";
+
+// Freedive in-dive screen (FreediveMainScreen)
+"freedive.status.diving" = "Погружение %d";
+"freedive.status.surface" = "Поверхность";
+"freedive.status.static" = "Статика STA";
+"freedive.status.dynamic" = "Динамика DYN";
+"freedive.ready.hint" = "Опуститесь, чтобы начать погружение";
+"freedive.rest.enough" = "Отдых OK";
+"freedive.rest.surface" = "Отдых на поверхности";
+"freedive.rest.elapsed" = "Отдых истёк";
+"freedive.rest.recommend" = "Осталось %@ / рек %@";
+"freedive.control.resting" = "Отдых";
+"freedive.control.rest_ok" = "Отдых OK";
+"freedive.control.rest_left" = "Осталось отдыха";
+"freedive.control.rest_time" = "Время отдыха";
+"freedive.control.last_dive" = "Последний нырок";
+"freedive.control.water_lock" = "БЛОКИРОВКА";
+"freedive.stat.last_dive" = "Последнее погружение";
+"freedive.stat.dives" = "Завершено";
+"freedive.stat.max" = "Макс";
+"freedive.stat.last" = "Последнее";
+"freedive.stat.reps" = "Повторы";
+"freedive.stat.best" = "Лучшее";
+"freedive.stat.longest" = "Самое долгое";
+"freedive.col.depth" = "Глубина";
+"freedive.col.distance" = "Дистанция";
+"freedive.col.target" = "Цель";
+"freedive.strip.limit" = "Лимит";
+"freedive.ascent.label" = "Всплытие";
+"a11y.freedive_ascent_rate" = "Скорость всплытия";
+"freedive.alert.target" = "Цель достигнута";
+"freedive.alert.timelimit" = "Лимит времени погружения";
+"freedive.alert.blackout" = "Обнаружен быстрый подъём";
+"freedive.alert.si_short" = "Короткий поверхностный интервал";
+"disclaimer.point5_title" = "Фридайвинг несёт свои риски";
+"disclaimer.point5_desc" = "Никогда не занимайтесь фридайвингом в одиночку. Потеря сознания на всплытии наступает без предупреждения, и приложение её не обнаружит. В режиме фридайвинга отключены сигналы декомпрессии, бездекомпрессионного предела и газа. Погружайтесь только под непосредственным присмотром обученного человека.";
+"disclaimer.accept" = "Понимаю и принимаю";
+"freedive.waterlock.crown" = "КОЛЁСИКО";
+"freedive.waterlock.end_hint" = "Удерживайте колёсико: выход";
+"freedive.alert.still_in_water" = "Ещё в воде — сессия продолжается";
+"freedive.alert.residual_n2" = "Остаточный N₂ — недавнее погружение";
+"freedive.alert.end_surface" = "Всплывите, чтобы завершить сессию";
+"freedive.discipline.title" = "Дисциплина фридайвинга";
+"freedive.set.header" = "Цели и сигналы";
+"freedive.set.target_depth" = "Целевая глубина";
+"freedive.set.max_time" = "Макс. время погружения";
+"freedive.set.si_min" = "Мин. интервал на поверхности";
+"freedive.set.si_multiplier" = "Множитель отдыха";
+"freedive.set.edit_on_phone" = "Значения изменяются на iPhone";
+"freedive.set.sta_target" = "Целевое время задержки";
+"freedive.set.dyn_target" = "Целевая дистанция";
+"freedive.set.alarm_target" = "Сигнал достижения цели";
+"freedive.set.alarm_blackout" = "Оповещение о подъёме";
+"freedive.set.alarm_si" = "Предупреждение о коротком отдыхе";
+"freedive.sta.label" = "Время задержки дыхания";
+"freedive.dyn.label" = "Время горизонтального погружения";
+"freedive.tap.start" = "Коснитесь для старта";
+"freedive.tap.stop" = "Коснитесь для остановки";
+"freedive.tap.restart" = "Коснитесь для перезапуска";
+"freedive.end_session" = "Завершить сессию";
+"freedive.end_prompt.continue" = "Продолжить";
+"freedive.end_prompt.press_again" = "Нажмите ещё раз, чтобы завершить";
+"freedive.end_prompt.title" = "Завершить сессию?";
+
+// Freedive Sub-Modes
+
+// Static Apnea (STA)
+"sta.header" = "СТАТИКА";
+"sta.ready" = "ГОТОВ";
+"sta.hold_number" = "ЗАДЕРЖКА №%d";
+"sta.breathe" = "ДЫШИТЕ";
+"sta.recovery" = "ВОССТАН.";
+"sta.best" = "ЛУЧШЕЕ";
+"sta.total" = "ВСЕГО";
+"sta.reps" = "ПОВТОРЫ";
+"sta.last" = "ПОСЛЕДНЕЕ";
+"sta.stop" = "СТОП";
+"sta.start" = "СТАРТ";
+"sta.next_rep" = "СЛЕД. ПОВТОР";
+"sta.end_session" = "ЗАВЕРШИТЬ СЕССИЮ";
+"sta.tap_to_start" = "Нажмите СТАРТ для начала";
+
+// Dynamic Apnea (DYN)
+"dyn.header" = "ДИНАМИКА";
+"dyn.distance" = "ДИСТАНЦИЯ";
+"dyn.total_format" = "ВСЕГО %d м";
+"dyn.recovery" = "ВОССТАН.";
+"dyn.time" = "ВРЕМЯ";
+"dyn.pool" = "БАССЕЙН";
+"dyn.best" = "ЛУЧШЕЕ";
+"dyn.start" = "СТАРТ";
+"dyn.lap" = "ОТРЕЗОК";
+"dyn.lap_count" = "ОТРЕЗОК %d";
+"dyn.rep_count" = "ПОВТОР %d";
+"dyn.stop" = "СТОП";
+"dyn.last" = "ПОСЛЕДНЕЕ";
+"dyn.last_time" = "ПОСЛЕДНЕЕ ВРЕМЯ";
+"dyn.next_rep" = "СЛЕД. ПОВТОР";
+"dyn.end" = "КОНЕЦ";
+
+// Onboarding — Welcome
+"onboarding.welcome" = "Добро пожаловать";
+"onboarding.tap_to_start" = "Начать";
+"onboarding.tap_screen" = "Коснитесь экрана для начала";
+
+// Onboarding — Mode Selection
+"onboarding.dive_mode" = "Режим погружения";
+"onboarding.scuba_diving" = "Дайвинг с аквалангом";
+"onboarding.scuba_desc" = "Декомпрессия · Оценка газа";
+"onboarding.freedive_desc" = "Глубина · STA · DYN";
+"onboarding.select_mode" = "Выберите режим";
+"onboarding.select_or_swipe" = "Выберите или смахните";
+
+// Onboarding — Gas Settings
+"onboarding.gas_settings" = "Настройки газа";
+"onboarding.gas_type" = "Тип газа";
+"onboarding.normal_air" = "Обычный воздух";
+"onboarding.air_desc" = "Стандартная воздушная смесь.\nПодходит для рекреационного дайвинга.";
+"onboarding.nitrox_desc" = "Воздух, обогащённый кислородом.\nНе погружайтесь глубже MOD, указанной ниже.";
+"onboarding.confirm_settings" = "Подтвердить настройки";
+// v1.2 (2026-06 UX): 가스(TankSetup) 페이지는 탭 진행 제거 — 스와이프 전용 문구로 정정
+"onboarding.tap_or_swipe" = "Смахните вверх";
+"onboarding.no_gas_needed" = "Настройки газа не требуются";
+
+// Onboarding — Ready
+"onboarding.ready" = "Готово!";
+"onboarding.ready_desc" = "Ваш дайв-компьютер готов.\nНажмите старт для начала.";
+"onboarding.start" = "Старт";
+
+// Gas Selection
+"gas.type" = "Тип газа";
+"gas.title" = "Газ";
+"gas.air" = "Воздух";
+"gas.nitrox" = "Nitrox";
+"gas.normal_air" = "Обычный воздух";
+"gas.current_gas" = "Текущий газ";
+"gas.selection_title" = "Выбор газа";
+
+// Logbook
+"logbook.title" = "Журнал";
+"logbook.no_records" = "Нет записей погружений";
+"logbook.start_first" = "Начните своё первое погружение!";
+"logbook.dive_number" = "Погружение №%d";
+"logbook.max_depth" = "Макс. глубина";
+"logbook.avg_depth" = "Сред. глубина";
+"logbook.dive_time" = "Время погружения";
+"logbook.water_temp" = "Темп. воды";
+"logbook.note" = "Заметки";
+"logbook.min_format" = "%d мин";
+"label.ready" = "ГОТОВ";
+"common.start" = "Старт";
+"waterlock.title" = "Водная блокировка";
+"waterlock.unlock" = "Удерживайте Digital Crown,\nчтобы разблокировать";
+"alarm.chip.target_depth" = "Целевая глубина";
+"alarm.chip.target_time" = "Целевое время";
+"alarm.chip.low_temp" = "Низкая темп.";
+"alarm.chip.depth_limit" = "Лимит глубины";
+
+// Temperature Settings
+"temp.current" = "Текущая темп.";
+"temp.source" = "Источник";
+"temp.info" = "Информация о температуре";
+"temp.manual_toggle" = "Использовать ручной ввод";
+"temp.manual_value" = "Темп.: %d°C";
+"temp.manual_settings" = "Ручные настройки";
+"temp.manual_desc" = "Ручной ввод использует фиксированную температуру.";
+"temp.surface_value" = "Темп. на поверхности: %d°C";
+"temp.auto_calibration" = "Калибровка автооценки";
+"temp.calibration_desc" = "Калибровка температуры на поверхности улучшает автооценку на основе глубины.";
+"temp.settings_title" = "Настройки температуры";
+"temp.done" = "Готово";
+
+// Home View
+"home.total_dive_time" = "Общее время погружений (акваланг)";
+"home.total_dives" = "Всего\nпогружений";
+"home.activity_map" = "Карта активности";
+"home.cumulative_depth" = "Суммарная глубина";
+"home.view_all_data" = "Показать все данные";
+"home.start_dive" = "Начать погружение";
+"home.sync_watch" = "Синхронизировать с часами";
+
+// Units
+"unit.min" = "мин";
+"unit.min_suffix" = "мин";
+"unit.meter" = "м";
+"unit.meters" = "м";
+"unit.feet" = "футов";
+"unit.celsius" = "°C";
+"unit.fahrenheit" = "°F";
+"unit.bar" = "бар";
+"unit.psi" = "psi";
+"unit.liter" = "л";
+"unit.liters" = "л";
+"unit.cubic_feet" = "куб. футов";
+"unit.hour" = "ч";
+"unit.minute" = "мин";
+"unit.second" = "с";
+
+// Dive Log
+"log.dive_detail" = "Сведения о погружении";
+"log.dive_profile" = "Профиль погружения";
+"log.details" = "Подробности";
+"log.max_depth" = "Макс. глубина";
+"log.avg_depth" = "Сред. глубина";
+"log.duration" = "Длительность";
+"log.temp" = "Темп.";
+"log.no_depth_data" = "Нет данных глубины";
+"log.depth_on_iphone" = "Профиль сохранён на iPhone";
+"log.avg_hr" = "Сред. ЧСС";
+"log.max_hr" = "Макс. ЧСС";
+"log.max_ascent" = "Макс. всплытие";
+"log.dive_time" = "Время погружения";
+"log.avg_sac" = "Сред. SAC";
+"log.gas_usage" = "Расход газа";
+"log.start_pressure" = "Начальное давление";
+"log.end_pressure" = "Конечное давление";
+"log.usage" = "Расход";
+"log.tank_type" = "Тип баллона";
+"log.tank_volume" = "Объём баллона";
+"log.dive_number" = "Погружение №";
+"log.time" = "Время";
+"log.start_time" = "Время начала";
+
+// Conservative Settings
+"conservative.algorithm_factor" = "Фактор алгоритма";
+"conservative.ppo2_dive" = "PPO₂ погружения";
+"conservative.aggressive" = "Агрессивный";
+"conservative.moderate" = "Умеренный";
+"conservative.safe" = "Консервативный";
+"conservative.conservative" = "Консервативный";
+"conservative.standard" = "Стандартный";
+"conservative.conservative_desc" = "Самый консервативный. Рекомендуется новичкам.";
+"conservative.standard_desc" = "Сбалансированная консервативность для рекреационного дайвинга.";
+"conservative.aggressive_desc" = "Наименее консервативный. Только для опытных дайверов.";
+
+// Alarm Settings
+"alarm.target_dive_time" = "Целевое время погружения";
+"alarm.target_depth" = "Целевая глубина";
+"alarm.deco_time_remaining" = "Оставшееся время деко";
+"alarm.min_temperature" = "Мин. температура";
+
+// General Settings
+"general.depth" = "Глубина";
+"general.weight" = "Вес";
+"general.temperature" = "Температура";
+"general.pressure" = "Давление";
+"general.volume" = "Объём";
+"general.reset_defaults" = "Сбросить к умолчаниям";
+
+// Buttons
+"button.ok" = "OK";
+"button.cancel" = "Отмена";
+"button.save" = "Сохранить";
+"button.delete" = "Удалить";
+"button.done" = "Готово";
+"button.apply" = "Применить";
+"button.reset" = "Сбросить";
+
+// AI Analysis — Scuba Summary
+"analysis.summary.excellent" = "Очень стабильное и хорошо управляемое погружение.";
+"analysis.summary.good" = "В целом хорошее погружение.";
+"analysis.summary.caution" = "Некоторые участки этого погружения требовали осторожности.";
+"analysis.summary.warning" = "На нескольких участках обнаружены признаки риска.";
+
+// AI Analysis — Stress Triggers
+"analysis.stress.hr_spike" = "В зоне %d м наблюдался скачок частоты пульса.";
+"analysis.stress.rapid_ascent" = "Были участки, где рекомендуемая скорость всплытия была превышена.";
+"analysis.stress.cold_exposure" = "Обнаружен стресс от воздействия холодной воды.";
+"analysis.stress.ndl_approach" = "Были участки, приближающиеся к бездекомпрессионному пределу.";
+"analysis.stress.depth_oscillation" = "Обнаружены значительные колебания глубины.";
+
+// AI Analysis — SAC Comparison
+"analysis.sac.high" = "Вы израсходовали на %d%% больше воздуха, чем в среднем.";
+"analysis.sac.low" = "Вы израсходовали на %d%% меньше воздуха, чем в среднем.";
+
+// AI Analysis — Scuba Recommendations
+"analysis.rec.rapid_ascent" = "Тренируйтесь поддерживать скорость всплытия ниже 9 м/мин.";
+"analysis.rec.hr_spike" = "Тренируйте контролируемое дыхание на стрессовых участках.";
+"analysis.rec.ndl_approach" = "Начинайте всплытие, имея достаточный запас NDL.";
+"analysis.rec.cold_exposure" = "Обнаружено воздействие холодной воды. Обеспечьте надлежащую теплозащиту.";
+"analysis.rec.depth_oscillation" = "Обнаружены колебания глубины. Потренируйтесь держать постоянную глубину.";
+"analysis.rec.high_sac" = "Ваш расход воздуха был выше обычного. Тренируйте более медленные движения под водой.";
+"analysis.rec.excellent" = "Отличное погружение. Сохраняйте текущий стиль.";
+"analysis.rec.rest_2h" = "Перед следующим погружением рекомендуется поверхностный интервал минимум 2 часа.";
+"analysis.rec.rest_1h" = "Перед следующим погружением рекомендуется поверхностный интервал минимум 1 час.";
+
+// AI Analysis — Empty Reports
+"analysis.empty.summary" = "Недостаточно данных для анализа.";
+"analysis.empty.recommendation" = "Анализ станет доступен после сбора данных погружения.";
+
+// AI Analysis — Freedive Summary
+
+// AI Analysis — Freedive Recommendations
+
+// AI Analysis — Freedive Empty Reports
+
+// Watch Auth Gate
+"watch.auth_gate.title" = "Требуется настройка на iPhone";
+"watch.auth_gate.signin" = "Вход через Apple";
+"watch.auth_gate.subscription" = "Подписка Pro";
+"watch.auth_gate.done" = "Готово";
+"watch.auth_gate.required" = "Войдите на iPhone";
+"watch.auth_gate.active" = "Активна";
+"watch.auth_gate.needed" = "Требуется подписка";
+"watch.auth_gate.instruction" = "Войдите и оформите подписку\nв приложении DiveCore на iPhone.";
+"watch.auth_gate.signin_instruction" = "Войдите через Apple\nв приложении DiveCore на iPhone.\nУже сделано? Откройте DiveCore\nна iPhone один раз для синхронизации.";
+"watch.auth_gate.phone_connected" = "iPhone подключён";
+"watch.auth_gate.phone_disconnected" = "iPhone не подключён";
+
+// Display Customization — Layout Styles
+"display.layout.gauge" = "Манометр";
+"display.layout.minimal" = "Минимальный";
+"display.layout.technical" = "Технический";
+
+// Display Customization — Color Themes
+"display.theme.classic_dark" = "Классический тёмный";
+"display.theme.ocean_blue" = "Океанский синий";
+"display.theme.garmin" = "Garmin";
+"display.theme.mk3i" = "Shearwater";
+"display.theme.high_contrast" = "Высокий контраст";
+
+// Display Customization — Data Fields
+"display.field.depth" = "Глубина";
+"display.field.max_depth" = "Макс. глубина";
+"display.field.avg_depth" = "Сред. глубина";
+"display.field.ndl" = "NDL";
+"display.field.dive_time" = "Время погружения";
+"display.field.water_temp" = "Темп. воды";
+"display.field.ascent_rate" = "Скорость всплытия";
+"display.field.heart_rate" = "Частота пульса";
+"display.field.tissue_load" = "Насыщение тканей";
+"display.field.safety_stop" = "Остановка безопасности";
+"display.field.gf" = "GF";
+"display.field.dive_count" = "Кол-во погружений";
+"display.field.surface_interval" = "Поверхностный интервал";
+
+// Disclaimer
+"disclaimer.not_certified" = "Это приложение не заменяет сертифицированный дайв-компьютер. Используйте только для рекреационной помощи в дайвинге и ведения журнала.";
+
+// Display Customization — Alert Styles
+"display.alert.vibration" = "Только вибрация";
+"display.alert.color_flash" = "Цветовая вспышка";
+"display.alert.text_banner" = "Текстовый баннер";
+"display.alert.all" = "Всё";
+
+// v3.3/v3.4 — Common Actions
+"common.ok" = "OK";
+"common.cancel" = "Отмена";
+"common.close" = "Закрыть";
+"common.i_understand" = "Я понимаю";
+"common.reset" = "Сбросить";
+
+// v3.3/v3.4 — Dive Flow
+"dive.end_confirmation" = "ЗАВЕРШИТЬ ПОГРУЖЕНИЕ?";
+"dive.end_button" = "ЗАВЕРШИТЬ";
+"dive.continue_button" = "ПРОДОЛЖИТЬ";
+
+// v3.3/v3.4 — Deco Violation
+"deco.violation.body" = "Достигли поверхности без\nзавершения декомпрессионных остановок";
+"deco.violation.lockout" = "Блокировка погружений на 24 ч";
+"deco.violation.advisory" = "Достаточно отдохните перед следующим погружением";
+
+// v3.3/v3.4 — Alarm Banner
+"alarm.tap_to_ack" = "КАСАНИЕ";
+"alarm.ppo2_high" = "PPO₂ ВЫСОКОЕ";
+"alarm.ppo2_danger" = "PPO₂ ВЫСОКОЕ · СНИЗЬТЕ PPO₂, КОГДА БЕЗОПАСНО";
+"alarm.safety_stop_fmt" = "ОСТАНОВКА БЕЗОПАСНОСТИ %d:%02d";
+"alarm.safety_stop_return_fmt" = "ВЕРНИТЕСЬ НА %@ %d:%02d";
+"alarm.safety_stop_complete" = "ОСТАНОВКА БЕЗОПАСНОСТИ ЗАВЕРШЕНА";
+
+// v3.3/v3.4 — Battery Warnings
+"battery.critical_warning" = "ЗАВЕРШИТЕ ПОГРУЖЕНИЕ — БАТАРЕЯ %d%%";
+"battery.low_warning" = "НИЗКИЙ ЗАРЯД %d%%";
+"battery.caution_warning" = "БАТАРЕЯ %d%%";
+
+// v3.3/v3.4 — Alert Dialogs
+"alert.ppo2_toxicity.title" = "⚠️ Риск кислородного отравления";
+"alert.ppo2_dive.body" = "PPO₂ 1.50+ выше рекреационных пределов.\nКислородное отравление может вызвать судорогу CNS под водой.\nТолько для опытных технических дайверов.";
+"alert.ppo2_deco.title" = "⚠️ Высокое деко PPO₂";
+"alert.ppo2_deco.body" = "PPO₂ 1.60 на декомпрессионных остановках агрессивно.\nПовышенный риск отравления кислородом (CNS).\nУбедитесь, что у вас есть деко-подготовка.";
+"alert.reset_defaults.title" = "Сбросить к умолчаниям?";
+"alert.reset_defaults.body" = "Все настройки будут восстановлены к умолчаниям:\n• Баллон: Воздух 21%, 12 л, 200 бар\n• GF 40/80\n• PPO₂ 1.40 / 1.60\n\nЭто нельзя отменить.";
+"common.restart" = "Перезапустить";
+"alert.restart_onboarding.title" = "Перезапустить ознакомление?";
+"alert.restart_onboarding.body" = "Экраны ознакомления будут показаны снова. После завершения вы вернётесь на главный экран.";
+
+/* v1.2 (2026-06 실사용 잔여) — Retention cleanup (synced detail data) */
+"settings.storage" = "Хранилище";
+"settings.cleanup_synced" = "Очистить синхронизированные подробные данные";
+"settings.cleanup_synced.desc" = "Удаляет детальные данные маршрута/глубины из погружений, уже переданных на iPhone и старше 6 месяцев. Данные частоты пульса и сводки погружений всегда сохраняются.";
+"common.clean_up" = "Очистить";
+"alert.cleanup_synced.title" = "Очистить подробные данные?";
+"alert.cleanup_synced.body" = "Детальные данные (маршрут/глубина) %d погружения(й) старше 6 месяцев и уже переданных на iPhone будут удалены с часов — освободится около %.1f МБ.\nСводки, данные частоты пульса и сами журналы сохраняются. Детальные данные остаются в приложении на iPhone.";
+"alert.cleanup_synced.done.title" = "Очистка завершена";
+"alert.cleanup_synced.done.body" = "Очищено погружений: %d — освобождено около %.1f МБ.";
+"alert.cleanup_synced.failed.body" = "Не удалось сохранить очистку. Данные не изменены. Повторите попытку.";
+"alert.cleanup_synced.none.title" = "Нечего очищать";
+"alert.cleanup_synced.none.body" = "Пока нет подходящих погружений. Очистить можно только детальные данные маршрута/глубины из погружений, переданных на iPhone и старше 6 месяцев.";
+
+// v3.3/v3.4 — Settings Warnings
+"settings.ppo2.dive_warning" = "⚠️ Риск кислородного отравления — только для опытных дайверов";
+
+// Accessibility — VoiceOver labels
+"a11y.current_depth" = "Текущая глубина";
+"a11y.max_depth" = "Максимальная глубина";
+"a11y.dive_time" = "Время погружения";
+"a11y.ndl" = "Бездекомпрессионный предел";
+"a11y.ascent_rate" = "Скорость всплытия";
+"a11y.ascending" = "всплытие";
+"a11y.descending" = "погружение";
+"a11y.water_temp" = "Температура воды";
+"a11y.heart_rate" = "Частота пульса";
+"a11y.open_circuit_mode" = "Режим погружения с открытым контуром";
+"a11y.start_dive" = "Начать погружение";
+"a11y.start_dive_hint" = "Открывает дайв-компьютер";
+"a11y.logbook" = "Журнал погружений";
+"a11y.logbook_hint" = "Просмотр прошлых погружений";
+"a11y.settings" = "Настройки";
+"a11y.alarm_banner" = "Сигнал: %@. Дважды коснитесь для подтверждения.";
+"a11y.battery_warning" = "Предупреждение о батарее: %d процентов";
+"a11y.unlimited" = "Без ограничений";
+"a11y.meters_per_minute" = "%@ метров в минуту";
+"a11y.minutes_value" = "%d минут";
+"a11y.signin_required" = "Требуется вход. Завершите вход через Apple на iPhone.";
+"a11y.phone_connected" = "iPhone подключён";
+"a11y.phone_disconnected" = "iPhone отключён";
+"a11y.freedive_timer" = "Таймер фридайвинга";
+"a11y.freedive_timer_running" = "Идёт";
+"a11y.freedive_timer_stopped" = "Остановлен";
+"a11y.freedive_timer_hint" = "Дважды коснитесь, чтобы запустить";
+"a11y.freedive_end" = "Завершить сессию";
+"a11y.freedive_end_hint" = "Сохраняет сессию и возвращает в меню";
+"a11y.freedive_cancel_hint" = "Отменяет сессию и возвращает в меню";
+
+/* Logbook (v3.4) */
+"logbook.empty.title" = "Нет журналов погружений";
+"logbook.empty.body" = "Начните своё первое погружение,\nчтобы записать журнал";
+"logbook.start_dive_button" = "НАЧАТЬ ПОГРУЖЕНИЕ";
+"logbook.unsaved.title" = "Не сохранено погружений: %d";
+"logbook.unsaved.body" = "Повторим, когда хранилище будет доступно";
+"logbook.unsaved.retry_now" = "Коснитесь, чтобы повторить сейчас";
+/* v1.1.2 (2026-06): 워치 로그북 단건 삭제 확인 */
+"logbook.delete.confirm_title" = "Удалить этот журнал погружения?";
+"logbook.delete.failed_title" = "Не удалось удалить";
+"logbook.delete.failed_body" = "Журнал остаётся на этих часах. Проверьте память и повторите попытку.";
+
+/* v1.2 (2026-06 실사용 잔여): SwiftData 스토어 격리 1회 고지 */
+"logbook.quarantine.notice" = "Предыдущие журналы заархивированы — копия может быть на вашем iPhone";
+
+/* Ready Mode water type indicator (v4.0.3) */
+"ready.water_sea" = "МОРЕ";
+"ready.water_fresh" = "ПРЕСНАЯ";
+
+/* Auth Gate retry (v3.4) */
+"authgate.retry_button" = "Повторить подключение";
+
+/* v4.0.8 (audit fixes U2/U4/U5/U6/U7/U8/M9) */
+"label.depth" = "ГЛУБИНА";
+"label.ndl" = "NDL";
+"compass.unavailable" = "Компас недоступен";
+"compass.permission_needed" = "Нужен доступ к геопозиции";
+"label.ascent_rate" = "СКОР. ВСПЛ.";
+"label.breathing_gas" = "ДЫХАТЕЛЬНЫЙ ГАЗ";
+"label.compass" = "КОМПАС";
+"label.lockout" = "БЛОКИРОВКА";
+"label.deco_violation" = "НАРУШЕНИЕ ДЕКО";
+"label.dive_blocked" = "Погружение заблокировано";
+"label.depth_profile" = "ПРОФИЛЬ ГЛУБИНЫ";
+"label.ppo2_dive" = "PPO₂ погружения";
+"label.ppo2_deco" = "PPO₂ деко";
+"label.ndl_warning" = "НИЗКИЙ NDL";
+"label.ndl_critical" = "ОПАСНОСТЬ";
+
+/* v5 p (2026-05-28): V5 design labels */
+"label.tts" = "TTS";
+"label.stop_at" = "ОСТАНОВКА НА";
+"label.max" = "МАКС";
+"label.temp" = "ТЕМП.";
+"label.gas" = "ГАЗ";
+"label.safety_stop" = "ОСТ. БЕЗОПАСНОСТИ";
+"label.deco_stop" = "ДЕКО-ОСТАНОВКА";
+"label.bearing" = "ПЕЛЕНГ";
+"label.tank" = "БАЛЛОН";
+"label.surface" = "ПОВЕРХНОСТЬ";
+"label.no_fly_time" = "ВРЕМЯ «НЕ ЛЕТАТЬ»";
+"label.desat" = "РАССЫЩЕНИЕ";
+"ready.action_button_hint" = "Кнопка действия → Погружение";
+"ready.crown_unlock_hint" = "Удерживайте Digital Crown, чтобы разблокировать и выйти из режима готовности";
+"recovery.no_sensor_title" = "НЕТ ДАТЧИКА ГЛУБИНЫ";
+"recovery.no_sensor_ascend" = "Перейдите на резервный компьютер и следуйте ему, включая остановки.";
+"recovery.no_sensor_end_hint" = "Удерживайте колёсико до разблокировки, затем коснитесь экрана.";
+"alarm.safety_stop_incomplete" = "ОСТАНОВКА БЕЗОПАСНОСТИ НЕ ЗАВЕРШЕНА";
+"settings.gf_locked_during_dive" = "GF заблокирован во время погружения — применится к следующему погружению";
+"watch.auth_gate.pro_subscription" = "Подписка Pro";
+"watch.auth_gate.pro_active" = "Активна";
+"watch.auth_gate.pro_required" = "Требуется (подпишитесь на iPhone)";
+"watch.auth_gate.pro_expired" = "Истекла (продлите на iPhone)";
+"watch.action_button_onboarding_required" = "Сначала завершите ознакомление";
+"watch.action_button_pro_required" = "Требуется подписка Pro";
+"lockout.long_press_override" = "Удерживайте 5 с для отмены (только при ложном срабатывании)";
+
+/* PPO₂ onboarding step (M3) */
+"onboarding.ppo2.title" = "Кислородные пределы";
+"onboarding.ppo2.desc" = "Более высокое PPO₂ сокращает допустимое время воздействия кислорода на глубине. NOAA рекомендует 1.40 рабочее / 1.60 деко-резерв.";
+"onboarding.ppo2.working_default" = "1.40 бар — рекомендуется для обычного дайвинга";
+"onboarding.ppo2.deco_default" = "1.60 бар — резерв для декомпрессионного газа";
+
+"gas.pressure" = "Давление";
+
+/* Permission / sensor overlay (v5 r 2026-05-29) */
+"permission.denied.title" = "Требуются разрешения «Здоровья»";
+"permission.unsupported.title" = "Датчик глубины не поддерживается";
+"permission.status.title" = "Статус датчиков";
+"permission.denied.guidance" = "Настройки → Здоровье → DiveCore →\nразрешите доступ к глубине, частоте пульса и тренировкам";
+"permission.unsupported.guidance" = "Эксклюзивная функция Apple Watch Ultra\nДругие модели поддерживают только симуляцию";
+"permission.denied.blocked" = "Режим погружения заблокирован";
+"permission.unsupported.blocked" = "Реальные погружения недоступны";
+"permission.row.depth_cm" = "Измерение глубины (CM)";
+"permission.row.hr" = "Мониторинг частоты пульса";
+"permission.row.depth_hk" = "Запись глубины (HK)";
+"permission.row.workout" = "Сохранение тренировки";
+"permission.row.depth_sensor" = "Датчик глубины";
+"permission.row.temp_sensor" = "Датчик темп. воды";
+"permission.row.hr_hk" = "Частота пульса (HK)";
+/* v1.2 (2026-06 판정): permission-denied recovery — retry + iPhone-side guidance (watchOS has no Settings deep-link) */
+"permission.denied.open_settings_hint" = "На iPhone: приложение Watch -> Здоровье -> DiveCore (или Здоровье -> Общий доступ), чтобы разрешить доступ";
+"permission.denied.retry" = "Повторить";
+"sensor.status.ready" = "Все датчики готовы — погружение разрешено";
+"sensor.status.permission_pending" = "Запрос разрешений…";
+"sensor.status.permission_denied" = "Требуется разрешение приложения «Здоровье»";
+"sensor.status.debug" = "Режим отладки — симуляция";
+"sensor.status.unsupported" = "Датчик глубины не поддерживается на этом устройстве";
+
+/* v1.2 (2026-06 실사용 점검): Motion & Fitness denied — auto dive detection unavailable toast */
+"permission.motion.denied.toast" = "Движение и фитнес выкл. — автоопределение погружения отключено. Начните кнопкой действия.";
+
+/* v1.2 (2026-06 점검9): Altitude detected at Ready entry — conservative-mode notice toast */
+"toast.altitude_conservative" = "Обнаружена высота — консервативный режим";
+
+/* v1.2 (2026-06 P0): HealthKit required to start a scuba dive — CM water submersion caps ~6m, deeper depth needs the .underwaterDiving HK workout */
+"toast.healthkit_required_scuba" = "Требуется HealthKit — включите на iPhone (Настройки) для глубины более %@";
+"label.dive_complete" = "ПОГРУЖЕНИЕ ЗАВЕРШЕНО";
+"label.diving" = "ПОГРУЖЕНИЕ";
+"label.water_lock_on" = "ВОДНАЯ БЛОКИРОВКА ВКЛ.";
+"label.unlocked" = "РАЗБЛОКИРОВАНО";
+"label.still_submerged" = "ВСЁ ЕЩЁ ПОД ВОДОЙ";
+"predive.healthkit_off_hint" = "HealthKit выкл. — старт погружения недоступен";
+
+/* Alarm banner messages (v5 r 2026-05-29) */
+"alarm.ascent_caution" = "ЗАМЕДЛИТЕСЬ";
+"alarm.ascent_warning" = "СЛИШКОМ БЫСТРОЕ ВСПЛЫТИЕ";
+"alarm.ascent_critical" = "ОПАСНОСТЬ: БЫСТРОЕ ВСПЛЫТИЕ";
+"alarm.ndl_low" = "НИЗКИЙ NDL";
+"alarm.ndl_critical_msg" = "КРИТИЧЕСКИЙ NDL";
+"alarm.ndl_zero" = "NDL 0 — НАЧАЛО ДЕКО · СОБЛЮДАЙТЕ ОСТАНОВКИ";
+"alarm.ndl_dropping" = "NDL ПАДАЕТ";
+"alarm.deco_required" = "ТРЕБУЕТСЯ ДЕКО";
+"alarm.ceiling_violation" = "ПОТОЛОК — НЕ ВСПЛЫВАЙТЕ";
+"alarm.sensor_delay" = "ЗАДЕРЖКА ДАТЧИКА";
+"alarm.sensor_lost" = "ДАТЧИК ПОТЕРЯН";
+"alarm.depth_sensor_limit_near" = "БЛИЗКО К ПРЕДЕЛУ %@";
+"alarm.depth_sensor_limit" = "ПРЕДЕЛ %@ — УМЕНЬШИТЕ ГЛУБИНУ · РЕЗЕРВ";
+
+/* Onboarding — Safety disclaimer & How to dive (v5 r 2026-05-29) */
+"onboarding.disclaimer.title" = "Безопасность прежде всего";
+"onboarding.disclaimer.body" = "DiveCore — это РЕЗЕРВНЫЙ инструмент, а не замена сертифицированного дайв-компьютера. Всегда ныряйте с сертифицированным основным компьютером и напарником, в пределах вашей подготовки, используя консервативные профили.";
+"onboarding.disclaimer.agree_hint" = "Согласитесь ниже, чтобы продолжить";
+"onboarding.disclaimer.agree_button" = "Согласиться и продолжить";
+"onboarding.howto.title" = "Как начать погружение";
+"onboarding.howto.start_title" = "Кнопка действия → Готовность";
+"onboarding.howto.start_desc" = "Нажмите кнопку действия (или коснитесь «Старт»), чтобы войти в режим готовности. Опускание ниже %@ автоматически начинает погружение.";
+"onboarding.howto.waterlock_title" = "Включается водная блокировка";
+"onboarding.howto.waterlock_desc" = "При погружении экран блокируется от воды. Нажмите и удерживайте Digital Crown, чтобы разблокировать.";
+"onboarding.howto.end_title" = "Завершение погружения";
+"onboarding.howto.end_desc" = "Всплывите и оставайтесь на мелководье — погружение завершится автоматически и сохранится.";
+"ready.auto_cancel" = "АВТООТМЕНА";
+"ready.auto_start_fmt" = "АВТОСТАРТ %d/%d с";
+"label.tank_start" = "СТАРТ БАР";
+"label.tank_no_transmitter" = "Заданный старт — без живого манометра";
+
+/* v1.2 (2026-06 P1) — Localize hardcoded in-dive deco/stop instructions (KO locale was showing English) */
+"label.total_to_surface" = "ВСЕГО ДО ПОВЕРХНОСТИ";
+"label.surface_interval" = "ПОВЕРХНОСТНЫЙ ИНТЕРВАЛ";
+"instr.ascend_to_5m" = "ВСПЛЫВИТЕ НА 5М";
+"instr.descend_to_5m" = "ОПУСТИТЕСЬ НА 5М";
+"instr.above_ceiling" = "ВЫШЕ ПОТОЛКА! ОПУСТИТЕСЬ СЕЙЧАС";
+"instr.ceiling_violation" = "НАРУШЕНИЕ ПОТОЛКА!";
+"instr.ascend_to_fmt" = "ВСПЛЫВИТЕ НА %@М";
+"instr.descend_to_fmt" = "ОПУСТИТЕСЬ НА %@М";
+
+/* v1.2 (2026-06 P1) — in-dive DECO bottom-card labels (KO locale was showing English). Format keys take pre-built depth+unit string (m/ft) as %@. */
+"deco.ascend_to_fmt" = "ВСПЛЫВИТЕ НА %@";
+"deco.descend_to_fmt" = "ОПУСТИТЕСЬ НА %@";
+"deco.hold_at_fmt" = "ДЕРЖИТЕ %@";
+"deco.at" = "НА";
+"deco.remaining" = "ОСТАЛОСЬ";
+"deco.stops" = "ОСТАНОВКИ";
+"deco.more_stops_fmt" = "+%d ещё";
+"deco.total_fmt" = "Всего %d мин до пов.";
+"a11y.ascent_rate_mps_fmt" = "Скорость всплытия %@ метров в секунду";
+
+/* v1.1.4 logbook relative date */
+"logbook.today" = "Сегодня";
+"logbook.yesterday" = "Вчера";
+
+
+/* v1.1.x — 예상 잔여 가스(GTR) / estimated gas-time-remaining */
+"label.gas_est_time" = "ВРЕМЯ ГАЗА";
+"label.gas_est_reserve" = "вкл. резерв 50 bar · оценка";
+"label.gas_est_verify" = "Всегда проверяйте по манометру";
+
+/* v2.0 — 프리다이빙 완성(DNF/스타일/랩 거리/길게 누르기/세션 시간) */
+"freedive.discipline.dnf" = "Динамика без ласт (DNF)";
+"freedive.status.dnf" = "Динамика DNF";
+"freedive.dnf.label" = "Время горизонт. нырка";
+"freedive.style.cwt" = "CWT — Constant Weight";
+"freedive.style.cwtb" = "CWTB — Bi-Fins";
+"freedive.style.fim" = "FIM — Free Immersion";
+"freedive.set.depth_style" = "Стиль дисциплины";
+"freedive.set.pool_length" = "Длина бассейна";
+"freedive.hold.stop" = "Удерживайте для остановки";
+"freedive.hold.end_session" = "Удерживайте для завершения";
+"freedive.lap.label" = "Отрезки";
+"freedive.lap.target_ref" = "Цель %1$d %2$@";
+"a11y.freedive_stop_action" = "Стоп";
+"a11y.freedive_end_action" = "Завершить сессию";
+"a11y.freedive_laps" = "Число отрезков";
+"freedive.alert.sensor_lost" = "Нет сигнала датчика — глубина заморожена";
+"a11y.freedive_timer_hint_running" = "Для остановки используйте действие «Стоп»";
+"a11y.freedive_lap_minus" = "Уменьшить отрезки";
+"a11y.freedive_lap_plus" = "Увеличить отрезки";
+"toast.healthkit_required_freedive_depth" = "Для глубины нужен HealthKit — включите на iPhone";
+"logbook.dive_count_one" = "1 погружение";
+"logbook.dive_count_other" = "%d погр.";
+
+// ── Phase 4 (Pressure Slate): VNext 종료·요약 ──
+"vnext.hold_to_end" = "Удерживайте для завершения";
+"vnext.saving" = "Сохранение…";
+"vnext.saved" = "Сохранено";
+"vnext.not_saved" = "Не сохранено";
+"vnext.done" = "Готово";
+
+// ── Phase 6 (Pressure Slate): VNext 조작 온보딩 ──
+"onboarding.howto.controls_title" = "Управление во время погружения";
+"onboarding.howto.controls_desc" = "Кнопка действия — метка (время и глубина, сохраняется в журнал) · Digital Crown — переключение страниц после разблокировки. При блокировке от воды экран игнорирует касания; удерживайте колёсико, чтобы снять блокировку.";
+"onboarding.howto.manual_end_title" = "Ручное завершение";
+"onboarding.howto.manual_end_desc" = "На поверхности удерживайте Digital Crown, чтобы снять блокировку от воды, — погружение завершится. Через 2 минуты вне воды оно завершится и само.";
+
+// ── P2: VNext VoiceOver 로케일 ──
+"a11y.vnext.depth_format" = "Глубина %@%@";
+"a11y.vnext.gas_format" = "Газ: примерно %d мин — сверьтесь с манометром";
+"a11y.vnext.brief_format" = "Бриф: %@, %d мин, %@, GF %@ — только показ, не применено";
+
+// ── P2 재검증: VoiceOver 로케일 ──
+"a11y.vnext.status_ok" = "Норма — активных тревог нет";
+"a11y.dive_ended_unlock" = "Конец погружения — удерживайте колёсико для разблокировки";
+
+// 2026-07-25: VNext 센서 신선도 칩 VoiceOver (표시 텍스트는 계기 영문 고정 — 낭독만 로컬라이즈)
+"a11y.vnext.sensor_lost" = "Датчик потерян — глубина не обновляется";
+"a11y.vnext.sensor_stale" = "Задержка датчика: %d с";
+
+// ── v1.1.7 (2026-08): 최초 실행 권한 사전 허용 시트 (PermissionPrimer) ──
+"permission.primer.title" = "Разрешить доступ сейчас";
+"permission.primer.desc" = "При блокировке от воды экран не реагирует на касания, поэтому отвечать на запросы разрешений во время погружения сложно. Разрешите сейчас — и погружение начнётся сразу.";
+"permission.primer.row_health" = "Здоровье — тренировка, глубина, пульс, температура воды";
+"permission.primer.row_motion" = "Движение и фитнес — датчик глубины и автоматическое обнаружение погружения";
+"permission.primer.row_location" = "Геопозиция — точки входа/выхода в журнале";
+"permission.primer.allow" = "Разрешить сейчас";
+"permission.primer.requesting" = "Запрос…";
+"permission.primer.later" = "Позже";
+"permission.primer.footnote" = "Изменить можно в любое время на iPhone: приложение Watch → Конфиденциальность / Здоровье.";
+
+// ── v1.1.7 (2차 감사): 하드코딩 영어/미터 제거 (안전정지 카드·수심한계 알람 칩) ──
+"label.complete" = "ГОТОВО";
+"label.holding" = "УДЕРЖАНИЕ";
+"alarm.depth_limit_fmt" = "%@ МЕЛЬЧЕ";
+
+/* v2.0 전체 감사: 지도 카드 하드코딩 영어 정정 */
+"map.dive_location" = "МЕСТО ПОГРУЖЕНИЯ";
+"log.entry" = "Вход";
+"log.exit" = "Выход";
+"map.in" = "ВХОД";
+"map.out" = "ВЫХ";
+
+/* v2.0.1 (감사): 오버레이 LAST 로컬라이즈 · 워크아웃 시작 실패 알림 · SURFACE 접근성 */
+"label.last_depth_fmt" = "ПОСЛЕДНЯЯ %@";
+"toast.workout_unavailable_depth_fmt" = "Нет новой глубины ниже %@ — используйте резервный компьютер.";
+"a11y.surface_mode_fmt" = "Режим поверхности. Запрет полёта %@";
+
+
+/* v2.0.1 (감사 3라운드): 프리다이브 계기 페이지 **전용** 축약 라벨.
+   일반 문구 키(log.dive_time / log.max_depth 등)를 그대로 쓰면 78~88pt 셀에서
+   minimumScaleFactor(0.75)가 걸려 렌더가 8pt 아래로 떨어진다(마스크 너머로 읽히지 않는 크기).
+   그래서 계기 전용으로 분리한다 — 설명 문구까지 짧아지지 않게 하려는 것이다. */
+"freedive.compact.dive_time" = "ВРЕМЯ";
+"freedive.compact.surface" = "ОТДЫХ";
+"freedive.compact.max_depth" = "МАКС. ГЛ.";
+"freedive.compact.avg_depth" = "СРЕД. ГЛУБ.";
+"freedive.compact.last_dive" = "ПОСЛ. ВР.";
+"freedive.compact.last_max" = "ПОСЛ. МАК.";
+"freedive.compact.last_avg" = "ПОСЛ. СРЕД.";
+"freedive.compact.hr" = "ЧСС";
+// 프리다이브 계기 전용 축약 라벨(폭 실측 검증) — 일반 설명 문구와 분리한다.
+"freedive.compact.depth" = "ГЛУБИНА";
+"freedive.compact.dives" = "ПОГРУЖ.";
+// 프리다이브 정지·다이나믹 계기 전용 축약 라벨(폭 실측 검증) — 일반 설명 문구와 분리한다.
+"freedive.compact.start_hr" = "ЧСС СТАРТ";
+"freedive.compact.lowest_hr" = "МИН. ЧСС";
+"freedive.compact.avg_hr" = "СРЕД. ЧСС";
+"freedive.compact.holds" = "ЗАДЕРЖКИ";
+"freedive.compact.rest_time" = "ОТДЫХ";
+"freedive.compact.total_time" = "ОБЩ. ВРЕМЯ";
+"freedive.compact.hold_time" = "ЗАДЕРЖКА";
+"freedive.compact.last_hold" = "ПОСЛЕДНЯЯ";
+"freedive.compact.rep_dist" = "ДИСТАНЦИЯ";
+"freedive.compact.last_rep" = "ПОСЛ. ДИСТ.";
+"freedive.compact.last_time" = "ПОСЛ. ВР.";
+"freedive.compact.avg_pace" = "СРЕД. ТЕМП";
+"freedive.compact.laps" = "ОТРЕЗКИ";
+"freedive.compact.last_laps" = "ПОСЛ. ОТР.";
+"freedive.compact.pace" = "ТЕМП";
+"freedive.compact.session" = "СЕССИЯ";
+"freedive.compact.best_rep" = "ЛУЧШ. ДИСТ.";
+"freedive.compact.total_laps" = "ВСЕГО ОТР.";
+// v2.0.1 (오너 결정 #2): 센서 상실 hold 오버레이 — 액션 버튼은 오버레이만 접는다(경고는 계속).
+"recovery.no_sensor_action_hint" = "Кнопка действия: экраны приборов. Тревога идёт.";
+
+/* 2.2 lane D */
+/* 테크니컬 히어로 하단 바 — VoiceOver 낭독(화면에는 MAX·AVG·GTR 코드와 값만 그린다) */
+"a11y.bar.gas_mix" = "Дыхательный газ";
+"a11y.bar.avg_depth" = "Средняя глубина";
+"a11y.bar.gtr_unavailable" = "Расчётное время газа недоступно";
+
+/* 2.2 lane C */
+// 프리다이빙 정보 알림 — 한 줄 배너 라벨(FreediveAlertCue, 폭은 FreediveAlertCueTests가 잰다)과 워치 설정 토글.
+// 휴식 배너는 계기의 휴식 경과 칸과 같은 freedive.compact.rest_time을 쓴다('REST 2:00'이 남은 시간으로 읽혔다).
+"freedive.cue.depth" = "ГЛУБИНА";
+"freedive.cue.target" = "ЦЕЛЬ";
+"freedive.cue.time" = "ВРЕМЯ";
+"freedive.alerts.depth" = "Сигналы глубины";
+"freedive.alerts.time" = "Сигналы времени погружения";
+"freedive.alerts.rest" = "Сигнал времени отдыха";
+
+/* 2.2 lane B */
+"alarm.cns_warning" = "CNS 80% · РАННЕЕ ПРЕДУПРЕЖДЕНИЕ";
+"alarm.cns_critical" = "CNS 100% · СНИЗЬТЕ PPO₂, КОГДА БЕЗОПАСНО";
+"a11y.cns_exposure" = "Кислородная нагрузка (CNS)";
+"a11y.otu_24h" = "Единицы кислородной толерантности за 24 часа";
+
+/* v2.2 cns 레인 (오너 결정 2026-09-27 §3) — CNS/OTU */
+"a11y.o2_insufficient_data" = "Недоступно — недостаточно данных о предыдущих погружениях";
+"a11y.o2_model_range_exceeded" = "PPO₂ выше 1,6 — вне диапазона модели CNS";
+"o2.insufficient_data_explanation" = "CNS предыдущих погружений нельзя восстановить: у недавнего погружения нет полного профиля глубины или записи газа. DiveCore показывает — вместо того чтобы считать 0. Это пройдёт через 24 часа после того погружения.";
+
+/* 2.2 wave1 watchui (오너 결정 2026-09-27 §12 — 워크아웃 복구 캡슐) */
+"toast.dive_session_restored" = "Глубина вернулась";
+
+/* ==== 2.2 deviceaudit §15 — scuba device gate — begin ==== */
+"device.scuba_unavailable.title" = "Акваланг недоступен";
+"device.scuba_unavailable.card" = "Нужны Apple Watch Ultra";
+"device.scuba_unavailable.body" = "Эти Apple Watch не измеряют глубину погружения с аквалангом, поэтому подводный компьютер для акваланга выключен. Для него нужны Apple Watch Ultra. Режимы фридайвинга, которые поддерживают эти часы, остаются доступными.";
+"device.scuba_unavailable.use_freedive" = "Перейти на фридайвинг";
+"device.scuba_unavailable.hint" = "Для акваланга нужны Apple Watch Ultra";
+/* ==== 2.2 deviceaudit §15 — scuba device gate — end ==== */
+
+/* 2.3 Datum (datum-watch 레인, 오너 결정 2026-09-27 §1.9) — Ready 점검표. 라벨은 워치 폰트로 폭을 잰다(DatumReadyOverlayTests). ready.alert.motion_off는 안전 문구 — pl/de/nl 원어민 검토 대상. */
+"ready.check.mode" = "РЕЖИМ";
+"ready.check.water" = "ВОДА";
+"ready.alert.motion_off" = "Движение и фитнес выкл. — нет автостарта";

@@ -1,0 +1,6 @@
+/* Watch permission usage descriptions — Brazilian Portuguese */
+"NSHealthShareUsageDescription" = "O acesso aos dados de Saúde é necessário para registrar frequência cardíaca e profundidade durante seus mergulhos.";
+"NSHealthUpdateUsageDescription" = "Necessário para salvar os dados do seu treino de mergulho no app Saúde.";
+"NSLocationWhenInUseUsageDescription" = "O acesso à localização e aos sensores é necessário para registrar os locais de entrada/saída do mergulho e exibir a direção da bússola.";
+"NSMotionUsageDescription" = "O acesso ao acelerômetro e ao giroscópio é necessário para estimar sua rota subaquática.";
+"CMWaterSubmersionUsageDescription" = "O acesso ao sensor subaquático é necessário para detecção automática de submersão e dados de profundidade/temperatura.";

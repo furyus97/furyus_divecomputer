@@ -1,0 +1,1795 @@
+/* App */
+"app.name" = "DiveCore";
+"app.subtitle" = "スマートダイブコンピュータ";
+"app.tagline" = "もっと賢くダイビングを。";
+
+/* v3.8 Paywall — Subscription Gate */
+"paywall.title" = "DiveCore Pro";
+"paywall.subtitle" = "プロ仕様のダイブコンピュータに\nフルアクセス。";
+"paywall.features_title" = "含まれる機能";
+"paywall.feature.depth.title" = "リアルタイム水深トラッキング";
+"paywall.feature.depth.desc" = "Apple水深センサーによる%@単位表示（最大%@）";
+"paywall.feature.deco.title" = "Bühlmann ZHL-16C 減圧計算";
+"paywall.feature.deco.desc" = "16コンパートメントの組織シミュレーションをリアルタイムで";
+"paywall.feature.ai.title" = "AIダイブ分析";
+"paywall.feature.ai.desc" = "ダイブスコア・ストレスゾーン・SACプロファイル";
+"paywall.feature.cloud.title" = "iCloudバックアップ — どなたでも無料";
+"paywall.feature.cloud.desc" = "Proがなくても含まれます。ダイブログはご自身のiCloudに同期されます。";
+"paywall.feature.studio.title" = "DiveCore Studio";
+"paywall.feature.studio.desc" = "水中写真・動画のAIカラー補正";
+
+"paywall.free_trial_badge" = "7日間無料トライアル";
+"paywall.per_year" = "／年";
+"paywall.per_month" = "／月";
+"paywall.per_day" = "／日";
+"paywall.tier.annual" = "年額";
+"paywall.tier.monthly" = "月額";
+"paywall.tier.daily" = "1日パス";
+"paywall.best_value" = "おすすめ";
+"paywall.buy_pass_button" = "1日パスを購入";
+"paywall.tier.annual_sub_trial" = "7日間無料、その後自動更新";
+"paywall.tier.annual_sub" = "毎年自動更新";
+"paywall.tier.monthly_sub" = "毎月自動更新";
+"paywall.tier.daily_sub" = "24時間アクセス・更新なし";
+"paywall.monthly_explainer" = "毎月請求。いつでもキャンセル可能。";
+"paywall.daily_explainer" = "一回限りの24時間パス。自動更新されません。";
+"paywall.trial_explainer" = "7日間無料、その後毎年更新。いつでもキャンセル可能。";
+"paywall.non_trial_explainer" = "毎年請求。いつでもキャンセル可能。";
+"paywall.start_trial_button" = "7日間無料トライアルを開始";
+"paywall.subscribe_button" = "今すぐ登録";
+"paywall.restore_button" = "購入を復元";
+"paywall.restore_failed" = "復元に失敗しました";
+"paywall.restore_failed_generic" = "有効なサブスクリプションが見つかりませんでした。App Storeにサインインしていることを確認してください。";
+"paywall.purchase_failed" = "登録に失敗しました";
+"paywall.products_unavailable" = "サブスクリプション商品は一時的に利用できません。インターネット接続を確認してもう一度お試しください。";
+"paywall.verification_failed" = "この購入を確認できませんでした。「購入を復元」をタップするか、しばらくしてからもう一度お試しください。";
+"paywall.purchase_pending" = "購入は承認待ちです。完了時に通知されます。";
+
+/* Paywall exit confirmation (v4.0.7 — Apple Guideline 5.6) */
+"paywall.exit_title" = "DiveCoreからサインアウトしますか？";
+"paywall.exit_message" = "いつでも再度サインインしてサブスクリプションを続行できます。";
+"paywall.exit_confirm" = "サインアウト";
+"paywall.exit_cancel" = "サインインを維持";
+
+/* v1.2 (2026-06 실사용 잔여): 만료 read-only 티어 — 만료 배너 (기록 열람은 계속 가능) */
+"paywall.expired_banner" = "Proが期限切れです — ログの閲覧は引き続き可能です";
+"paywall.expired_banner_cta" = "更新";
+
+/* Profile photo dialog (v4.0.7 — was hardcoded Korean) */
+"profile.photo_dialog_title" = "プロフィール写真";
+"profile.photo_choose_library" = "ライブラリから選択";
+"profile.photo_delete" = "写真を削除";
+
+/* Sign-in error (v4.0.7) */
+"signin.error_title" = "サインインに失敗しました";
+"signin.error_generic" = "Appleでサインインできませんでした。ネットワーク接続を確認してもう一度お試しください。";
+
+/* Unsaved logs retry (v4.0.7) */
+"logbook.unsaved.retry_now" = "今すぐ再試行";
+
+/* Cloud sync background (v4.0.7) */
+"restore.continuing_in_background" = "バックグラウンドで続行中";
+"paywall.try_again" = "もう一度試す";
+"paywall.cancel" = "キャンセル";
+"paywall.loading_products" = "サブスクリプション情報を読み込み中…";
+"paywall.terms_link" = "利用規約";
+"paywall.privacy_link" = "プライバシー";
+"paywall.terms_of_use_link" = "利用規約";
+"paywall.subscription_terms" = "年額および月額プランは、現在の期間終了の少なくとも24時間前にキャンセルしない限り自動更新されます。1日パスは一回限りの購入で、自動更新されません。Apple IDのアカウント設定で管理できます。";
+"paywall.terms_title" = "サブスクリプション規約";
+"paywall.terms_body" = "DiveCore Pro サブスクリプション規約\n\n• 年額プラン: 新規加入者には7日間の無料トライアルが含まれます。トライアル終了の少なくとも24時間前にキャンセルしない限り、表示された年額料金（現地通貨が適用される場合があります）が請求され、毎年自動更新されます。\n• 月額プラン: 表示価格で毎月自動更新されます（無料トライアルなし）。\n• 1日パス: 一回限りの24時間パスです。自動更新されず、購入時から24時間アクセスを付与します。\n• 自動更新プランは、現在の期間終了の少なくとも24時間前にキャンセルしない限り更新されます。請求はApple ID（iTunes）アカウントで処理されます。\n• 自動更新の管理またはキャンセルはApple IDのアカウント設定で行えます。\n• 無料トライアルが含まれる場合、サブスクリプション購入時に未使用分は失効します。\n\nAppleの標準サブスクリプション規約が適用されます。";
+
+"common.ok" = "OK";
+"common.notice" = "お知らせ";
+"common.done" = "完了";
+"common.edit" = "編集";
+"common.error" = "エラー";
+
+/* Tab Bar */
+"tab.home" = "ホーム";
+"tab.logbook" = "ログ";
+"tab.plan" = "プラン";
+"tab.planner" = "プランナー";
+"tab.tank" = "タンク";
+"tab.settings" = "設定";
+"tab.watch" = "Watch";
+"tab.ai" = "AI";
+"tab.profile" = "プロフィール";
+
+/* Home */
+"home.total_dive_time" = "総ダイブ時間";
+"home.total_dives" = "総ダイブ本数";
+"home.activity_map" = "アクティビティマップ";
+"home.cumulative_depth" = "累積水深";
+"home.view_all_data" = "すべて表示";
+"home.subtitle" = "DiveCore";
+"home.watch_connected" = "Watch接続済み";
+"home.watch_disconnected" = "Watch未接続";
+"home.recent_dives" = "最近のダイブ";
+"home.no_dives" = "まだダイブがありません";
+"home.start_diving" = "Apple Watchでダイビングを始めましょう";
+"home.empty_title" = "記録されたダイブがありません";
+"home.empty_subtitle" = "最初のダイブを記録すると\nスコア、トレンド、分析が表示されます。";
+"home.empty_plan_title" = "ダイブを計画";
+"home.empty_plan_desc" = "NDL、MOD、ガスプランを計算";
+"home.empty_watch_title" = "Apple Watchを接続";
+"home.empty_watch_desc" = "設定を同期してダイビングを開始";
+"home.dive_locations" = "ダイブ場所";
+"home.quick_actions" = "クイックアクション";
+"home.add_mock_dive" = "テストダイブを追加";
+"home.sync_watch" = "Watchを同期";
+"home.max_depth" = "最大水深";
+"home.pending" = "保留中";
+"home.dive_sites" = "ダイブサイト";
+"home.dive_statistics" = "ダイブ統計";
+"home.total_dives_label" = "総ダイブ本数";
+"home.total_time_label" = "総時間";
+"home.max_depth_label" = "最大水深";
+"home.avg_depth_label" = "平均水深";
+"home.avg_temp_label" = "平均水温";
+"home.avg_sac_label" = "平均SAC";
+"home.today_summary" = "今日のサマリー";
+"home.last_dive" = "前回のダイブ";
+"home.plan_dive" = "ダイブを計画";
+"home.view_reports" = "レポートを表示";
+"home.days_ago" = "%d日前";
+
+/* Profile */
+"profile.header" = "マイプロフィール";
+"profile.subtitle" = "ダイバー設定と情報";
+
+/* Settings */
+"settings.title" = "設定";
+"settings.dive_settings" = "ダイブ設定";
+"settings.conservatism" = "保守度";
+"settings.gas" = "ガス";
+"settings.alarms" = "アラーム";
+"settings.watch" = "Apple Watch";
+"settings.general" = "一般";
+"settings.subtitle" = "ダイブコンピュータをカスタマイズ";
+"settings.group_subscription" = "サブスクリプション";
+"settings.subscription" = "DiveCore Pro";
+"settings.subscription_loading" = "状態を確認中…";
+"settings.subscription_active_subtitle" = "有効・サブスクリプションを管理";
+"settings.subscription_expired_subtitle" = "期限切れ・今すぐ更新";
+"settings.subscription_none_subtitle" = "7日間無料トライアルを開始";
+
+"settings.group_diving" = "ダイビング";
+"settings.dive_settings_desc" = "モード、ガス混合、タンク";
+"settings.conservatism_desc" = "GF、ppO2 の上限";
+"settings.alarms_desc" = "水深、時間、水温";
+"settings.group_device" = "デバイス";
+"settings.watch_desc" = "表示、同期オプション";
+"settings.group_general" = "一般";
+"settings.general_desc" = "単位、ヘルス、デフォルト";
+"settings.safety_title" = "安全に関する注意";
+"settings.safety_desc" = "このアプリはバックアップ機器に過ぎません。必ず認定ダイブコンピュータをメインとして使用してください。";
+
+/* Dive Mode */
+"dive_mode.auto_start" = "自動開始";
+"dive_mode.scuba" = "スキューバ";
+"dive_mode.freedive" = "フリーダイブ";
+"freedive.discipline.title" = "フリーダイブ種目";
+"dive_mode.freedive_note" = "フリーダイブモードでは減圧、NDL、ガスアラームが無効になります。決して一人で潜らないでください — 浮上時に浅水ブラックアウトが起こることがあります。";
+"freedive.discipline.depth" = "水深";
+"freedive.discipline.static" = "スタティック（STA）";
+"freedive.discipline.dynamic" = "ダイナミック（DYN）";
+
+// Freedive session detail (DiveLogDetailView)
+"freedive.session.title" = "フリーダイブセッション";
+"freedive.session.empty" = "記録されたダイブがありません。";
+"freedive.stat.dives" = "ダイブ本数";
+"freedive.incomplete.note" = "センサー喪失／強制終了 — 不完全な記録";
+"freedive.stat.longest_static" = "最長ホールド";
+"freedive.stat.longest_dive" = "最長ダイブ";
+"freedive.stat.longest_distance" = "最長距離";
+"freedive.col.depth" = "水深";
+"freedive.col.distance" = "距離";
+"freedive.col.hold" = "ホールド";
+"freedive.col.time" = "時間";
+"freedive.col.rest" = "休息";
+"freedive.profile.title" = "水深プロファイル";
+"freedive.col.target" = "目標";
+"freedive.stat.target_dist" = "目標距離";
+"freedive.subdive.target" = "目標 %d m";
+
+// Freedive targets & alarms (SettingsView)
+"freedive.set.header" = "フリーダイブの目標とアラーム";
+"freedive.set.target_depth" = "目標水深";
+"freedive.set.max_time" = "最大ダイブ時間";
+"freedive.set.si_min" = "最小水面休息";
+"freedive.set.si_multiplier" = "休息倍率";
+"freedive.set.si_multiplier_note" = "推奨休息 = 直前の潜水時間 × この値";
+"freedive.set.sta_target" = "目標ホールド時間";
+"freedive.set.dyn_target" = "目標距離";
+"freedive.set.alarm_target" = "目標到達アラート";
+"freedive.set.alarm_blackout" = "浮上注意アラート";
+"freedive.set.alarm_si" = "水面休息不足の警告";
+"freedive.set.dyn_note" = "距離は自動計測されません — 潜水後にウォッチでラップ数を入力すると、プールの長さ×ラップで記録されます。";
+"stats.scuba_max_depth" = "スキューバ最大水深";
+"stats.scuba_avg_depth" = "スキューバ平均水深";
+
+/* Conservative */
+"conservative.algorithm_factor" = "アルゴリズム係数";
+"conservative.ppo2_dive" = "ppO2 潜水時";
+"conservative.ppo2_deco" = "ppO2 減圧時";
+"conservative.aggressive" = "アグレッシブ";
+"conservative.moderate" = "標準";
+"conservative.safe" = "保守的";
+"conservative.conservative" = "保守的";
+"conservative.standard" = "標準";
+"conservative.conservative_desc" = "最も保守的な設定。初心者や慎重なダイバーに推奨。";
+"conservative.standard_desc" = "一般的なレジャーダイビング向けのバランスの取れた保守度。";
+"conservative.aggressive_desc" = "最も保守性の低い設定。経験豊富なダイバー専用。";
+
+/* PPO₂ Info */
+"ppo2.working_info" = "ppO2 潜水時は酸素分圧の作業限界です。呼吸ガスの酸素分圧がこの値に達すると、ウォッチが警告します。どの水深でも、ダイブのすべての段階で適用されます。ナイトロックスの最大運用深度（MOD）もこの値で決まります。無減圧潜水時間（NDL）や減圧は変わりません。値が高いほど MOD は深くなりますが、酸素中毒のリスクが高まります。";
+"ppo2.deco_info" = "ppO2 減圧時は酸素分圧の危険限界です。呼吸ガスの酸素分圧がこの値に達すると、ウォッチは CNS 酸素中毒のリスクを知らせる危険（赤）アラームを出します。減圧停止中だけでなく、どの水深でも、ダイブのすべての段階で適用されます。減圧スケジュールや無減圧潜水時間（NDL）は変わりません。それより前の警告には ppO2 潜水時の値が使われます。両方を同じ値にすると、別の事前警告はありません。";
+
+/* Water Type */
+"water_type.title" = "水質";
+"water_type.saltwater" = "海水";
+"water_type.freshwater" = "プール／淡水";
+"water_type.description" = "海水は淡水より2.5%密度が高く、同じ圧力でも水深の表示が変わります。潜る水に合った水質を選んでください。";
+
+/* Sections */
+"settings.basic" = "基本設定";
+"settings.advanced" = "詳細設定";
+"settings.gf_explainer" = "グラディエントファクター（GF）: 減圧の保守度。低いほど保守的、高いほどアグレッシブになります。";
+
+/* Alarm */
+"alarm.target_dive_time" = "目標ダイブ時間";
+"alarm.target_depth" = "目標水深";
+"alarm.deco_time_remaining" = "無減圧時間の警告";
+"alarm.min_temperature" = "最低水温";
+
+/* General */
+"general.depth" = "水深の単位";
+"general.weight" = "重量の単位";
+"general.kg" = "kg";
+"general.pound" = "lb";
+"general.temperature" = "温度";
+"general.pressure" = "圧力";
+"general.volume" = "容量";
+"general.enable_live_activity" = "Live Activity";
+"general.live_activity_desc" = "ロック画面にダイブデータを表示";
+"general.enable_healthkit" = "HealthKit";
+"general.healthkit_desc" = "ダイブワークアウト（%@超の水深）に必要です。オフにするとスキューバダイビングを開始できず、心拍数の記録も停止します。";
+"general.reset_defaults" = "デフォルトに戻す";
+"general.connection_status" = "接続状態";
+"general.connected" = "接続済み";
+"general.disconnected" = "未接続";
+"general.sync_options" = "同期オプション";
+"general.sync_to_watch" = "Watchに同期";
+"general.sync_all" = "すべてのデータを同期";
+"general.sync_desc" = "設定とデータをWatchに送信";
+
+/* Tank */
+"tank.title" = "タンク設定";
+"tank.type" = "ガスの種類";
+"tank.configuration" = "構成";
+"tank.volume" = "タンク容量";
+"tank.start_pressure" = "開始圧力";
+"tank.summary" = "サマリー";
+"tank.total_gas" = "総ガス量";
+"tank.air_desc" = "酸素21%、標準エア";
+"tank.nitrox_desc" = "高酸素のエンリッチドエア";
+"tank.o2_concentration" = "酸素濃度";
+"tank.oxygen_ratio" = "酸素比率";
+"tank.mod" = "最大運用水深";
+
+/* Gas */
+"gas.air" = "エア";
+"gas.nitrox" = "Nitrox";
+
+/* Log */
+"log.dive_detail" = "ダイブ詳細";
+"log.dive_number" = "ダイブ #";
+"log.time" = "時間";
+"log.max_depth" = "最大水深";
+"log.dive_profile" = "ダイブプロファイル";
+"log.details" = "詳細";
+"log.avg_depth" = "平均水深";
+"log.dive_time" = "ダイブ時間";
+"log.avg_sac" = "平均SAC（推定）";
+"log.gas_usage" = "ガス消費";
+"log.start_pressure" = "開始圧力";
+"log.end_pressure" = "終了圧力";
+"log.pressure_invalid" = "両方を入力し、開始圧が終了圧より大きくなるようにしてください。";
+"log.pressure_out_of_range" = "圧力はbarで入力してください。開始圧力は%1$d〜%2$d barの範囲です。";
+"log.pressure_hint" = "残圧計で実際に読んだ値を入力してください。消費量とSACをその値で再計算します。";
+"log.usage" = "消費量";
+"log.tank_type" = "タンクの種類";
+"log.tank_volume" = "タンク容量";
+"log.delete" = "削除";
+"log.delete_confirm" = "このダイブログはこのiPhoneとiCloudバックアップから削除されます。この操作は取り消せません。";
+"log.delete_title" = "ログを削除";
+"log.cancel" = "キャンセル";
+"log.location" = "場所";
+"log.no_location" = "場所なし";
+"log.notes" = "メモ";
+"log.buddy" = "バディ";
+"log.edit_title" = "ログを編集";
+"log.depth_profile" = "水深プロファイル";
+"log.temperature" = "水温";
+"log.select" = "選択";
+"log.done" = "完了";
+"log.delete_selected_format" = "選択項目を削除（%d）";
+"log.selected_count_format" = "%d件を選択中";
+"log.delete_selected_title" = "選択したログを削除しますか？";
+"log.delete_all" = "すべて削除";
+"log.delete_all_title" = "すべてのログを削除";
+"log.delete_all_confirm" = "すべてのダイブログとそのAIレポートがこのiPhoneとiCloudバックアップから削除され、あなたの平均値もリセットされます。この操作は取り消せません。";
+"log.delete_selected_message" = "選択したダイブログはこのiPhoneとiCloudバックアップから削除されます。この操作は取り消せません。";
+"log.delete_selected_message_multi" = "選択した %d 件のダイブログがこのiPhoneとiCloudバックアップから削除されます。この操作は取り消せません。";
+"log.total_time_label" = "総時間";
+"home.start_first_dive" = "最初のダイブを始める";
+"home.first_dive_instruction" = "Apple WatchでDiveCoreアプリを開いてトラッキングを開始してください。";
+"settings.saved" = "保存しました";
+"a11y.more_options" = "その他のオプション";
+"a11y.delete" = "削除";
+"a11y.settings" = "設定";
+"a11y.dive_score" = "ダイブスコア %d、タップで詳細レポートを表示";
+"a11y.total_dives" = "総ダイブ本数: %d";
+"a11y.total_dive_time" = "総ダイブ時間: %@";
+"a11y.max_depth_value" = "最大水深: %@ メートル";
+"a11y.dive_row" = "%@ のダイブ、最大水深 %@、所要時間 %@";
+"a11y.dive_row_score" = "ダイブスコア %d";
+"a11y.dive_row_hint" = "ダイブの詳細を開きます";
+"a11y.trend_chart" = "最近のダイブスコアの推移チャート";
+"a11y.trend_chart_value" = "%1$d 本のダイブを表示、平均スコア %2$d、最新スコア %3$d";
+"a11y.chart_point" = "%1$@、スコア %2$d、最大水深 %3$@、%4$d 分";
+"a11y.depth_profile_chart" = "水深プロファイルチャート";
+"a11y.depth_profile_value" = "最大水深 %1$@、所要時間 %2$@";
+"a11y.planner_profile_chart" = "計画ダイブプロファイルチャート";
+"a11y.planner_profile_value" = "計画水深 %1$@、ボトムタイム %2$d 分";
+
+// Cloud Backup Overlay
+"backup.syncing" = "バックアップ中";
+"backup.syncing_desc" = "ダイブログをiCloudに同期中";
+"log.max_depth_label" = "最大水深";
+"log.avg_depth_label" = "平均水深";
+
+/* Units */
+"unit.hour" = "時間";
+"unit.minute" = "分";
+"unit.second" = "秒";
+"unit.min" = "分";
+"unit.meters" = "メートル";
+"unit.feet" = "フィート";
+"unit.liters" = "リットル";
+"unit.cubic_feet" = "立方フィート";
+
+/* Watch Customization */
+"watch.preview" = "プレビュー";
+"watch.fields" = "表示フィールド";
+"watch.apply" = "Watchに適用";
+"watch.connected" = "接続済み";
+"watch.disconnected" = "未接続";
+"watch.last_sync" = "最終同期";
+"watch.no_sync_history" = "同期履歴なし";
+"watch.save_success" = "保存しました";
+"watch.save_message" = "設定をWatchに適用しました";
+"watch.none_selected" = "なし";
+"button.ok" = "OK";
+"button.save" = "保存";
+"button.done" = "完了";
+"button.cancel" = "キャンセル";
+"button.delete" = "削除";
+"button.edit" = "編集";
+"button.apply" = "適用";
+"button.reset" = "リセット";
+
+/* Position */
+"position.top_left" = "左上";
+"position.top_right" = "右上";
+"position.center" = "中央";
+"position.bottom_left" = "左下";
+"position.bottom_center" = "下中央";
+"position.bottom_right" = "右下";
+
+/* Fields */
+"field.none" = "なし";
+"field.depth" = "水深";
+"field.temperature" = "水温";
+"field.heart_rate" = "心拍数";
+"field.compass" = "コンパス";
+"field.time" = "時間";
+"field.no_deco" = "無減圧";
+"field.ascent" = "浮上";
+"field.air_remaining" = "残圧";
+"field.air_time" = "エア残時間";
+
+/* Labels */
+"display.preview.depth" = "水深";
+"display.preview.ndl" = "NDL";
+"display.preview.ascent_rate" = "浮上速度";
+"label.depth" = "水深";
+"label.temp" = "水温";
+"label.hr" = "心拍";
+"label.dir" = "方位";
+"label.time" = "時間";
+"label.dl" = "DL";
+"label.max" = "最大";
+"label.air" = "エア";
+
+/* Planner */
+"planner.title" = "ダイブプランナー";
+"planner.plan_dive" = "ダイブプラン";
+"planner.description" = "ダイブを事前に計画";
+"planner.target_depth" = "目標水深";
+"planner.bottom_time" = "ボトムタイム";
+"planner.breathing_gas" = "呼吸ガス";
+"planner.gas_type" = "ガスの種類";
+"planner.oxygen_ratio" = "酸素比率";
+"planner.mod" = "最大運用水深";
+"planner.results" = "結果";
+"planner.ndl" = "無減圧潜水時間";
+"planner.avg_depth" = "平均水深";
+"planner.required_air" = "必要ガス量";
+"planner.est_sac" = "推定SAC";
+"planner.dive_profile" = "ダイブプロファイル";
+"planner.chart_time" = "時間";
+"planner.chart_depth" = "水深";
+"planner.warnings" = "警告";
+"planner.warn_ndl_exceeded" = "計画時間が無減圧潜水時間を超えています";
+"planner.warn_mod_exceeded" = "計画水深が最大運用水深を超えています";
+"planner.warn_tank_insufficient" = "タンク容量が不足する可能性があります";
+"planner.info_safety_stop" = "安全停止を含む（%@、3分）";
+"planner.info_use_computer" = "実際のダイブにはダイブコンピュータまたはダイブテーブルを使用してください";
+"planner.reference_only" = "参考用のみ";
+/* v1.2 (2026-06 altitude): 6-compartment planner is sea-level only — altitude disclaimer */
+"planner.sea_level_only" = "表示されるNDLと減圧は海面（1.01325 bar）を前提としています。高地では実際の限界はより短くなります — より保守的に潜り、高地用テーブルを使用してください。";
+
+/* Dive Sites */
+"sites.title" = "ダイブサイト";
+"sites.search" = "ダイブサイトを検索";
+"sites.max_depth" = "最大水深";
+"sites.best_season" = "ベストシーズン";
+"sites.location" = "場所";
+"sites.features" = "特徴";
+"sites.open_in_maps" = "マップで開く";
+"sites.add_favorite" = "お気に入りに追加";
+"sites.beginner" = "初級";
+"sites.intermediate" = "中級";
+"sites.advanced" = "上級";
+
+/* Dive Log Header */
+"log.header_title" = "ダイブログ";
+"log.search_prompt" = "場所・モードを検索";
+"log.search_no_results" = "結果なし";
+"log.search_no_results_desc" = "別のキーワードをお試しください。";
+"log.no_dives_yet" = "まだダイブがありません";
+"log.empty_desc" = "Apple Watchで記録したダイブは、ここに自動で表示されます。";
+"log.subtitle_format" = "%d 本のダイブ • 平均スコア %d";
+
+/* Profile Settings */
+"settings.profile_edit_hint" = "タップしてプロフィールを編集";
+"settings.profile_diver_info" = "ダイバー情報";
+"settings.profile_name" = "名前";
+"settings.profile_name_placeholder" = "名前を入力";
+"settings.profile_certification" = "認定";
+"settings.profile_cert_level" = "認定レベル";
+"settings.profile_cert_agency" = "認定団体";
+"settings.profile_emergency" = "緊急時";
+"settings.profile_emergency_contact" = "緊急連絡先";
+"settings.profile_emergency_placeholder" = "電話番号";
+"settings.profile_saved" = "保存しました！";
+
+/* Safety Settings */
+"settings.safety_sos_title" = "緊急情報";
+"settings.safety_sos_desc" = "この情報を最新の状態に保ってください。ダイビング緊急時に重要となる場合があります。";
+"settings.safety_emergency_contacts" = "緊急連絡先";
+"settings.safety_emergency_number" = "緊急番号";
+"settings.safety_local_emergency" = "現地の緊急通報";
+"settings.safety_local_emergency_number" = "119";
+"settings.safety_medical_info" = "医療情報";
+"settings.safety_blood_type" = "血液型";
+"settings.safety_medical_notes" = "医療メモ";
+"settings.safety_medical_placeholder" = "アレルギー、服用薬、持病など...";
+"settings.safety_insurance" = "ダイビング保険";
+"settings.safety_insurance_provider" = "保険会社";
+"settings.safety_insurance_number" = "証券番号";
+"settings.safety_insurance_placeholder" = "証券番号";
+
+/* App Info */
+"settings.app_license" = "ライセンス";
+"settings.app_framework" = "フレームワーク";
+"settings.app_algorithm" = "アルゴリズム";
+"settings.app_watch_support" = "Watch対応";
+"settings.app_links" = "リンク";
+"settings.dev_options" = "開発者オプション";
+"settings.dev_options_desc" = "Apple Watch の診断ログとテストツール";
+"settings.dev_mode_activated" = "開発者モードをオンにしました";
+"settings.dev_tools_subtitle" = "診断・テストツール";
+"settings.dev_mode_off" = "開発者モードをオフにする";
+"settings.dev_mode_off_desc" = "ウォッチの診断記録（10Hz CSV）も停止します";
+"settings.dev_watch_logs" = "ウォッチのデバッグログ";
+"settings.dev_watch_logs_desc" = "Apple Watch のセンサー CSV ログを表示・書き出し・削除";
+"settings.dev_logs_section" = "デバッグログ";
+"settings.app_help" = "ヘルプとサポート";
+"settings.app_rate" = "アプリを評価";
+"settings.app_feedback" = "フィードバックを送信";
+"settings.app_credits" = "ダイバーのために❤️を込めて";
+
+/* AI Analysis - Scuba Summary */
+"analysis.summary.excellent" = "非常に安定し、しっかり管理されたダイブでした。";
+"analysis.summary.good" = "全体的に良好なダイブでした。";
+"analysis.summary.caution" = "このダイブでは一部の区間で注意が必要でした。";
+"analysis.summary.warning" = "複数の区間でリスクの兆候が検出されました。";
+
+/* AI Analysis - Stress Triggers */
+"analysis.stress.hr_spike" = "水深%@の区間で心拍数の急上昇が見られました。";
+"analysis.stress.rapid_ascent" = "推奨浮上速度を超えた区間がありました。";
+"analysis.stress.cold_exposure" = "冷たい水への暴露によるストレスが検出されました。";
+"analysis.stress.ndl_approach" = "無減圧潜水時間に近づいた区間がありました。";
+"analysis.stress.depth_oscillation" = "顕著な水深の上下動が検出されました。";
+
+/* AI Analysis - SAC Comparison */
+"analysis.sac.high" = "平均より%d%%多くエアを消費しました。";
+"analysis.sac.low" = "平均より%d%%少ないエア消費でした。";
+
+/* AI Analysis - Recommendations (Scuba) */
+"analysis.rec.rapid_ascent" = "浮上速度を%@以下に保つ練習をしましょう。";
+"analysis.rec.hr_spike" = "ストレスのかかる区間での呼吸コントロールを練習しましょう。";
+"analysis.rec.ndl_approach" = "NDLに十分な余裕を残して浮上を開始しましょう。";
+"analysis.rec.cold_exposure" = "冷たい水への暴露が検出されました。適切な防寒対策を行いましょう。";
+"analysis.rec.depth_oscillation" = "水深の上下動が検出されました。一定の水深を保つ練習をしましょう。";
+"analysis.rec.high_sac" = "エア消費が通常より多めでした。水中ではよりゆっくりした動きを練習しましょう。";
+"analysis.rec.excellent" = "素晴らしいダイブです。現在のパターンを維持しましょう。";
+"analysis.rec.rest_2h" = "次のダイブまでに最低2時間の水面休息を推奨します。";
+"analysis.rec.rest_1h" = "次のダイブまでに最低1時間の水面休息を推奨します。";
+
+/* AI Analysis - Empty */
+"analysis.empty.summary" = "分析に十分なデータがありません。";
+"analysis.empty.recommendation" = "ダイブデータが収集されると分析が利用可能になります。";
+
+/* Report View */
+"report.sac.disclaimer" = "これらの値は心拍数ベースの推定値であり、実際の消費量とは異なる場合があります。";
+"report.disclaimer" = "すべての分析は情報提供のみを目的としており、減圧計算、医学的判断、安全機器の代わりにはなりません。";
+"report.progression.increasing" = "緩やかな水深増加（ウォームアップパターン）";
+"report.progression.stable" = "一定の水深を維持";
+"report.progression.decreasing" = "水深減少傾向（疲労の兆候）";
+"report.progression.mixed" = "不規則な水深変動";
+"report.trigger.hr_spike" = "心拍急上昇";
+"report.trigger.rapid_ascent" = "急浮上";
+"report.trigger.cold_exposure" = "低温暴露";
+"report.trigger.depth_oscillation" = "水深の上下動";
+"report.trigger.ndl_approach" = "NDL接近";
+"report.view_all" = "すべて表示";
+"report.empty.no_data" = "まだAI分析データがありません";
+"report.empty.auto_analyze" = "Watchでダイビングして自動分析";
+"report.empty.scuba_only" = "AI分析の対象はスキューバダイビングのみです。フリーダイブセッションは分析されません。";
+"report.list.empty.title" = "まだAI分析レポートがありません";
+"report.list.empty.desc" = "ダイブログからAIレポートを生成するか、\nWatchでダイビングして自動分析しましょう";
+"report.analyzing" = "分析中...";
+"report.analyze_all" = "すべてのログを分析";
+"report.analyze_count" = "%d 件のダイブログを分析中";
+"report.analyze_missing" = "%d 件の追加ログを分析";
+
+/* Dive Log Detail */
+"log.dive_point" = "ダイブポイント";
+"log.entry" = "エントリー";
+"log.exit" = "エキジット";
+"log.water_temp" = "水温";
+"log.water_temp_avg" = "平均水温";
+"log.water_temp_min" = "最低水温";
+"log.water_temp_max" = "最高水温";
+"log.no_fly" = "飛行制限";
+"log.no_fly.active" = "禁飛行";
+"log.no_fly.clear" = "最小待機 終了";
+"log.no_fly.remaining" = "残り: %d時間 %d分";
+"log.no_fly.available_at" = "最小待機の終了時刻";
+"log.no_fly.dan_standard" = "DAN/UHMS：単独無減圧 12時間・反復/連日 18時間・減圧 24時間 — 長く待つほど保守的";
+/* Dive Log Detail — Gas / Safety / Freedive Reps / HR */
+"log.gas" = "ガス";
+"log.tank" = "タンク";
+"log.gas_used" = "消費量";
+"log.safety" = "安全";
+"log.decompression" = "減圧";
+"log.reps" = "ダイブ本数";
+"log.depth_short" = "水深";
+"log.time_short" = "時間";
+"log.total_underwater" = "総潜水時間";
+"log.total_surface" = "総水面時間";
+"log.avg_surface_interval" = "平均水面休息";
+"log.heart_rate" = "心拍数";
+"log.avg_hr" = "平均心拍数";
+"log.max_hr" = "最大心拍数";
+"log.peak_hr" = "ピーク心拍数";
+"log.recovery_hr" = "回復心拍数";
+"log.no" = "いいえ";
+"log.yes" = "はい";
+
+/* No-Fly Timer Card */
+"nofly.do_not_fly" = "航空機に搭乗しないでください";
+"nofly.almost_clear" = "最小待機まもなく終了";
+"nofly.title" = "禁飛行";
+"nofly.cleared_at" = "最小待機の終了時刻";
+/* v1.1.2 (2026-06) nofly-recheck-after-expiry: post-expiry CLEAR state in Home no-fly slot */
+"nofly.clear" = "最小終了";
+"nofly.cleared_label" = "%@ に最小終了";
+
+/* No-Fly clear local notification (v1.2 — Live Activity 8h/12h system-cap backup) */
+"nofly.notification.clear_title" = "禁飛行の最小待機が終了しました";
+"nofly.notification.clear_body" = "禁飛行の最小時間が終了しました。DAN/UHMS基準：単独 12時間・反復/連日 18時間・減圧後 24時間 — 長く待つほど保守的です。";
+"log.chart.depth" = "水深 (%@)";
+"log.chart.simulated_note" = "サンプル例 — 実際のサンプルデータではありません";
+"log.chart.no_profile" = "水深プロファイルは利用できません";
+"log.chart.no_profile_note" = "このダイブではダイブサンプルデータが記録されませんでした。";
+"log.chart.temp" = "水温 (%@)";
+"log.dive_mode" = "ダイブモード";
+"log.ai.generate" = "AIレポートを生成";
+"log.ai.section_title" = "AI分析";
+"log.ai.dive_score" = "ダイブスコア %d/100";
+"log.ai.stress_zones" = "%d 件のストレスゾーン";
+"log.ai.generate_desc" = "ダイブデータに基づいてAI分析レポートを生成します";
+"log.ai.outside_window" = "AIレポートは直近%d本のスキューバダイビングまで保存されます。このダイブはそれより前です。";
+
+/* Sign In */
+"signin.subtitle" = "Apple Watch Ultra のためのスマートダイブコンピュータ";
+"signin.feature_sync" = "クラウド同期";
+"signin.feature_sync_desc" = "ダイブデータをiCloudに安全にバックアップ";
+"signin.feature_watch" = "Apple Watch";
+"signin.feature_watch_desc" = "リアルタイムのダイブモニタリングとデータ同期";
+"signin.feature_ai" = "AI分析";
+"signin.feature_ai_desc" = "ダイブごとのパーソナライズされたAIパフォーマンスレポート";
+"signin.feature_studio" = "DiveCore Studio";
+"signin.feature_studio_desc" = "失われた色を復元するAI水中写真エディタ";
+"signin.privacy_note" = "Apple IDで安全にサインインしてください。\nデータは暗号化されてiCloudに保存されます。";
+"signin.privacy_policy" = "プライバシーポリシー";
+"signin.terms_of_service" = "利用規約";
+
+/* Settings — Other */
+"settings.group_other" = "その他";
+"settings.profile" = "プロフィール";
+"settings.profile_desc" = "名前、認定、緊急時";
+"settings.safety" = "安全";
+"settings.safety_setting_desc" = "緊急連絡先・保険情報";
+"settings.subscription_desc" = "Pro機能とサブスクリプション";
+"settings.app_info" = "アプリ情報";
+"settings.app_info_desc" = "バージョン、フィードバック、ライセンス";
+
+/* Account Deletion (v4.0.5 — Apple Guideline 5.1.1(v)) */
+"settings.group_account" = "アカウント";
+"settings.danger_zone" = "危険な操作";
+"settings.delete_account" = "アカウントを削除";
+"settings.delete_account_desc" = "すべてのデータを完全に削除";
+"delete_account.nav_title" = "アカウントを削除";
+"delete_account.title" = "アカウントを削除";
+"delete_account.subtitle" = "この操作は永久的で取り消せません。すべてのデータがこのデバイスとiCloudから消去されます。";
+"delete_account.data_list_title" = "削除される項目";
+"delete_account.item_logs" = "%d 件のダイブログ";
+"delete_account.item_photos" = "%d 件の写真プロジェクト";
+"delete_account.item_videos" = "%d 件の動画プロジェクト";
+"delete_account.item_cloudkit" = "すべてのiCloudバックアップデータ";
+"delete_account.item_account" = "Appleサインインの認証情報";
+"delete_account.item_settings" = "すべてのアプリ設定と環境設定";
+"delete_account.subscription_warning_title" = "有効なサブスクリプション";
+"delete_account.subscription_warning_message" = "DiveCore Proのサブスクリプションは自動的にキャンセルされません。今後の請求を避けるには、Apple IDの設定で別途サブスクリプションをキャンセルしてください。";
+"delete_account.manage_subscription_button" = "サブスクリプションを管理 →";
+"delete_account.nofly_warning_title" = "禁飛行／残留窒素が有効";
+"delete_account.nofly_warning_message" = "%@ まで禁飛行中です — 今削除すると、Watchの残留窒素（16組織のN2）と禁飛行記録も消去されます。次のダイブが初回ダイブとして扱われ、表示される無減圧潜水時間（NDL）が、実際の残留窒素から見た値より長くなる可能性があります。本日再度ダイビングする予定がある場合は、すべてのダイビングと禁飛行期間が終了してからアカウントを削除することをお勧めします。";
+"delete_account.confirm_title" = "削除の確認";
+"delete_account.confirm_instruction" = "完全な削除を確認するには、下に「%@」と入力してください。";
+"delete_account.delete_button" = "アカウントを削除";
+"delete_account.final_confirm_title" = "最終確認";
+"delete_account.final_confirm_message" = "本当によろしいですか？すべてのダイブログ、写真、動画、アカウントデータが完全に削除されます。この操作は取り消せません。";
+"delete_account.final_confirm_button" = "はい、すべて削除します";
+"delete_account.deleting" = "アカウントを削除中…";
+"delete_account.failed_title" = "削除に失敗しました";
+"delete_account.failed_message" = "iCloudデータを削除できませんでした。ローカルデータは保持されています。このデバイスがiCloudにサインインし、ネットワークに接続されていることを確認してから、もう一度お試しください。";
+"delete_account.failed_local_title" = "削除が未完了です";
+"delete_account.failed_local_message" = "iCloudのデータは削除されましたが、このデバイス上のデータファイルを削除できませんでした。アカウントの削除はまだ完了していません。もう一度お試しください。";
+
+/* Feedback (v4.0.4) */
+"settings.feedback" = "フィードバックを送信";
+"settings.feedback_desc" = "バグ報告、機能リクエスト";
+"feedback.nav_title" = "フィードバックを送信";
+"feedback.header_title" = "DiveCoreの改善にご協力ください";
+"feedback.header_subtitle" = "あなたのフィードバックが次のバージョンを形作ります。ほとんどの問題には個別に返信しています。";
+"feedback.type_title" = "フィードバックの種類";
+"feedback.type.bug" = "バグ報告";
+"feedback.type.feature" = "機能リクエスト";
+"feedback.type.general" = "一般的なフィードバック";
+"feedback.description_title" = "フィードバックの内容";
+"feedback.description_placeholder" = "何が起きたか、何を期待していたか、再現手順を教えてください。（英語・韓国語どちらでも歓迎です！）";
+"feedback.diagnostics_title" = "診断";
+"feedback.include_diagnostics" = "診断ログを含める";
+/* v1.2 (2026-06 audit V10-diag-disclosure): 첨부 실내용(수심·시간 CSV 최대 3개 + 로캘/시간대)과 일치하도록 정확화 — '개인정보 없음' 단정 제거 */
+"feedback.diagnostics_explainer" = "問題解決のため、機種、OS・アプリのバージョン、購読状況、ロケール・タイムゾーン、アプリの動作・エラーログ、ダイブログ（水深・時間・位置）、直近セッションのCSV（最大3件）、さらにApple Watchの機種、watchOS・アプリのバージョン、水深センサー・ワークアウトの診断情報を添付します。氏名・メールは含まれません。";
+"feedback.diag_app_version" = "アプリのバージョン";
+"feedback.diag_device" = "デバイス";
+"feedback.diag_os" = "OS";
+"feedback.diag_subscription" = "サブスクリプション";
+"feedback.diag_sub_active" = "有効";
+"feedback.diag_sub_none" = "なし";
+"feedback.diag_sub_expired" = "期限切れ";
+"feedback.diag_dive_count" = "ダイブ本数";
+"feedback.diag_app_log" = "アプリの動作・エラーログ（個人情報なし）";
+"feedback.diag_dive_logs_file" = "ダイブログファイル（水深・時間・位置）";
+"feedback.diag_csv_logs" = "直近のCSVログ";
+"feedback.diag_watch" = "Apple Watch";
+"feedback.diag_watch_sensor" = "水深センサー・ワークアウトの診断情報（位置・心拍数なし）";
+"feedback.diag_watch_none" = "まだありません";
+"watch.app_version.label" = "Apple WatchのDiveCore";
+"watch.app_version.older_fmt" = "バージョン情報なし（%@より前のバージョン、または更新後に未起動）";
+"feedback.diagnostics_no_pii" = "氏名・メールアドレス・心拍数・メモ・バディ名は含まれません。ダイブログには位置と水深が含まれる場合があります。";
+"feedback.send_button" = "メールで送信";
+"feedback.email_signature" = "DiveCoreのアプリ内フィードバックから送信";
+"feedback.mail_unavailable_title" = "メールが利用できません";
+"feedback.mail_unavailable_message" = "このデバイスにはメールアカウントが設定されていません。メッセージをコピーして support@furyus.dev まで手動でお送りください。";
+"feedback.copy_to_clipboard" = "クリップボードにコピー";
+"feedback.attachments_unavailable_title" = "ファイルを添付できません";
+"feedback.attachments_unavailable_message" = "この iPhone ではメールが設定されていないため、上に表示された診断ファイルを添付できません（メールリンクで送れるのは本文だけです）。ほかのアプリでファイルを共有して support@furyus.dev に送るか、本文だけを送信してください。";
+"feedback.share_diagnostics" = "診断ファイルを共有";
+"feedback.send_text_only" = "本文だけ送信";
+"feedback.thanks_title" = "ありがとうございます！";
+"feedback.thanks_message" = "フィードバックを受け取りました。できるだけ早く返信いたします。";
+
+/* iCloud restore overlay (v4.0.6 — device migration) */
+"restore.cloud_syncing_title" = "iCloudと同期中";
+"restore.cloud_fetching" = "iCloudからダイブ記録を取得中...";
+
+/* Subscription */
+"subscription.title" = "DiveCore Pro";
+"subscription.subtitle" = "プレミアム機能でダイビング体験をアップグレード";
+"subscription.nav_title" = "サブスクリプション";
+/* v1.1.4 (2026-06) free-promo banner shown on the subscription screen during the launch period */
+"subscription.promo_free_banner" = "2026年末まで全機能が無料です — 今のところサブスクリプションなしでDiveCoreをお楽しみください。";
+"subscription.features_title" = "Pro機能";
+"subscription.feature_cloud" = "無制限クラウド同期";
+"subscription.feature_analytics" = "高度なAIレポート";
+"subscription.feature_export" = "ダイブデータのエクスポート";
+"subscription.feature_buddy" = "バディシステム（近日公開）";
+"subscription.status_pro" = "Pro加入者";
+"subscription.status_pro_desc" = "すべてのプレミアム機能がアンロックされています";
+"subscription.status_free" = "無料プラン";
+"subscription.status_free_desc" = "Proにアップグレードしてすべての機能をアンロック";
+"subscription.restore" = "購入を復元";
+"subscription.manage" = "Apple IDサブスクリプションを管理";
+
+/* Subscription v3.9 — Status / Details / Actions */
+"subscription.status_loading" = "読み込み中…";
+"subscription.status_loading_desc" = "サブスクリプション状態を確認中";
+"subscription.status_trial" = "無料トライアル中";
+"subscription.status_active" = "DiveCore Pro";
+"subscription.status_active_desc" = "%@ に更新";
+"subscription.status_autorenew_off_desc" = "自動更新オフ・%@に終了";
+"subscription.status_active_generic" = "Proサブスクリプションが有効です";
+"subscription.status_promo_desc" = "無料プロモーション中 — ご契約中のサブスクリプションはありません";
+"subscription.status_expired_title" = "サブスクリプション期限切れ";
+"subscription.status_revoked_title" = "サブスクリプション返金済み";
+"subscription.status_revoked_desc" = "サブスクリプションがAppleにより返金または取り消されたため、Proアクセスが終了しました。いつでも再加入できます。";
+"subscription.status_expired_desc" = "更新してProアクセスを復元";
+"subscription.status_none" = "有効なサブスクリプションなし";
+"subscription.status_none_desc" = "7日間無料トライアルを開始してProをアンロック";
+
+"subscription.trial_day_x_of_y" = "%d 日目／%d 日";
+"subscription.details_title" = "サブスクリプション詳細";
+"subscription.plan_label" = "プラン";
+"subscription.price_label" = "価格";
+"subscription.started_label" = "開始日";
+"subscription.next_renewal_label" = "次回更新";
+"subscription.trial_ends_label" = "トライアル終了";
+"subscription.expired_on_label" = "期限切れ日";
+"subscription.expires_label" = "有効期限";
+"subscription.expiring_soon" = "7日以内に期限切れ";
+"subscription.per_year" = "／年";
+"subscription.per_month" = "／月";
+"subscription.day_pass_suffix" = "（1日パス）";
+
+"subscription.actions_title" = "管理";
+"subscription.manage_button" = "サブスクリプションを管理";
+"subscription.manage_button_desc" = "プラン変更、キャンセル、支払い方法の更新";
+"subscription.restore_button" = "購入を復元";
+"subscription.restore_button_desc" = "新しいデバイスでサブスクリプションを復元";
+"subscription.terms_button" = "利用規約";
+"subscription.terms_button_desc" = "サブスクリプション規約を表示";
+"subscription.privacy_button" = "プライバシーポリシー";
+"subscription.privacy_button_desc" = "データの取り扱いについて";
+
+"subscription.restore_success_title" = "復元しました";
+"subscription.restore_success_desc" = "DiveCore Proサブスクリプションが復元されました。";
+
+/* Display Customization — Settings */
+"settings.display_section" = "ダイブ表示";
+"settings.dive_display" = "ダイブ表示";
+"settings.dive_display_desc" = "Watchのダイブ画面レイアウトをカスタマイズ";
+/* v1.1.4 (2026-06) prominent Profile entry to the watch dive-screen customizer */
+"settings.dive_display_entry" = "ダイブ画面をカスタマイズ";
+
+/* Watch Setup Guide */
+"settings.watch_setup_section" = "セットアップガイド";
+"settings.watch_setup_title" = "Apple Watchを始める";
+"settings.watch_setup_desc" = "許可 + アクションボタンの設定";
+
+"watch_setup.intro" = "最初のダイブの前に、2つの簡単なステップでApple Watch UltraにDiveCoreをセットアップしましょう。";
+
+"watch_setup.step1.tag" = "ステップ 1";
+"watch_setup.step1.title" = "許可を付与";
+"watch_setup.step1.desc" = "初回起動時に、DiveCoreはApple Watchで以下の許可をリクエストします。すべて「許可」をタップしてください。";
+"watch_setup.step1.dialog_title" = "DiveCoreのアクセスを許可";
+"watch_setup.step1.dialog_allow" = "許可";
+"watch_setup.step1.dialog_deny" = "許可しない";
+"watch_setup.step1.permission.health" = "ヘルスケア（HealthKit）";
+"watch_setup.step1.permission.health_desc" = "ダイビングワークアウトと心拍数";
+"watch_setup.step1.permission.motion" = "モーションとフィットネス";
+"watch_setup.step1.permission.motion_desc" = "水深、姿勢、方位センサー";
+"watch_setup.step1.permission.location" = "位置情報";
+"watch_setup.step1.permission.location_desc" = "エントリー／エキジットのGPS座標";
+"watch_setup.step1.hint" = "以前に許可を拒否した場合: Apple Watch → 設定 → プライバシーとセキュリティ → 該当項目のDiveCoreアクセスを許可してください。";
+
+"watch_setup.step2.tag" = "ステップ 2";
+"watch_setup.step2.title" = "アクションボタンを割り当て";
+"watch_setup.step2.desc" = "Apple Watch Ultra左側のオレンジ色のアクションボタンをDiveCoreに割り当てると、1回押すだけでどこでもReadyモードに入れます。";
+"watch_setup.step2.illust_button" = "アクションボタン";
+"watch_setup.step2.illust_assign" = "DiveCoreに割り当て";
+"watch_setup.step2.subtitle" = "iPhoneから";
+"watch_setup.step2.s1" = "iPhoneで「Watch」アプリを開く";
+"watch_setup.step2.s2" = "マイウォッチタブ →「アクションボタン」";
+"watch_setup.step2.s3" = "アクション → App →「DiveCore」";
+"watch_setup.step2.s4" = "必要に応じて「長押し」も同様に割り当て";
+"watch_setup.step2.alt_title" = "またはApple Watchで直接";
+"watch_setup.step2.alt_desc" = "設定 → アクションボタン → アクション → App → DiveCore";
+"watch_setup.step2.result" = "設定後、アクションボタンを押すとDiveCoreが起動し、システムのウォーターロックとともに自動でReadyモードに入ります。";
+
+"watch_setup.callout.title" = "ヒント";
+"watch_setup.callout.body" = "Readyモードに入ると、システムのウォーターロックが自動的に有効になります。水面でDigital Crownを長押しして解除すると、Readyモードも終了します。ロックが自動で解除されることはありません。";
+
+/* Display Customization — Sections */
+"display.section.layout" = "レイアウトスタイル";
+"display.section.footer" = "フッターフィールド";
+"display.section.stats" = "統計フィールド";
+"display.section.alerts" = "アラートスタイル";
+"display.fields_count" = "個のフィールド";
+"display.footer_desc" = "水深の下に表示するデータを選択します。安全のためNDLは常に含まれます。";
+"display.stats_desc" = "統計画面用に6つのフィールドを選択します（2×3グリッド）。";
+"display.slot" = "スロット";
+"display.safety_locked" = "安全のため必須";
+"display.preview" = "プレビュー";
+"display.preview_note" = "サンプル値です。ダイビング中は実測値が表示されます。";
+"display.reset_defaults" = "デフォルトに戻す";
+
+/* Display Customization — Layout Styles */
+"display.layout.gauge" = "ゲージ";
+"display.layout.minimal" = "ミニマル";
+"display.layout.technical" = "テクニカル";
+
+/* Display Customization — Color Themes (legacy v1 — kept for ocean_blue/garmin/mk3i; v2 keys defined below) */
+"display.theme.ocean_blue" = "オーシャンブルー";
+"display.theme.garmin" = "Garmin";
+"display.theme.mk3i" = "Shearwater";
+
+/* Display Customization — Data Fields */
+"display.field.depth" = "水深";
+"display.field.max_depth" = "最大水深";
+"display.field.avg_depth" = "平均水深";
+"display.field.ndl" = "NDL";
+"display.field.dive_time" = "ダイブ時間";
+"display.field.water_temp" = "水温";
+"display.field.ascent_rate" = "浮上速度";
+"display.field.heart_rate" = "心拍数";
+"display.field.tissue_load" = "組織飽和度";
+"display.field.safety_stop" = "安全停止";
+"display.field.gf" = "GF";
+"display.field.dive_count" = "ダイブ本数";
+"display.field.surface_interval" = "水面休息";
+
+/* Display Customization — Alert Styles */
+"display.alert.vibration" = "バイブのみ";
+"display.alert.color_flash" = "カラーフラッシュ";
+"display.alert.text_banner" = "テキストバナー";
+"display.alert.all" = "すべて（バイブ + カラー + バナー）";
+
+/* Display Config v2 */
+"display.section.theme" = "テーマプリセット";
+"display.layout_variant" = "ダイブ画面レイアウト";
+"display.layout_variant_desc" = "お好みのメイン画面デザインを選択してください。";
+"display.layout_v5" = "テクニカル";
+"display.layout_v5_desc" = "大きなゲージ・複数情報を一目で";
+"display.layout_classic" = "ミニマル";
+"display.layout_classic_desc" = "シンプルな4カードグリッド・色をカスタマイズ可能";
+"display.theme_desc" = "厳選されたカラープリセット — 視認性をテスト済み。下のいずれかの色を調整するとカスタムに切り替わります。";
+"display.theme.classic_dark" = "クラシックダーク";
+"display.theme.ocean" = "オーシャン";
+"display.theme.sunset" = "サンセット";
+"display.theme.night_dive" = "ナイトダイブ";
+"display.theme.tech" = "テック";
+"display.theme.high_contrast" = "ハイコントラスト";
+"display.theme.custom" = "カスタム";
+
+/* Estimated Dive Route */
+"route.section.title" = "推定ダイブルート";
+"route.disclaimer" = "実際のGPSトラッキングではありません。コンパス、モーションセンサー、経過時間から推定し、エントリー／エキジットでの水面GPS測位で補正しています。";
+"route.metric.avg_speed" = "平均速度";
+"route.metric.activity" = "アクティビティ";
+"route.metric.pattern" = "パターン";
+"route.metric.drift" = "流れによるドリフト";
+"route.metric.tortuosity" = "蛇行度";
+"route.metric.path_length" = "経路長";
+"route.no_gps" = "水面GPSが利用できません — インサイトのみ表示";
+"log.no_gps_hint" = "このダイブにはGPSが記録されていません — Apple WatchでDiveCoreの位置情報がオフの場合、エントリー／エキジット地点やダイブサイト名を保存できません。";
+"route.open_in_maps" = "マップで開く";
+"route.section.3d" = "3D水中パス";
+"route.3d.hint" = "左右にドラッグで回転・ピンチでズーム";
+"route.3d.legend_axis" = "下ほど深い · 明るい点＝現在位置";
+"route.3d.depth_profile" = "水深プロファイル";
+
+/* Share Card */
+"share.gas" = "ガス";
+"share.sac" = "SAC（推定）";
+"share.pressure" = "圧力";
+"share.pressure_est" = "圧力（推定）";
+"share.algorithm" = "アルゴリズム";
+"share.dive_no" = "ダイブ";
+"share.no_fly" = "禁飛行";
+"share.preview.title" = "共有プレビュー";
+"share.preview.options" = "カードに含める";
+"share.preview.always_shown" = "水深グラフ、最大水深、水温は常に表示されます";
+"share.preview.always_shown_fmt" = "常にカードに表示：%@";
+"share.share" = "共有";
+"share.option.mode" = "ダイブモード";
+"share.option.date" = "日付";
+"share.option.location" = "場所";
+"share.option.duration" = "ダイブ時間";
+"share.option.avg_depth" = "平均水深";
+"route.pattern.straight" = "直線";
+"route.pattern.loop" = "ループ";
+"route.pattern.exploratory" = "探索的";
+"route.speed_class.relaxed" = "リラックス";
+"route.speed_class.cruising" = "巡航";
+"route.speed_class.active" = "アクティブ";
+"route.activity_class.low" = "低";
+"route.activity_class.medium" = "中";
+"route.activity_class.high" = "高";
+"display.section.accent_color" = "アクセントカラー";
+"display.pick_color" = "色を選択";
+"display.color.cyan" = "シアン";
+"display.color.blue" = "ブルー";
+"display.color.green" = "グリーン";
+"display.color.orange" = "オレンジ";
+"display.color.white" = "ホワイト";
+"display.section.bottom_cards" = "下部カード";
+"display.bottom_cards_desc" = "下部の3つのカードスロットに表示するデータを選択します。";
+"display.fixed_fields_note" = "水深、浮上速度、NDLは常に表示されます。";
+"display.section.max_ring" = "MAXリング";
+"display.max_ring_desc" = "MAXリングに表示するデータを選択します。";
+"display.ring_field" = "リングデータ";
+"display.section.individual_colors" = "個別の色";
+"display.depth_color" = "水深の数字";
+"display.max_ring_color" = "MAXリング";
+"display.section.scuba_cards" = "スキューバ下部カード";
+"display.scuba_cards_desc" = "スキューバダイビング中に下部の3つのカードスロットに表示するデータを選択します。";
+
+/* AI Report — Section Headers (XAI Localization) */
+"report.title" = "AIレポート";
+"report.list_title" = "AIレポート";
+"report.card_title" = "AIダイブレポート";
+"report.dive_score" = "ダイブスコア";
+"report.ai_analysis" = "AI分析";
+"report.depth_risk_profile" = "水深とリスクのプロファイル";
+"report.stress_zones" = "ストレスゾーン";
+"report.air_consumption" = "エア消費（推定）";
+"report.vs_average" = "平均との比較";
+"report.recommendations" = "おすすめ";
+"report.risk_timeline" = "リスクのタイムライン";
+"a11y.risk_timeline_chart" = "リスクタイムラインチャート";
+"a11y.risk_timeline_value" = "平均リスク %1$d/100、最大 %2$d（%3$@の時点）";
+"report.individual_dives" = "個別のダイブ";
+"report.depth_consistency" = "水深の一貫性";
+"report.hr_recovery" = "心拍回復";
+"report.ai_performance" = "AI分析";
+"report.ai_subtitle" = "AIによるダイブパフォーマンスのインサイト";
+"report.score_history" = "スコア履歴";
+"report.all_reports" = "レポート";
+"report.latest" = "最新レポート";
+"report.score" = "スコア";
+"report.zones_count" = "ゾーン";
+
+/* AI Report — Risk Levels */
+"report.risk.safe" = "低い";
+"report.risk.moderate" = "中程度";
+"report.risk.elevated" = "やや高い";
+"report.risk.high" = "高い";
+
+/* AI Report — Metrics */
+"report.metric.max_depth" = "最大水深";
+"report.metric.duration" = "所要時間";
+"report.metric.avg_hr" = "平均心拍数";
+"report.metric.max_hr" = "最大心拍数";
+
+/* AI Report — Trend Dashboard */
+"report.trend.avg_score" = "平均スコア";
+"report.trend.trend" = "トレンド";
+"report.trend.avg_risk" = "平均リスク";
+"report.trend.top_trigger" = "主な要因";
+
+/* AI Report — Comparison Tiles */
+"report.comparison.sac" = "SAC";
+"report.comparison.ndl" = "NDL";
+"report.comparison.hr" = "心拍数";
+"report.comparison.depth" = "水深";
+"report.comparison.time" = "時間";
+
+/* Score Breakdown (XAI) */
+"breakdown.title" = "スコア内訳";
+"breakdown.base" = "ベーススコア";
+"breakdown.rapid_ascent" = "急浮上";
+"breakdown.ndl_approach" = "NDL接近";
+"breakdown.deco_obligation" = "減圧義務の発生";
+"breakdown.high_avg_risk" = "高い平均リスク";
+"breakdown.depth_oscillation" = "水深の上下動";
+"breakdown.hr_spike" = "心拍急上昇";
+"breakdown.stable_hr" = "安定した心拍数";
+"breakdown.good_ascent" = "良好な浮上速度";
+"breakdown.total" = "最終スコア";
+"breakdown.info_button" = "このスコアはどう計算される？";
+"breakdown.count_format" = "%d × %dpts";
+"breakdown.minutes_format" = "%d分 × %dpts/分";
+"breakdown.avg_risk_format" = "平均リスク %d（超過分 × -0.5）";
+
+/* Score Methodology Sheet */
+"methodology.title" = "スコアはどう計算される？";
+"methodology.risk_weights" = "リスク指数の重み付け";
+"methodology.weight.hr" = "心拍ストレス";
+"methodology.weight.ascent" = "浮上速度リスク";
+"methodology.weight.depth" = "水深の変動";
+"methodology.weight.repetitive" = "反復ダイブ";
+"methodology.weight.thermal" = "温度ストレス";
+"methodology.penalty_title" = "減点ルール";
+"methodology.penalty.rapid_ascent" = "急浮上: 1回ごとに -5 pts";
+"methodology.penalty.ndl" = "NDL 5分未満での滞在: -3 pts/分";
+"methodology.penalty.deco" = "減圧義務: 1分あたり -5点";
+"methodology.penalty.yoyo" = "水深の上下動: 1回ごとに -8 pts";
+"methodology.penalty.hr_spike" = "心拍急上昇: 1回ごとに -3 pts";
+"methodology.penalty.high_risk" = "平均リスク > 50: 超過分 × -0.5";
+"methodology.bonus_title" = "加点ルール";
+"methodology.bonus.stable_hr" = "安定した心拍数（σ < 10bpm）: +5 pts";
+"methodology.bonus.good_ascent" = "良好な浮上速度（%@）: +5 pts";
+"methodology.disclaimer" = "このスコアは参考用のみで、安全機器の代わりにはなりません。";
+
+/* SAC Disclaimer (enhanced) */
+"report.sac.disclaimer.enhanced" = "これらの値は心拍数ベースの推定値のみです。実際のエア消費量は大きく異なる場合があります。ダイブプランニングには使用しないでください。";
+
+/* Disclaimer */
+"disclaimer.not_certified" = "このアプリは認定ダイブコンピュータの代わりにはなりません。レジャーダイビングの補助とログ記録のみに使用してください。";
+
+/* Safety Disclaimer Modal */
+"disclaimer.title" = "重要な安全に関する注意";
+"disclaimer.heading" = "ダイブの前に";
+"disclaimer.point1_title" = "認定ダイブコンピュータではありません";
+"disclaimer.point1_desc" = "DiveCoreはレジャーダイビングの補助およびログ記録ツールです。認定ダイブコンピュータの代わりにはなりません。必ず認定済みのメインダイブコンピュータを携行してください。";
+"disclaimer.point2_title" = "医学的助言ではありません";
+"disclaimer.point2_desc" = "減圧計算、リスク評価、およびすべての分析は情報提供のみを目的としています。医学的または安全上の助言には該当しません。";
+"disclaimer.point3_title" = "自己責任でのダイビング";
+"disclaimer.point3_desc" = "ダイビングには減圧症（DCI）、圧外傷、溺水などの本質的なリスクが伴います。適切なトレーニング、機材、バディ手順はあなた自身の責任です。";
+"disclaimer.point4_title" = "データの正確性";
+"disclaimer.point4_desc" = "センサーデータ、水深表示、計算には誤差が含まれる場合があります。水中での安全上重要な判断をこのアプリだけに頼らないでください。";
+"disclaimer.point5_desc" = "フリーダイビングは決して単独で行わないでください。浮上中の浅水ブラックアウトは予告なく起こり、本アプリでは検知できません。フリーダイブモードでは減圧・無減圧限界・ガスの警報が無効になります。訓練を受けた人の直接監視下でのみ潜水してください。";
+"disclaimer.point5_title" = "フリーダイビング固有のリスク";
+"disclaimer.accept" = "理解して同意します";
+"disclaimer.scroll_hint" = "最後までスクロールすると同意できます";
+"disclaimer.footer" = "続行することで、これらの安全警告を読んで理解したことを確認したものとみなされます。";
+
+/* Privacy Policy */
+"privacy.title" = "プライバシーポリシー";
+"privacy.section_data" = "データ収集";
+"privacy.data_desc" = "DiveCoreはApple Watchのセンサーからダイブデータ（水深、所要時間、心拍数）を記録し、デバイスにローカルで保存します。心拍数データを除くダイブログとレポートは、Apple IDでサインインしている場合、プライベートなiCloudデータベースに同期されます。";
+"privacy.section_health" = "HealthKitデータ";
+"privacy.health_desc" = "心拍数と水中水深データは、ダイブセッション中（短いReadyフェーズを含む）にのみHealthKitを通じてアクセスされます。心拍数の測定値と心拍イベント記録（スパイクゾーン、心拍ベースのスコア項目、リスクのタイムライン）はデバイス内に留まり、iCloud、当社のサーバー、または第三者にアップロードされることは一切ありません。ダイブスコアや推定エア消費量（SAC）など、iCloudに同期される複合統計は、心拍数を含む複数のセンサーからデバイス上で計算されますが、心拍数の値は含みません。";
+"privacy.section_location" = "位置情報データ";
+"privacy.location_desc" = "GPS座標はダイブのエントリーとエキジット地点で記録されます。位置情報データはダイブログとiCloudプライベートデータベースにのみ保存されます。";
+"privacy.section_cloud" = "iCloud同期";
+"privacy.cloud_desc" = "ダイブログ、レポート、設定はiCloudプライベートデータベースを介して同期され、転送時および保存時に暗号化されます（Apple IDで高度なデータ保護が有効な場合はエンドツーエンドで暗号化）。ダイブ、健康、位置情報のデータが当社のサーバーに保存されることはありません。サーバー側にある唯一のデータは、アカウント削除時にサインインを取り消すためだけに保持される不透明なSign in with Appleトークンです。";
+"privacy.section_sharing" = "データ共有";
+"privacy.sharing_desc" = "DiveCoreはあなたの個人データを第三者に販売、共有、または送信しません。すべてのデータはあなたのデバイスとプライベートなiCloudアカウントに留まります。";
+"privacy.section_delete" = "データ削除";
+"privacy.delete_desc" = "個別のダイブログとレポートはいつでも削除できます。アプリをアンインストールするとすべてのローカルデータが削除されます。iCloudデータは設定 > Apple ID > iCloudで管理できます。";
+"privacy.contact" = "プライバシーに関するお問い合わせ: support@furyus.dev";
+
+/* App Info Links */
+"settings.app_privacy" = "プライバシーポリシー";
+"settings.app_terms" = "利用規約";
+
+/* Tab Bar — Studio */
+"tab.studio" = "スタジオ";
+
+/* DiveCore Studio */
+"studio.subtitle" = "水中写真の補正";
+"studio.import" = "読み込み";
+/* v1.2 (2026-06 실사용 점검): Studio 파일 백업 미포함 고지 + 복원 후 무음 정리 1회 안내 */
+"studio.local_only_notice" = "Studioの写真・動画はこのデバイスにのみ保存され、iCloudバックアップやデバイス移行からは復元されません。残しておきたい結果は写真アプリにエクスポートしてください。";
+"studio.pruned_title" = "一部のプロジェクトを削除しました";
+"studio.pruned_message" = "ソースファイルが見つからなかったプロジェクトをライブラリから削除しました。StudioファイルはiCloudバックアップに含まれないため、デバイス移行や復元後に回復できません。";
+"studio.projects_count" = "個のプロジェクト";
+"studio.empty_title" = "まだ写真がありません";
+"studio.empty_subtitle" = "水中写真を読み込んで\n水中で失われた色を復元しましょう。";
+"studio.import_first" = "最初の写真を読み込む";
+"studio.linked" = "ダイブにリンク済み";
+"studio.feature.manual" = "手動補正";
+"studio.feature.manual_desc" = "赤み、コントラスト、彩度を精密スライダーで微調整。";
+"studio.feature.auto" = "AI自動補正";
+"studio.feature.auto_desc" = "自動カラー分析と水中補正。";
+"studio.feature.depth" = "水深ベースの補正";
+"studio.feature.depth_desc" = "ダイブログデータを使った物理ベースの補正。";
+
+/* Photo Editor */
+"photo.mode.auto" = "自動";
+"photo.mode.manual" = "手動";
+"photo.mode.depth" = "水深";
+"photo.water.tropical" = "熱帯";
+"photo.water.temperate" = "温帯";
+"photo.water.cold_green" = "冷水／グリーン";
+"photo.water.murky" = "濁り";
+"photo.water.deep_blue" = "ディープブルー";
+"photo.water_type" = "水質";
+"photo.water_type.auto" = "AI自動";
+"photo.water_type.manual" = "手動";
+"photo.slider.red" = "赤み復元";
+"photo.slider.contrast" = "コントラスト";
+"photo.slider.saturation" = "彩度";
+"photo.slider.color_temp" = "色温度";
+"photo.slider.dehaze" = "かすみ除去";
+"photo.slider.clarity" = "明瞭度";
+"photo.slider.brightness" = "明るさ";
+"photo.slider.green" = "グリーン";
+"photo.slider.blue" = "ブルー";
+"photo.slider.intensity" = "強度";
+"photo.enhancement_style" = "補正スタイル";
+"photo.intensity.natural" = "ナチュラル";
+"photo.intensity.balanced" = "バランス";
+"photo.intensity.enhanced" = "強調";
+"photo.intensity.natural_desc" = "ナチュラルなドキュメンタリースタイル — 肉眼で見たまま";
+"photo.intensity.balanced_desc" = "中程度のカラー強調 — 控えめな改善";
+"photo.intensity.enhanced_desc" = "はっきりした色の復元 — 水中カラーを強調";
+"photo.reset" = "すべてリセット";
+"photo.original" = "オリジナル";
+"photo.corrected" = "補正後";
+"photo.compare" = "比較";
+"photo.export" = "エクスポート";
+"photo.export_success" = "写真を正常にエクスポートしました";
+"photo.delete" = "削除";
+"photo.done" = "完了";
+"photo.cancel" = "キャンセル";
+"photo.pro_hint" = "DiveCore Proで高度なスライダーをアンロック";
+"photo.compare.title" = "ビフォー／アフター";
+"photo.compare.before" = "ビフォー";
+"photo.compare.split" = "分割";
+"photo.compare.after" = "アフター";
+"photo.analysis.title" = "AI分析";
+"photo.depth.select_log" = "ダイブログをリンク";
+"photo.depth.no_logs_title" = "まだダイブログがありません";
+"photo.depth.no_logs_message" = "水深ベースの補正は、記録したダイブの水深を使います。Apple Watchでダイブを記録してから、ここでリンクしてください。";
+"photo.depth.absorbed" = "吸収";
+"photo.depth.red_absorbed_fmt" = "吸収された赤: %@";
+"photo.depth.shallow" = "色の損失は最小限";
+"photo.depth.red_loss" = "赤の退色が始まる";
+"photo.depth.orange_loss" = "オレンジ／赤が失われる";
+"photo.depth.yellow_loss" = "黄／赤が失われる";
+"photo.depth.deep_blue" = "ブルーが優勢";
+"photo.error.load_failed" = "画像の読み込みに失敗しました";
+"photo.error.export_failed" = "エクスポートに失敗しました";
+"photo.error.save_to_photos_failed" = "写真への保存に失敗しました";
+
+/* Watermark */
+"photo.watermark.title" = "DiveCoreウォーターマーク";
+"photo.watermark.style.minimal" = "ミニマル";
+"photo.watermark.style.detailed" = "詳細";
+"photo.watermark.style.logoOnly" = "ロゴ";
+"photo.watermark.style.diveLogCard" = "ダイブカード";
+"photo.watermark.logo_toggle" = "ロゴ";
+
+/* Studio Sections */
+"studio.section.photo" = "写真AI編集";
+"studio.section.video" = "動画AI編集";
+"studio.batch" = "バッチ";
+"studio.import_photo" = "写真を読み込む";
+"studio.import_video" = "動画を読み込む";
+"studio.video_empty_desc" = "水中動画を読み込んでAIカラー補正を適用しましょう。";
+"studio.title" = "DiveCore Studio";
+"studio.before" = "ビフォー";
+"studio.after" = "アフター";
+"studio.delete_confirm_title" = "プロジェクトを削除しますか？";
+"studio.delete_confirm" = "削除";
+"studio.delete_cancel" = "キャンセル";
+"studio.delete_confirm_message" = "このプロジェクトは完全に削除されます。";
+
+/* Photo Editor — Additional */
+"photo.slider.denoise" = "ノイズ除去";
+"photo.upscale" = "アップスケール";
+"photo.ai_auto" = "AI自動";
+
+/* Video Editor */
+"video.title" = "動画編集";
+"video.preview_frame" = "プレビューフレーム";
+"video.ai_auto" = "AI自動";
+"video.reset" = "リセット";
+"video.output_resolution" = "出力解像度";
+"video.export" = "動画をエクスポート";
+"video.export_success" = "エクスポート完了 — 写真に保存しました";
+"video.export_success_local" = "エクスポート完了 — DiveCore Studioに保存しました";
+"video.play_original" = "オリジナル";
+"video.play_exported" = "補正後を再生";
+"video.status.exported" = "エクスポート済み";
+"video.status.processing" = "処理中";
+"video.status.failed" = "失敗";
+"video.status.preparing" = "準備中…";
+"video.status.frames" = "フレームを処理中…";
+"video.status.audio" = "オーディオをコピー中…";
+"video.status.finalizing" = "仕上げ中…";
+"video.status.complete" = "完了";
+
+/* Batch Processing */
+"batch.title" = "バッチ処理";
+"batch.header" = "バッチAI処理";
+"batch.subtitle" = "写真を選択して一括で補正を適用";
+"batch.upscale" = "アップスケール";
+"batch.watermark" = "ウォーターマーク";
+"batch.processing" = "処理中...";
+"batch.queue" = "キュー";
+"batch.clear" = "クリア";
+"batch.select_photos" = "写真を選択";
+"batch.empty" = "スタジオに写真がありません。まず写真を読み込んでください。";
+"batch.status.queued" = "待機中";
+"batch.status.processing" = "処理中...";
+"batch.status.completed" = "完了";
+"batch.status.failed" = "失敗: %@";
+
+/* iCloud Backup Settings */
+"cloud.nav_label" = "iCloudダイブログバックアップ";
+"cloud.nav_subtitle" = "再インストールやデバイス変更をまたいでダイブログをバックアップ、同期、復元します。";
+"cloud.nav_title" = "iCloudバックアップ";
+"cloud.status_title" = "Appleアカウントバックアップ";
+"cloud.status_on" = "Appleアカウントでダイブログをバックアップおよび復元できます。";
+"cloud.status_off" = "iCloudバックアップはオフです。ダイブログはこのiPhoneにのみローカルで保存されます。";
+"cloud.status_unavailable" = "iCloudが利用できません。Apple IDとiCloud Driveの設定を確認してください。";
+"cloud.label_signed_in" = "サインイン済み";
+"cloud.signed_in_apple_account" = "Apple Account";
+"cloud.label_backup" = "バックアップ";
+"cloud.label_last_backup" = "最終バックアップ";
+"cloud.label_local_logs" = "ローカルログ";
+"cloud.value_enabled" = "有効";
+"cloud.value_off" = "オフ";
+"cloud.value_never" = "なし";
+"cloud.section_controls" = "バックアップコントロール";
+"cloud.toggle_use" = "iCloudバックアップを使用";
+"cloud.toggle_desc" = "再インストール後や新しいiPhoneでもダイブログを復元できるようにします。";
+"cloud.msg_enabled" = "iCloudバックアップを有効にしました。";
+"cloud.msg_disabled" = "iCloudバックアップを無効にしました。ログはローカルにのみ保持されます。";
+"cloud.btn_syncing" = "同期中...";
+"cloud.btn_backup_now" = "今すぐバックアップ";
+"cloud.btn_backup_desc" = "現在のログと削除マーカーをiCloudにアップロードします。";
+"cloud.section_restore" = "復元";
+"cloud.btn_restore_merge" = "復元してマージ";
+"cloud.btn_restore_merge_desc" = "ローカルログとiCloudを統合し、ログIDで重複を排除します。";
+"cloud.btn_restore_replace" = "ローカルをiCloudで置き換え";
+"cloud.btn_restore_replace_desc" = "iCloudのコピーをこのiPhoneの信頼できる情報源として使用します。";
+"cloud.alert_merge_title" = "iCloudログとマージしますか？";
+"cloud.alert_merge_msg" = "ローカルログがiCloudログとマージされます。重複IDは排除され、削除済みのログは削除されたままになります。";
+"cloud.alert_replace_title" = "ローカルログを置き換えますか？";
+"cloud.alert_replace_msg" = "これによりローカルログがiCloudのコピーに置き換えられます。iCloudで追跡されている削除済み項目は削除されたままになります。";
+"cloud.alert_cancel" = "キャンセル";
+"cloud.alert_merge" = "マージ";
+"cloud.alert_replace" = "置き換え";
+"cloud.section_privacy" = "プライバシー";
+"cloud.privacy_desc" = "ダイブログ、レポート、削除マーカー、プロフィールのメタデータは、あなたのプライベートなiCloudデータベースに保存されます。データはあなたのAppleアカウントに限定され、他のユーザーと共有されることはありません。";
+"cloud.msg_initial_sync" = "初回のiCloud同期が完了しました。";
+"cloud.msg_backup_done" = "%@ にバックアップが完了しました。";
+"cloud.msg_unavailable" = "iCloudバックアップが利用できません。";
+"cloud.msg_backup_failed" = "バックアップに失敗しました。ネットワークを確認してもう一度お試しください。";
+"cloud.msg_sync_in_progress" = "すでに同期が進行中です。しばらくしてからもう一度お試しください。";
+
+/* v4.0.8 (audit fixes M5/M7/iPhone UX/U8) */
+"settings.mail_not_configured" = "このデバイスにメールが設定されていません。フィードバックは support@furyus.dev までお送りください";
+"delete_account.failed_retry" = "再試行";
+"home.status.syncing" = "同期中";
+"home.status.synced" = "同期済み";
+"home.status.local_only" = "ローカルのみ";
+/* v1.1.2 (2026-06) localonly-chip-actionable: LOCAL ONLY 칩 탭 → iCloud 백업 설정 이동 힌트 */
+"home.status.local_only.hint" = "ダブルタップでiCloudバックアップを設定";
+"home.status.offline" = "オフライン";
+"home.status.sync_failed" = "同期失敗";
+"home.cloud_error.retry" = "再試行";
+/* v1.1.2 (2026-06) classified cloud-error copy — transient(network) shown calmly, never the raw CKError */
+"cloud.error.transient" = "このiPhoneに保存しました — オンラインに戻ると自動でバックアップされます。";
+"cloud.error.auth" = "iCloudにサインインしてダイブログをバックアップしてください。";
+"cloud.error.quota" = "iCloudストレージがいっぱいです。空き容量を確保してバックアップを続けてください。";
+"cloud.error.generic" = "バックアップで問題が発生しました。ログはこのiPhoneに安全に保存されています。後ほどもう一度お試しください。";
+"cloud.error.account" = "iCloudに接続できません。サインイン状態とiCloudの空き容量を確認して、もう一度お試しください。";
+"cloud.error.empty_cloud" = "iCloudにバックアップされたログがないため、置き換えを取り消しました。端末のログはそのまま保持されます。";
+"general.close" = "閉じる";
+"restore.taking_longer" = "予想より時間がかかっています — バックグラウンドで続行します";
+
+/* DebugLogs view (M3 cleanup) */
+"debuglogs.nav_title" = "デバッグログ";
+"debuglogs.delete_all_title" = "すべてのログを削除しますか？";
+"debuglogs.delete_all_button" = "すべて削除";
+"debuglogs.delete_all_confirm_format" = "%d 件のデバッグログファイルがすべて完全に削除されます。";
+"debuglogs.section_title" = "ダイブセンサーログ";
+"debuglogs.files_count_format" = "%d 件のファイル · %@";
+"debuglogs.section_explanation" = "各ダイブの後、CSVログがApple Watchから自動的に送信されます。ログをタップして分析用に共有できます。";
+"debuglogs.empty_title" = "デバッグログがありません";
+"debuglogs.empty_subtitle" = "Apple Watchでダイブを完了するとここにログが表示されます。";
+"cloud.msg_restore_unavailable" = "iCloud復元が利用できません。";
+"cloud.msg_restore_failed" = "復元に失敗しました。ローカルデータは変更されていません。ネットワークを確認してもう一度お試しください。";
+"cloud.msg_merge_done" = "ローカルとiCloudのログを正常にマージしました。";
+"cloud.msg_replace_done" = "ローカルログをiCloudのコピーで置き換えました。";
+
+/* Dive Log Detail — Photos */
+"log.photos" = "写真";
+
+/* Gas Card */
+"gas.pressure" = "圧力";
+
+/* Watch Standalone Settings */
+"settings.watch_standalone_title" = "Watch設定";
+"settings.watch_gas_type" = "ガスの種類";
+"settings.watch_volume" = "容量";
+"settings.watch_start_pressure" = "開始圧力";
+"settings.watch_tank" = "タンク";
+"settings.watch_crown_hint" = "Digital Crownで値を調整";
+"settings.watch_ppo2_max" = "ppO2 最大";
+"settings.watch_conservatism" = "保守度";
+"settings.watch_conservatism_footer" = "保守的な設定では無減圧限界が短く、停止が長くなります";
+"settings.watch_save_close" = "保存して閉じる";
+
+/* Dive Score — Accessibility labels (color-blind friendly) */
+"dive_score.label.excellent" = "優秀";
+"dive_score.label.good" = "良好";
+"dive_score.label.caution" = "注意";
+"dive_score.label.warning" = "警告";
+
+/* v1.2 (2026-06 UX) — Score disclaimer (statistical metric, not a safety rating) */
+"dive_score.disclaimer" = "統計的な指標であり、安全評価ではありません";
+
+/* Dive Report — score breakdown hint */
+"dive_report.score_breakdown_hint" = "タップしてスコア内訳を表示";
+
+/* Home — Hero CTA when report is nil */
+"home.hero.tap_to_analyze" = "タップしてAI分析を開始";
+"home.hero.trend_title" = "最近のダイブスコア";
+
+/* Settings — saved toast */
+"settings.saved_toast" = "設定を保存しました";
+
+/* v3.3/v3.4 — Common Actions */
+"common.cancel" = "キャンセル";
+"common.i_understand" = "理解しました";
+"common.reset" = "リセット";
+
+/* v3.3/v3.4 — Alert Dialogs */
+"alert.reset_defaults.title" = "デフォルトに戻しますか？";
+"alert.reset_defaults.body" = "すべての設定がデフォルト値に戻ります。ダイブログとプロフィールデータは保持されます。";
+"alert.ppo2_toxicity.title" = "酸素中毒の危険";
+"alert.ppo2_dive.body" = "ppO2 1.50以上はレジャーの限界を超えています。\n酸素中毒は水中でCNSけいれんを引き起こすことがあります — 経験豊富なテクニカルダイバー専用です。";
+
+/* v3.3/v3.4 — Settings Warnings */
+"settings.ppo2.dive_warning" = "酸素中毒の危険 — 経験豊富なダイバー専用";
+"home.trend_header" = "パフォーマンスの推移";
+"batch.warn.downscaled" = "メモリ安全のため入力を縮小しました";
+"batch.warn.upscale_reduced" = "メモリ安全のためアップスケールを %@ に縮小しました";
+"batch.warn.photos_denied" = "ローカルにのみ保存 — 写真の許可が拒否されました";
+
+/* Cert levels — display labels (v5 r 2026-05-29; stored tag stays English) */
+"cert.open_water" = "オープンウォーター";
+"cert.advanced" = "アドバンスドオープンウォーター";
+"cert.rescue" = "レスキューダイバー";
+"cert.divemaster" = "ダイブマスター";
+"cert.instructor" = "インストラクター";
+
+/* v2.0 — 프리다이빙 완성(DNF/스타일/랩 거리/길게 누르기/세션 시간) */
+"freedive.discipline.dnf" = "ダイナミックノーフィン (DNF)";
+"freedive.style.cwt" = "CWT — コンスタントウェイト";
+"freedive.style.cwtb" = "CWTB — バイフィン";
+"freedive.style.fim" = "FIM — フリーイマージョン";
+"freedive.set.depth_style" = "スタイル";
+"freedive.set.pool_length" = "プールの長さ";
+"freedive.session.span" = "セッション";
+"freedive.session.dive_total" = "潜水合計";
+"freedive.session.rest_total" = "休息合計";
+"share.freedive_discipline" = "種目";
+"unit.bpm" = "bpm";
+"unit.hour_short" = "時間";
+"paywall.purchase_pending_title" = "承認待ち";
+"cert.none" = "なし";
+
+// ── Phase 2 (Pressure Slate): 4탭 IA · Today · Me ──
+"tab.today" = "今日";
+"tab.me" = "マイ";
+"me.studio_library" = "プロジェクトライブラリ";
+"me.studio_library_desc" = "Studioの写真・動画プロジェクト";
+"today.hero.watch_title" = "Apple Watchの準備が必要";
+"today.hero.watch_unpaired" = "Watchアプリが接続されていません。ペアリングとアプリのインストールを確認してください。";
+"today.hero.watch_healthkit_off" = "HealthKitがオフのため水深が記録されません。";
+"today.hero.watch_cta" = "設定を開く";
+"today.watch_update.title" = "Apple WatchでDiveCoreを開いてください";
+"today.watch_update.body" = "このiPhoneは、Apple WatchのDiveCoreから最新のバージョン情報を受け取っていません。Apple WatchでDiveCoreを一度開いてください。Apple WatchのApp StoreにDiveCoreのアップデートが表示されている場合は、先にインストールしてください。";
+"today.hero.sync_pending_format" = "Watchから%d件が同期待ちです";
+"today.latest_dive" = "最新のダイビング";
+
+// ── Phase 3 (Pressure Slate): 데이터 출처 표기 ──
+"provenance.full_record" = "完全な記録";
+"provenance.partial" = "部分的に測定";
+"provenance.estimated_summary" = "要約から推定";
+"provenance.short.partial" = "部分";
+"provenance.short.summary" = "要約";
+"provenance.estimated_tag" = "推定";
+"provenance.temp_source_note" = "取得元未記録 · センサーまたは推定";
+"provenance.synthetic_report" = "要約に基づく合成レポート — 実測プロファイルがないため、心拍・ストレス・浮上リスク項目は表示されません。";
+// v2.1 (오너 결정 2026-09-21): '부분 측정' 뱃지를 탭하면 펼쳐지는 '이 다이빙에 없는 기록'
+"provenance.detail.title" = "このダイブに記録されていない項目";
+"provenance.missing.route" = "水中ルート";
+"provenance.missing.route.hint" = "1秒ごとのルート記録がWatchから届いていません。以前のバージョンで記録されたダイブか、詳細記録の転送が完了していないダイブです。";
+"provenance.missing.entry_gps" = "エントリー地点のGPS";
+"provenance.missing.entry_gps.hint" = "エントリー時に位置を取得できませんでした。Watchアプリの位置情報がオフの場合は、常に空欄になります。";
+"provenance.missing.water_temp" = "水温";
+"provenance.missing.water_temp.hint" = "このダイブでは水温の測定値が届いていません。";
+"provenance.missing.gf" = "保守度（GF）設定";
+"provenance.missing.gf.hint" = "このダイブで使用されたGF値が届いていません。以前のバージョンで記録されたダイブか、詳細記録の転送が完了していないダイブです。";
+"provenance.detail.footer" = "水深や時間など、記録されている値は実測値のままです。このダイブにないのは上記の項目だけです。";
+"provenance.detail.a11y_hint" = "ダブルタップして、このダイブに記録されていない項目を表示します";
+
+// ── Phase 5 (Pressure Slate): Dive Brief ──
+"plan.brief.title" = "ダイブブリーフ";
+"plan.brief.desc" = "現在のプラン（水深・時間・ガス・GFスナップショット）をWatchの準備画面にブリーフィングカードとして送ります。表示のみ — Watchの設定は変更されません。";
+"plan.brief.send" = "Watchにブリーフを送信";
+"plan.brief.sent" = "送信済み — Watchの確認待ち";
+"plan.brief.queued" = "オフライン — 接続時に自動配信";
+"plan.brief.acked" = "Watchで受信確認済み";
+
+// ── P1-5: Dive Brief 게이팅 ──
+"plan.brief.failed" = "送信失敗 — Watchのペアリング/インストールを確認";
+"plan.brief.blocked" = "NDL/MODを超えるプランは送信できません — プランを調整してください。";
+"plan.brief.gas_confirm" = "ガス不足警告のあるプランです。それでもWatchに送信しますか？";
+"plan.brief.gas_confirm_send" = "警告を確認 — 送信";
+
+// ── v1.1.7 (2026-08): Planner — PADI RDP (metric) ──
+"planner.nitrox_ead_note" = "ナイトロックスは等価空気深度（EAD）でエア用RDPを参照します。上のMODも確認してください。";
+"planner.repetitive_dive" = "反復潜水";
+"planner.repetitive_desc" = "前のダイブの残留窒素を反映します（RDP表2・3）。両ダイブとも同じガスを想定します。";
+"planner.previous_depth" = "前のダイブの深度";
+"planner.previous_time" = "前の潜水時間";
+"planner.surface_interval" = "水面休息時間";
+"planner.group_after_dive1" = "1本目終了後のグループ";
+"planner.group_after_si" = "休息後のグループ";
+"planner.rnt" = "残留窒素時間（RNT）";
+"planner.adjusted_ndl" = "調整後の無減圧潜水時間";
+"planner.no_residual" = "水面休息が表の範囲を超えており、残留窒素はありません。新規ダイブとして計算します。";
+"planner.warn_prev_exceeds_ndl" = "前のダイブがRDPの無減圧限界を超えているため、圧力グループを求められません";
+"planner.pressure_group" = "圧力グループ";
+"planner.total_bottom_time" = "合計潜水時間";
+"planner.rdp_basis" = "PADIレクリエーショナル・ダイブ・プランナー（RDP、メートル法）に基づきます — 深度・時間はRDPの規則どおり切り上げます。海面〜標高300mで有効。事前計画の参考値であり、実際のダイブはダイブコンピュータに従ってください。 ウォッチはBühlmann ZHL-16C（保守度設定を含む）で計算するため、同じ計画でも無減圧時間が短く表示されることがあります。その場合はウォッチに従ってください。";
+"planner.warn_depth_beyond_rdp" = "RDP表の範囲（最大42m）を超える深度です";
+"planner.warn_repetitive_depth_limit" = "RDP：反復潜水は40mまでです";
+"planner.warn_repetitive_not_permitted" = "RDP：この圧力グループではこの深度への反復潜水はできません — 休息を延ばすか浅く計画してください";
+"planner.emergency_deco_short" = "RDP緊急規則（超過5分以内）：%@で8分停止後、6時間は潜水禁止";
+"planner.emergency_deco_long" = "RDP緊急規則（超過5分超）：%@で15分停止（エアが許す限り）後、24時間は潜水禁止";
+"planner.warn_min_si_wx" = "RDP：1日に3本以上のダイビングを計画する場合、圧力グループW/Xには最低1時間の水面休息が必要です";
+"planner.warn_min_si_yz" = "RDP：1日に3本以上のダイビングを計画する場合、圧力グループY/Zには最低3時間の水面休息が必要です";
+"planner.warn_42m_emergency" = "RDP：42mは緊急時専用です — 40m以浅で計画してください";
+"planner.safety_stop_required" = "安全停止が必須 — %1$@で3分（RDP：限界の3グループ以内、または%2$@以深）";
+"planner.info_rdp_rules" = "RDPはスクエアプロファイルと%1$@以下の浮上を前提とします。寒冷・激しいダイブは%2$@深く計画してください。";
+"planner.ead_format" = "EAD %@ → RDP %@列";
+"planner.rdp_depth_format" = "RDP %@列を適用";
+"planner.continuous_column_format" = "連続ダイブ — 深い方のダイブのRDP %@列を適用";
+"planner.continuous_dive" = "水面休息が10分未満 — RDPでは両方を1本の連続ダイブとして計算します（潜水時間を合算、深い方の深度を適用）";
+
+
+// MARK: - 계정 소유권 잠금 화면 (v1.1.7 지역화)
+"account.locked.title" = "ダイビングデータは保護されています";
+"account.locked.other_owner" = "この端末のダイビングデータは別のApple アカウントが所有しています。そのアカウントでサインインすると開けます。";
+"account.locked.unresolved_legacy" = "既存のダイビングデータをこのApple アカウントに安全に関連付けられなかったため、そのまま保持しています。元のアカウントでサインインするか、サポートにお問い合わせください。";
+"account.locked.generic" = "現在のアカウントではこの端末のダイビングデータを開けません。";
+"account.locked.sign_out" = "サインアウト";
+"account.locked.claim_confirm_body" = "このiPhoneのダイビング記録がご自身のものである場合のみ実行してください。削除されるものはなく、このアカウントで閲覧・同期できるようになります。";
+"account.locked.claim_confirm_title" = "このデータを現在のアカウントに紐付けますか？";
+"account.locked.claim" = "自分のデータです — このアカウントに紐付ける";
+
+// v2.0 (감사): 3D 경로 재생 컨트롤 VoiceOver 라벨
+"a11y.play" = "再生";
+"a11y.pause" = "一時停止";
+"a11y.playback_speed" = "再生速度";
+"a11y.playback_position" = "再生位置";
+"settings.sync_requested" = "Apple Watchに送信しました";
+
+
+/* ── App Intents / Siri / 바로가기 (v2.0 감사) ────────────────────────────
+   LocalizedStringResource·IntentDescription은 **리터럴 자체를 키로** 메인 번들에서 찾는다.
+   그 키가 .strings에 없어서 14개 로케일 전부 영어로 노출됐다. 키는 영어 원문 그대로 둔다. */
+"Start Dive Computer" = "ダイブコンピュータを開始";
+"Opens the DiveCore app. Start the actual dive on your watch." = "DiveCoreアプリを開きます。実際のダイビングはWatchで開始してください。";
+"Diving" = "ダイビング";
+"Start your dive on the Apple Watch — press the Action Button or open DiveCore there." = "ダイビングはApple Watchで開始してください — アクションボタンを押すか、WatchでDiveCoreを開きます。";
+"How to End a Dive" = "ダイビングの終了方法";
+"Explains how to end a dive. Dives can only be ended on the watch — this cannot end one remotely." = "ダイビングの終了方法を案内します。終了はWatchでのみ可能で、遠隔では終了できません。";
+"This can’t end an active dive. End it on your Apple Watch: at the surface, press and hold the Digital Crown to release Water Lock — that ends the dive. While a decompression obligation is still owed, the dive keeps running." = "進行中のダイビングは終了できません。Apple Watchで終了してください — 水面でDigital Crownを長押ししてウォーターロックを解除すると、ダイビングが終了します。減圧義務が残っている間はダイビングが続きます。";
+"Quick Start Dive" = "ダイビングをクイック開始";
+"Opens the app. Start the actual dive on your watch." = "アプリを開きます。実際のダイビングはWatchで開始してください。";
+"Dive Mode" = "ダイブモード";
+"Start Dive" = "ダイビング開始";
+"Scuba Diving" = "スクーバダイビング";
+"Start your dive on the Apple Watch (Action Button or the app)." = "ダイビングはApple Watchで開始してください（アクションボタンまたはアプリ）。";
+
+/* v2.0 전체 감사: 하드코딩 영어 정정 */
+"cloud.error.foreign_owner" = "iCloudデータの所有者がサインイン中のApple アカウントと一致しません。双方のデータを保護するためバックアップを停止しました。";
+
+/* v2.0 전체 감사: 1일권은 비갱신 상품 — '자동 갱신' 문구와 분리 */
+"subscription.status_daypass_desc" = "%@に期限切れ・自動更新なし";
+
+/* v2.0 전체 감사: 임포트 실패가 조용히 버려지던 것 — 사용자 피드백 */
+"studio.import_failed_title" = "読み込みに失敗";
+"studio.import_failed_photos" = "写真%d枚を保存できませんでした。デバイスの空き容量を確認して再試行してください。";
+"studio.import_failed_video" = "動画を保存できませんでした。デバイスの空き容量を確認して再試行してください。";
+"studio.import_failed_video_load" = "ライブラリから動画を読み込めませんでした。iCloudに保存されている場合は、接続を確認してもう一度お試しください。";
+"studio.importing_video" = "動画を読み込み中…";
+
+/* v2.0 전체 감사: 배치·영상 처리 상태·오류가 하드코딩 영어였다 */
+"batch.summary_fmt" = "完了 %1$d件・失敗 %2$d件";
+"batch.err.load_original" = "元画像を読み込めませんでした";
+"batch.err.correction" = "補正に失敗しました";
+"batch.err.save" = "保存に失敗しました";
+"batch.warn.photos_export" = "アプリ内のみ保存 — 写真アプリへの書き出しに失敗";
+"video.err.no_track" = "ビデオトラックが見つかりません";
+"video.err.reader" = "ビデオリーダーの準備に失敗しました";
+"video.err.writer" = "ビデオライターの準備に失敗しました";
+"video.err.dimensions" = "動画のサイズが不正です";
+"video.err.duration" = "動画の長さを読み取れませんでした";
+"video.err.frame" = "動画のフレームを処理できませんでした";
+"video.err.encode" = "動画を書き出せませんでした";
+"video.err.processing_fmt" = "処理に失敗しました: %@";
+"video.err.cancelled" = "処理をキャンセルしました";
+"video.err.original_missing" = "元の動画が見つかりません";
+"video.err.photos_save_fmt" = "写真アプリに保存できませんでした: %@";
+"video.err.export_cancelled" = "書き出しをキャンセルしました";
+"video.err.export_interrupted" = "DiveCoreが画面から離れたため、エクスポートを中止しました。完了するまでアプリを開いたままにして、もう一度お試しください。";
+"video.err.busy" = "別の動画を書き出し中です。完了後にもう一度お試しください。";
+
+/* 2.2 lane F */
+"me.diver_card_desc" = "ダイブショップで提示する認定とダイブ履歴";
+"diver_card.title" = "ダイバーカード";
+"diver_card.no_name" = "名前未設定";
+"diver_card.no_cert" = "認定未設定";
+"diver_card.cert_number" = "認定番号";
+"diver_card.cert_date" = "認定日";
+"diver_card.present" = "全画面で表示";
+"diver_card.share" = "ダイバーカードを共有";
+"diver_card.edit_title" = "ダイバーカードを編集";
+"diver_card.field.cert_number" = "認定番号";
+"diver_card.field.cert_date" = "認定日";
+"diver_card.fields_local_note" = "名前と認定はプロフィールにも反映されます。認定番号と認定日はこのiPhoneに保存され、iCloudとは同期されません。";
+"diver_card.photos_section" = "認定カードの写真";
+"diver_card.photo_front" = "表面";
+"diver_card.photo_back" = "裏面";
+"diver_card.photo_add" = "写真を追加";
+"diver_card.photo_replace" = "変更";
+"diver_card.photo_remove" = "写真を削除";
+"diver_card.photo_remove_short" = "削除";
+"diver_card.photo_view" = "写真を全画面で表示します";
+"diver_card.photo_save_failed_title" = "写真を追加できませんでした";
+"diver_card.photo_save_failed" = "写真を読み込めないか、保存できませんでした。iPhoneの空き容量を確認してから、もう一度お試しください。";
+"diver_card.photo_remove_failed_title" = "写真を削除できませんでした";
+"diver_card.photo_remove_failed" = "写真を削除できなかったため、このiPhoneに保存されたままです。もう一度お試しください。";
+"diver_card.photos_local_note" = "カードの写真は縮小してこのiPhoneに保存され、iPhoneのバックアップに含まれます。そのバックアップから復元した新しいiPhoneにも残ります。DiveCoreのiCloud同期ではアップロードされません。";
+"diver_card.history_section" = "ダイブ履歴";
+"diver_card.stat.scuba_dives" = "スクーバダイブ本数";
+"diver_card.stat.bottom_time" = "合計潜水時間";
+"diver_card.stat.deepest" = "最大深度";
+"diver_card.stat.last_dive" = "最終ダイブ";
+"diver_card.freedive_section" = "フリーダイビング";
+"diver_card.stat.freedive_sessions" = "セッション数";
+"diver_card.pb.depth" = "自己ベスト深度";
+"diver_card.pb.static" = "自己ベスト スタティック";
+"diver_card.pb.distance" = "自己ベスト ダイナミック";
+"diver_card.no_dives" = "まだダイブの記録がありません";
+"diver_card.history_disclaimer" = "ダイブ履歴はDiveCoreに記録されたダイブから計算しています。このカードは公式の認定証ではありません。指導団体の認定カードまたはeカードを携帯してください。";
+"diver_card.share_include_photos" = "写真を含める";
+"diver_card.share_include_photos_desc" = "プロフィール写真とカードの写真を共有画像に加えます。初期設定はオフです。";
+"log.mode_all" = "すべてのダイブ";
+"log.mode_trips" = "旅行";
+"log.mode_picker" = "ログブックの表示";
+"trip.untitled_format" = "%@の旅行";
+"trip.stat.dives" = "ダイブ";
+"trip.stat.bottom_time" = "潜水時間";
+"trip.rename" = "旅行の名前を変更";
+"trip.rename_placeholder" = "旅行の名前";
+"trip.rename_reset" = "自動の名前を使用";
+"trip.rename_message" = "空欄にすると自動の名前を使用します。旅行の名前はこのiPhoneに保存され、iCloudとは同期されません。";
+"trip.dives_section" = "ダイブ";
+"trip.a11y_hint" = "この旅行のダイブを表示します";
+
+/* 2.2 lane A */
+"settings.group_data" = "データ";
+"export.entry" = "書き出しと読み込み";
+"export.entry_desc" = "CSV・UDDF・JSONで書き出し · UDDFファイルを読み込み";
+"export.title" = "書き出しと読み込み";
+"export.section.format" = "フォーマット";
+"export.format.csv" = "CSV（スプレッドシート）";
+"export.format.csv_desc" = "1ダイブを1行に記録します。Excel、Numbers、Googleスプレッドシートで開けます。";
+"export.format.uddf" = "UDDF";
+"export.format.uddf_desc" = "Subsurfaceなど、ほかのダイブログアプリ向けです。水深プロファイルも含まれます。";
+"export.format.json" = "全データ書き出し（JSON）";
+"export.format.json_desc" = "各ダイブログのすべての値を、水深プロファイルも含めて書き出します。記録の保管用で、DiveCoreに読み込み直すことはできません。";
+"export.section.scope" = "ダイブ";
+"export.scope.all" = "すべてのダイブ";
+"export.scope.range" = "期間を指定";
+"export.range.from" = "開始日";
+"export.range.to" = "終了日";
+"export.include_imported" = "読み込んだダイブを含める";
+"export.action" = "書き出す";
+"export.note.csv" = "値はメートル法（m、°C、bar）です。終了圧とSACは、ゲージの値を入力していない場合は推定値です。どちらかはpressure_source列とsac_source列で確認できます。";
+"export.note.uddf" = "タンク圧は、ゲージの値を入力した場合のみ含まれます。プールでのフリーダイビング（STA・DYN・DNF）は含まれないため、CSVまたは全データ書き出しをご利用ください。";
+"export.note.json" = "プロファイルやマーカーを含む、DiveCoreのログのすべての値のコピーです。このファイルをDiveCoreに読み込み直すことはできません。新しいiPhoneでは、同じApple IDでサインインするとiCloudバックアップからログが復元されます。AIレポートと写真は含まれません。";
+"export.error_title" = "書き出しに失敗しました";
+"export.error_message" = "ファイルを作成できませんでした。iPhoneの空き容量を確認して、もう一度お試しください。";
+"export.single_title" = "このダイブを書き出す";
+"export.paywall_entry" = "ダイブログを書き出す";
+"import.section" = "読み込み";
+"import.action" = "UDDFファイルを読み込む";
+"import.action_desc" = "Subsurfaceやほかのダイブコンピュータから";
+"import.footer" = "読み込んだダイブは「読み込み」の印付きでログに表示されます。このiPhoneにのみ保存され、iCloudとの同期やウォッチへの送信は行われません。また、DiveCoreは飛行制限・NDL・AI分析には使用しません。";
+"import.delete_all_fmt" = "読み込んだダイブをすべて削除（%d）";
+"import.delete_all_title" = "読み込んだダイブをすべて削除しますか？";
+"import.delete_all_message" = "読み込んだダイブがこのiPhoneから削除されます。DiveCoreで記録したダイブには影響しません。この操作は取り消せません。";
+"import.result_title" = "読み込み完了";
+"import.result_nothing_title" = "新しく読み込むダイブはありません";
+"import.result.incomplete" = "ファイルが途中で終わっていたため、それ以降のダイブは読み込めませんでした。";
+"import.result.where" = "ログの最後に「読み込み」の印付きで表示されます。";
+"import.error_title" = "このファイルを読み込めませんでした";
+"import.error.unreadable_file" = "このファイルを開けませんでした。「ファイル」アプリでこのiPhoneに保存してから、もう一度お試しください。";
+"import.error.too_large" = "ファイルが大きすぎるため読み込めません。ダイブを分けて書き出してから、もう一度お試しください。";
+"import.error.not_xml" = "このファイルを読み取れませんでした。破損しているか、UDDFのダイブログではない可能性があります。";
+"import.error.not_uddf" = "UDDFのダイブログではありません。SubsurfaceでUDDF形式で書き出したファイルを読み込んでください。";
+"import.error.no_dives" = "このUDDFファイルにはダイブが含まれていません。";
+"imported.badge" = "読み込み済み";
+"imported.section_title" = "読み込んだダイブ";
+"imported.detail_title" = "読み込んだダイブ";
+"imported.notice" = "記録用に読み込んだダイブです。DiveCoreはこのダイブを飛行制限・NDL・AI分析に使用しません。このiPhoneにのみ保存され、iCloudとの同期やウォッチへの送信は行われません。";
+"imported.delete_title" = "この読み込んだダイブを削除しますか？";
+"imported.delete_message" = "このiPhoneから削除されます。元のファイルは変更されません。";
+"imported.source_title" = "読み込み元";
+"imported.source_file_fmt" = "%1$@ · %2$@に読み込み";
+"export.note.uddf_single" = "タンク圧は、ゲージの値を入力した場合のみ含まれます。";
+"export.uddf_skipped_title" = "一部のセッションは含まれません";
+"export.uddf_skipped_hint" = "UDDFには、スタティック・ダイナミックのセッションや水深プロファイルのないセッションを入れられません。CSVと全データ書き出しにはすべてのセッションが含まれます。";
+"import.error.not_ready" = "ログブックを読み込み中です。少し待ってから、もう一度お試しください。";
+
+/* 2.2 lane D */
+/* 다이빙 디스플레이 — 테크니컬 히어로 하단 바 3칸 선택 */
+"display.bar.section" = "下部バー";
+"display.bar.desc" = "テクニカル画面のグリッド下にある3つの枠に表示する項目を選びます。";
+"display.bar.fixed_note" = "水深・NDL・TTS・STOP AT・浮上速度・アラームは、非表示にしたり移動したりできません。";
+"display.bar.slot_left" = "左";
+"display.bar.slot_center" = "中央";
+"display.bar.slot_right" = "右";
+"display.bar.option.gas_mix" = "ガス種";
+"display.bar.option.none" = "なし";
+"display.bar.time_note" = "潜水中も経過時間が見えるよう、ダイブ時間は常に下部バーに表示されます。位置を変えるには、別の枠で「ダイブ時間」を選んでください。";
+"display.bar.applies_after_dive" = "ダイビング中に送った変更は、ダイビング終了後に反映されます。";
+
+/* 2.2 lane C */
+// 프리다이빙 정보 알림 설정(FreediveAlertSettingsView)과 로그 상세의 잠수 분석(FreediveAnalysisCard).
+"freedive.alerts.header" = "フリーダイブ アラート";
+"freedive.alerts.depth" = "水深アラート";
+"freedive.alerts.time" = "潜水時間アラート";
+"freedive.alerts.rest" = "休息時間アラート";
+"freedive.alerts.interval" = "間隔";
+"freedive.alerts.rest_at" = "通知タイミング";
+"freedive.alerts.depth_note" = "潜降中、新しい間隔を通過するたびに1回振動します。目標水深では目標アラートだけが鳴ります。";
+"freedive.alerts.rest_note" = "自分で決めるタイマーです。休息不足の警告がオンのときは、推奨休息が過ぎるまで通知を待ちます。";
+"freedive.alerts.note" = "情報提供のためのアラートです。ウォッチが振動して短いバナーを表示し、操作は不要です。ブラックアウトは検知できません。必ずバディと潜ってください。変更は次のセッションから適用されます。";
+"freedive.analysis.title" = "潜水分析";
+"freedive.analysis.col_turn" = "ターン";
+"freedive.analysis.col_descent" = "潜降";
+"freedive.analysis.col_ascent" = "浮上";
+"freedive.analysis.col_bottom" = "ボトム";
+"freedive.analysis.col_pace" = "ペース";
+"freedive.analysis.deepest" = "最深ターン";
+"freedive.analysis.avg_turn" = "平均ターン水深";
+"freedive.analysis.avg_time" = "平均潜水時間";
+"freedive.analysis.avg_descent" = "平均潜降速度";
+"freedive.analysis.avg_ascent" = "平均浮上速度";
+"freedive.analysis.avg_bottom" = "平均ボトムタイム";
+"freedive.analysis.avg_hold" = "平均ホールド";
+"freedive.analysis.avg_distance" = "平均距離";
+"freedive.analysis.best_pace" = "ベストペース";
+"freedive.analysis.avg_pace" = "平均ペース";
+"freedive.analysis.note_depth" = "ターン=最深点。ボトム=最深点から10%以内の区間。潜降速度は最初の記録からボトムまで、浮上速度はボトムから水面までの平均です。";
+"freedive.analysis.note_pace_fmt" = "ペースは%@あたりの時間で、ラップ数×プールの長さから計算します。平均ペースは各潜水を距離で重み付けします。";
+"freedive.analysis.note_resampled" = "≈は、画面が暗くなっている間に1秒ごとの記録の一部が抜けた潜水です。その潜水の時間は実測の潜水時間に均等に割り振っています。";
+"freedive.analysis.note_incomplete" = "平均には⚠︎の付いた(途中で終わった)潜水を含めていません。";
+"freedive.analysis.note_incomplete_pace" = "平均とベストペースには⚠︎の付いた(途中で終わった)潜水を含めていません。";
+
+/* 2.2 lane B */
+"log.o2.cns_end" = "CNS 酸素（終了時）";
+"log.o2.otu" = "OTU（このダイブ）";
+"log.o2.calculated_tag" = "計算値";
+"log.o2.calculated_note" = "記録された水深プロファイルとタンクの酸素濃度（記録がない場合は空気）から計算した値です。以前のダイブから残っている CNS は含まれません。";
+"log.o2.recorded_note" = "以前のダイブから残っている CNS を含みます。NOAA の酸素暴露限界で計算しています。";
+
+/* 2.2 lane timezone — log detail time-zone line (which clock the dive time is shown in). %@ = zone label like "GMT+8" */
+"log.time_zone.dive_local_fmt" = "ダイブ地の現地時刻（%@）";
+"log.time_zone.estimated_fmt" = "タイムゾーン %@（推定）";
+"log.time_zone.unknown" = "タイムゾーン不明・このiPhoneの時刻で表示";
+/* 2.2 lane timezone review — imported dive with no zone in the file: the file's own clock time is shown unchanged */
+"log.time_zone.unknown_as_imported" = "タイムゾーン不明・読み込んだ時刻のまま表示";
+
+/* 2.2 lane io */
+/* 가져온 다이브 CloudKit 동기화(ImportedDiveCloudSync.fieldsDeployed)가 켜진 뒤에만 쓰는 문구. 게이트가 꺼져 있는 동안은 기존 import.footer·imported.notice·import.delete_all_message·imported.delete_message가 사실이다(ImportedDiveSyncCopy). */
+"import.footer_synced" = "読み込んだダイブは「読み込み」の印付きでログに表示され、ログの統計に含まれます。iCloudバックアップがオンの場合は他のダイブと一緒にiCloudにバックアップされますが、ウォッチには送信されません。DiveCoreは飛行制限・NDL・減圧・CNS酸素暴露・AI分析には使用しません。";
+"imported.notice_synced" = "記録用に読み込んだダイブです。DiveCoreはこのダイブを飛行制限・NDL・減圧・CNS酸素暴露・AI分析に使用しません。iCloudバックアップがオンの場合は他のダイブと一緒にバックアップされますが、ウォッチには送信されません。";
+"import.delete_all_message_synced" = "読み込んだダイブがこのiPhoneとiCloudバックアップから削除されます。DiveCoreで記録したダイブには影響しません。この操作は取り消せません。";
+"imported.delete_message_synced" = "このiPhoneとiCloudバックアップから削除されます。元のファイルは変更されません。";
+
+/* 2.2 wave1 tripscard (owner decisions 2026-09-27 §2·§10·§11) — BEGIN */
+"trip.suggestions_section" = "旅行の提案";
+"trip.suggestion.question" = "これらのダイブを1つの旅行にまとめますか？";
+"trip.suggestion.extend_format" = "これらのダイブを「%@」に追加しますか？";
+"trip.suggestion.accept" = "まとめる";
+"trip.suggestion.accept_extend" = "追加";
+"trip.suggestion.dismiss" = "閉じる";
+"trip.suggestion.note" = "時間（約2日）と場所（約100 km）が近いダイブを旅行として提案します。承認した旅行だけが保存され、閉じた提案は再表示されません。";
+"trip.suggestion.a11y_hint" = "提案されたダイブを表示します";
+"trip.suggestion.preview_title" = "旅行の提案";
+"trip.new" = "新しい旅行";
+"trip.add_dives" = "ダイブを追加";
+"trip.picker.select_dives" = "ダイブを選択";
+"trip.picker.move_note" = "別の旅行に含まれるダイブを選ぶと、この旅行に移動します。";
+"trip.picker.in_trip_format" = "「%@」に含まれています";
+"trip.picker.none_available" = "追加できるダイブがありません";
+"trip.remove_dive" = "旅行から外す";
+"trip.split_here" = "ここから新しい旅行";
+"trip.merge_previous" = "前の旅行と結合";
+"trip.merge_next" = "次の旅行と結合";
+"trip.ungroup" = "旅行を解除";
+"trip.ungroup_confirm_title" = "この旅行を解除しますか？";
+"trip.ungroup_confirm_message" = "ダイブの記録はダイブログにそのまま残ります。これらのダイブは再び旅行として提案されません。";
+"trip.empty_title" = "まだ旅行がありません";
+"trip.empty_message" = "時間と場所が近いダイブから旅行を提案します。自分で旅行を作成することもできます。";
+"trip.more_actions" = "旅行の操作";
+"trip.gone" = "この旅行はもうありません";
+"diver_card.share_include_cert_number" = "認定番号を含める";
+"diver_card.share_include_cert_number_desc" = "共有画像に認定番号を加えます。初期設定はオフで、最後の選択を記憶します。";
+"diver_card.photos_cloud_note" = "カードの写真は縮小して保存され、iPhoneのバックアップに含まれるため、新しいiPhoneでも残ります。iCloudバックアップがオンの場合は、iCloudのプライベートデータベースにも保管されます。";
+"trip.suggestion.question_one" = "このダイブを旅行として保存しますか？";
+"trip.suggestion.extend_one_format" = "このダイブを「%@」に追加しますか？";
+"diver_card.share_photos_show_cert_number" = "カードの写真には認定番号が写っている場合があります。";
+/* 2.2 wave1 tripscard — END */
+
+/* v2.2 cns 레인 (오너 결정 2026-09-27 §3) — CNS/OTU */
+"alarm.cns_caution_alert" = "CNS 80%早期警告：振動とサウンド";
+"alarm.cns_caution_alert_note" = "80%はDiveCoreが保守的に定めた早期警告の基準で、毒性の限界ではありません。オフにすると振動とサウンドだけが止まり、ウォッチには引き続き表示されます。CNS 100%の警告はオフにできません。ダイブが終わるまで画面に残り、必ず振動します。";
+"log.o2.model_range_exceeded" = "このダイブでPPO₂が1.6 barを超え、CNSモデルの範囲外になりました。その間のCNSは1.6 barの割合で計算しているため、実際の値はより高い可能性があります。";
+
+/* 2.2 wave1 watchui (오너 결정 2026-09-27 §2 — 하단 바 HDG) */
+"display.bar.option.heading" = "方位 (HDG)";
+"display.bar.heading_note" = "HDGはコンパスの方位を表示します。位置情報へのアクセスがオフのときやコンパスの調整が必要なときなど、方位が信頼できない場合は -- と表示されます。";
+
+/* 2.2 wave2 entitlement (오너 결정 §13): 구매 이력 없는 기본 보관함 배너 */
+"entitlement.archive_banner" = "サブスクリプションなし — ログの閲覧とデータの書き出しは引き続き可能です";
+"entitlement.archive_banner_cta" = "Proを始める";
+
+/* ==== 2.2 deviceaudit §15·§17 — begin ==== */
+"dive_mode.scuba_unavailable_watch" = "ペアリングされたApple Watchはスキューバの水深を測定できないため、スキューバのダイブコンピュータは使用できません。Apple Watch Ultraが必要です。";
+"log.no_fly.other_dive" = "現在の最小待機は別のダイブによるものです。";
+"settings.safety_emergency_number_invalid" = "2〜20桁の数字を入力してください。それまでは保存済みの番号が使われます。";
+"settings.profile_partly_saved" = "一部の変更は保存されませんでした";
+"settings.profile_not_saved" = "保存できませんでした";
+/* ==== 2.2 deviceaudit §15·§17 — end ==== */
+
+/* 2.2 통합 w2 (기본 보관함 실행 안내) — 프로모 종료 정보 알림 */
+"entitlement.promo_ended.title" = "無料期間が終了しました";
+"entitlement.promo_ended.message" = "サブスクリプションがなくても、ログの閲覧・詳細表示・データの書き出し・iCloudバックアップは引き続きご利用いただけます。新しいAIレポート、新しいStudioプロジェクト、Apple Watchでの新しいダイブにはDiveCore Proが必要です。";
+
+/* datum 프로필 레인 (오너 결정 2026-09-27 §1.8 — 수온 띠) — BEGIN */
+"datum.profile.temp_none" = "このプロファイルには水温のサンプルがありません。";
+"datum.profile.temp_range_a11y" = "%1$@から%2$@";
+"datum.profile.at_time_a11y" = "潜水開始から%@";
+"datum.profile.elapsed_axis" = "経過時間";
+"datum.profile.temp_gap_a11y" = "この時刻の記録なし";
+/* datum 프로필 레인 — END */
+
+/* 2.3 Datum (datum-watch 레인, 오너 결정 2026-09-27 §1.6) — 워치 클래식 재도안: 칸 값만 고른다(DatumClassicGate → UIRenewal.datumClassic 뒤, 2.2 Release ON). 그 플래그를 끄면 2.2(154)의 테마·색 선택이 돌아온다(오너 추가 결정 5). */
+"display.layout_classic_desc_datum" = "大きな水深表示 · 細線グリッド";
+"display.section.classic_fields" = "下段の項目";
+"display.classic_fields_desc" = "最初のページ下段の3項目に表示する値を選択します。この3項目の色は固定で、ダイブの状態だけを表します。";

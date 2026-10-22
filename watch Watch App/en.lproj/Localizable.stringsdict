@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>freedive.end_prompt.detail</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d dive recorded. Continuing keeps recording.</string>
+			<key>other</key>
+			<string>%d dives recorded. Continuing keeps recording.</string>
+		</dict>
+	</dict>
+	<!-- 2.2: GTR의 VoiceOver 낭독(분 수 복수형) — lane D가 하단 바용으로 만들고, GTR이 바에서 빠지며(오너 결정 2026-09-27 §2) 가스 페이지 판독부가 쓴다 -->
+	<key>a11y.bar.gtr_minutes</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@minutes@</string>
+		<key>minutes</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>ld</string>
+			<key>one</key>
+			<string>Gas time remaining, about %ld minute, estimated — verify SPG</string>
+			<key>other</key>
+			<string>Gas time remaining, about %ld minutes, estimated — verify SPG</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

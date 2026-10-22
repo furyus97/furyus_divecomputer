@@ -1,0 +1,1795 @@
+/* App */
+"app.name" = "DiveCore";
+"app.subtitle" = "Умный дайв-компьютер";
+"app.tagline" = "Ныряй умнее.";
+
+/* v3.8 Paywall — Subscription Gate */
+"paywall.title" = "DiveCore Pro";
+"paywall.subtitle" = "Полный доступ к профессиональному\nдайв-компьютеру.";
+"paywall.features_title" = "ЧТО ВХОДИТ";
+"paywall.feature.depth.title" = "Отслеживание глубины в реальном времени";
+"paywall.feature.depth.desc" = "Отображение с шагом %@ от датчика глубины Apple (до %@)";
+"paywall.feature.deco.title" = "Декомпрессия Bühlmann ZHL-16C";
+"paywall.feature.deco.desc" = "Симуляция 16 тканевых компартментов в реальном времени";
+"paywall.feature.ai.title" = "ИИ-анализ погружений";
+"paywall.feature.ai.desc" = "Оценка погружения · зоны стресса · профиль SAC";
+"paywall.feature.cloud.title" = "Резервная копия iCloud — бесплатно для всех";
+"paywall.feature.cloud.desc" = "Доступно с Pro и без него: журналы погружений синхронизируются с вашим iCloud.";
+"paywall.feature.studio.title" = "DiveCore Studio";
+"paywall.feature.studio.desc" = "ИИ-цветокоррекция подводных фото и видео";
+
+"paywall.free_trial_badge" = "7 ДНЕЙ БЕСПЛАТНО";
+"paywall.per_year" = "/ год";
+"paywall.per_month" = "/ месяц";
+"paywall.per_day" = "/ день";
+"paywall.tier.annual" = "Годовая";
+"paywall.tier.monthly" = "Ежемесячная";
+"paywall.tier.daily" = "Дневной абонемент";
+"paywall.best_value" = "Выгоднее всего";
+"paywall.buy_pass_button" = "Купить дневной абонемент";
+"paywall.tier.annual_sub_trial" = "7 дней бесплатно, затем автопродление";
+"paywall.tier.annual_sub" = "Автопродление ежегодно";
+"paywall.tier.monthly_sub" = "Автопродление ежемесячно";
+"paywall.tier.daily_sub" = "Доступ на 24 часа · без продления";
+"paywall.monthly_explainer" = "Оплата ежемесячно. Отмена в любое время.";
+"paywall.daily_explainer" = "Разовый абонемент на 24 часа. Без автопродления.";
+"paywall.trial_explainer" = "7 дней бесплатно, затем продление ежегодно. Отмена в любое время.";
+"paywall.non_trial_explainer" = "Оплата ежегодно. Отмена в любое время.";
+"paywall.start_trial_button" = "Начать 7-дневный бесплатный период";
+"paywall.subscribe_button" = "Подписаться сейчас";
+"paywall.restore_button" = "Восстановить покупку";
+"paywall.restore_failed" = "Не удалось восстановить";
+"paywall.restore_failed_generic" = "Активная подписка не найдена. Убедитесь, что вы вошли в App Store.";
+"paywall.purchase_failed" = "Не удалось оформить подписку";
+"paywall.products_unavailable" = "Продукты подписки временно недоступны. Проверьте подключение к интернету и повторите попытку.";
+"paywall.verification_failed" = "Не удалось проверить эту покупку. Нажмите «Восстановить покупку» или повторите попытку позже.";
+"paywall.purchase_pending" = "Ваша покупка ожидает подтверждения. Вы получите уведомление, когда она завершится.";
+
+/* Paywall exit confirmation (v4.0.7 — Apple Guideline 5.6) */
+"paywall.exit_title" = "Выйти из DiveCore?";
+"paywall.exit_message" = "Вы можете снова войти в любое время, чтобы продолжить с вашей подпиской.";
+"paywall.exit_confirm" = "Выйти";
+"paywall.exit_cancel" = "Остаться в системе";
+
+/* v1.2 (2026-06 실사용 잔여): 만료 read-only 티어 — 만료 배너 (기록 열람은 계속 가능) */
+"paywall.expired_banner" = "Срок Pro истёк — вы по-прежнему можете просматривать журналы";
+"paywall.expired_banner_cta" = "Продлить";
+
+/* Profile photo dialog (v4.0.7 — was hardcoded Korean) */
+"profile.photo_dialog_title" = "Фото профиля";
+"profile.photo_choose_library" = "Выбрать из медиатеки";
+"profile.photo_delete" = "Удалить фото";
+
+/* Sign-in error (v4.0.7) */
+"signin.error_title" = "Не удалось войти";
+"signin.error_generic" = "Не удалось войти через Apple. Проверьте подключение к сети и повторите попытку.";
+
+/* Unsaved logs retry (v4.0.7) */
+"logbook.unsaved.retry_now" = "Повторить сейчас";
+
+/* Cloud sync background (v4.0.7) */
+"restore.continuing_in_background" = "Продолжается в фоне";
+"paywall.try_again" = "Повторить";
+"paywall.cancel" = "Отмена";
+"paywall.loading_products" = "Загрузка сведений о подписке…";
+"paywall.terms_link" = "Условия";
+"paywall.privacy_link" = "Конфиденциальность";
+"paywall.terms_of_use_link" = "Условия использования";
+"paywall.subscription_terms" = "Годовой и ежемесячный планы продлеваются автоматически, если не отменить их минимум за 24 часа до окончания текущего периода. Дневной абонемент — это разовая покупка без автопродления. Управление в настройках вашего Apple ID.";
+"paywall.terms_title" = "Условия подписки";
+"paywall.terms_body" = "Условия подписки DiveCore Pro\n\n• Годовой план: включает 7-дневный бесплатный период для новых подписчиков. Если не отменить подписку минимум за 24 часа до окончания пробного периода, с вас будет списана указанная годовая стоимость (может применяться местная валюта), и подписка продлевается автоматически каждый год.\n• Ежемесячный план: автоматически продлевается ежемесячно по указанной цене (без бесплатного периода).\n• Дневной абонемент: разовый доступ на 24 часа. НЕ продлевается автоматически и предоставляет доступ в течение 24 часов с момента покупки.\n• Планы с автопродлением продлеваются, если не отменить их минимум за 24 часа до окончания текущего периода; оплата производится через ваш аккаунт Apple ID (iTunes).\n• Управляйте или отменяйте автопродление в настройках аккаунта Apple ID.\n• Если включён бесплатный период, его неиспользованная часть аннулируется при покупке подписки.\n\nДействуют стандартные условия подписки Apple.";
+
+"common.ok" = "OK";
+"common.notice" = "Уведомление";
+"common.done" = "Готово";
+"common.edit" = "Изменить";
+"common.error" = "Ошибка";
+
+/* Tab Bar */
+"tab.home" = "Главная";
+"tab.logbook" = "Журналы";
+"tab.plan" = "План";
+"tab.planner" = "Планировщик";
+"tab.tank" = "Баллон";
+"tab.settings" = "Настройки";
+"tab.watch" = "Часы";
+"tab.ai" = "ИИ";
+"tab.profile" = "Профиль";
+
+/* Home */
+"home.total_dive_time" = "Общее время погружений";
+"home.total_dives" = "Всего погружений";
+"home.activity_map" = "Карта активности";
+"home.cumulative_depth" = "Суммарная глубина";
+"home.view_all_data" = "Показать всё";
+"home.subtitle" = "DiveCore";
+"home.watch_connected" = "Часы подключены";
+"home.watch_disconnected" = "Часы отключены";
+"home.recent_dives" = "Недавние погружения";
+"home.no_dives" = "Пока нет погружений";
+"home.start_diving" = "Начните погружение с вашими Apple Watch";
+"home.empty_title" = "Нет записанных погружений";
+"home.empty_subtitle" = "Запишите своё первое погружение, чтобы увидеть\nоценки, тренды и анализ.";
+"home.empty_plan_title" = "Спланировать погружение";
+"home.empty_plan_desc" = "Расчёт NDL, MOD и планирование газа";
+"home.empty_watch_title" = "Подключить Apple Watch";
+"home.empty_watch_desc" = "Синхронизация настроек и начало погружения";
+"home.dive_locations" = "Места погружений";
+"home.quick_actions" = "Быстрые действия";
+"home.add_mock_dive" = "Добавить тестовое погружение";
+"home.sync_watch" = "Синхронизировать часы";
+"home.max_depth" = "Макс. глубина";
+"home.pending" = "ожидает";
+"home.dive_sites" = "Дайв-сайты";
+"home.dive_statistics" = "Статистика погружений";
+"home.total_dives_label" = "Всего погружений";
+"home.total_time_label" = "Общее время";
+"home.max_depth_label" = "Макс. глубина";
+"home.avg_depth_label" = "Сред. глубина";
+"home.avg_temp_label" = "Сред. темп.";
+"home.avg_sac_label" = "Сред. SAC";
+"home.today_summary" = "Сводка за сегодня";
+"home.last_dive" = "Последнее погружение";
+"home.plan_dive" = "Спланировать погружение";
+"home.view_reports" = "Смотреть отчёты";
+"home.days_ago" = "%d дн. назад";
+
+/* Profile */
+"profile.header" = "Мой профиль";
+"profile.subtitle" = "Настройки и информация дайвера";
+
+/* Settings */
+"settings.title" = "Настройки";
+"settings.dive_settings" = "Настройки погружения";
+"settings.conservatism" = "Консервативность";
+"settings.gas" = "Газ";
+"settings.alarms" = "Сигналы";
+"settings.watch" = "Apple Watch";
+"settings.general" = "Общие";
+"settings.subtitle" = "Настройте свой дайв-компьютер";
+"settings.group_subscription" = "ПОДПИСКА";
+"settings.subscription" = "DiveCore Pro";
+"settings.subscription_loading" = "Проверка статуса…";
+"settings.subscription_active_subtitle" = "Активна · Управление подпиской";
+"settings.subscription_expired_subtitle" = "Истекла · Продлите сейчас";
+"settings.subscription_none_subtitle" = "Начать 7-дневный бесплатный период";
+
+"settings.group_diving" = "ПОГРУЖЕНИЕ";
+"settings.dive_settings_desc" = "Режим, газовая смесь, баллон";
+"settings.conservatism_desc" = "GF, пределы PPO₂";
+"settings.alarms_desc" = "Глубина, время, температура";
+"settings.group_device" = "УСТРОЙСТВО";
+"settings.watch_desc" = "Дисплей, параметры синхронизации";
+"settings.group_general" = "ОБЩИЕ";
+"settings.general_desc" = "Единицы, здоровье, значения по умолчанию";
+"settings.safety_title" = "Уведомление о безопасности";
+"settings.safety_desc" = "Это приложение — только резервное устройство. Всегда используйте сертифицированный дайв-компьютер в качестве основного.";
+
+/* Dive Mode */
+"dive_mode.auto_start" = "Автостарт";
+"dive_mode.scuba" = "Акваланг";
+"dive_mode.freedive" = "Фридайвинг";
+"freedive.discipline.title" = "Дисциплина фридайвинга";
+"dive_mode.freedive_note" = "В режиме фридайвинга декомпрессия, NDL и газовые сигналы отключены. Никогда не ныряйте в одиночку — при всплытии возможна потеря сознания на мелководье.";
+"freedive.discipline.depth" = "Глубина";
+"freedive.discipline.static" = "Статика (STA)";
+"freedive.discipline.dynamic" = "Динамика (DYN)";
+
+// Freedive session detail (DiveLogDetailView)
+"freedive.session.title" = "Сессия фридайвинга";
+"freedive.session.empty" = "Погружения не записаны.";
+"freedive.stat.dives" = "Погружения";
+"freedive.incomplete.note" = "Завершено из-за потери сигнала / принудительно — неполная запись";
+"freedive.stat.longest_static" = "Самая долгая задержка";
+"freedive.stat.longest_dive" = "Самое долгое погружение";
+"freedive.stat.longest_distance" = "Наибольшая дистанция";
+"freedive.col.depth" = "Глубина";
+"freedive.col.distance" = "Дистанция";
+"freedive.col.hold" = "Задержка";
+"freedive.col.time" = "Время";
+"freedive.col.rest" = "Отдых";
+"freedive.profile.title" = "Профиль глубины";
+"freedive.col.target" = "Цель";
+"freedive.stat.target_dist" = "Целевая дист.";
+"freedive.subdive.target" = "Цель %d м";
+
+// Freedive targets & alarms (SettingsView)
+"freedive.set.header" = "Цели и сигналы фридайвинга";
+"freedive.set.target_depth" = "Целевая глубина";
+"freedive.set.max_time" = "Макс. время погружения";
+"freedive.set.si_min" = "Мин. поверхностный интервал";
+"freedive.set.si_multiplier" = "Множитель отдыха";
+"freedive.set.si_multiplier_note" = "Рекомендуемый отдых = время последнего погружения × это значение";
+"freedive.set.sta_target" = "Целевое время задержки";
+"freedive.set.dyn_target" = "Целевая дистанция";
+"freedive.set.alarm_target" = "Сигнал достижения цели";
+"freedive.set.alarm_blackout" = "Оповещение о подъёме";
+"freedive.set.alarm_si" = "Предупреждение о коротком поверхностном интервале";
+"freedive.set.dyn_note" = "Дистанция не измеряется автоматически — введите отрезки на часах после нырка (длина × отрезки).";
+"stats.scuba_max_depth" = "Макс. глубина (акваланг)";
+"stats.scuba_avg_depth" = "Сред. глубина (акваланг)";
+
+/* Conservative */
+"conservative.algorithm_factor" = "Фактор алгоритма";
+"conservative.ppo2_dive" = "PPO₂ погружения";
+"conservative.ppo2_deco" = "PPO₂ деко";
+"conservative.aggressive" = "Агрессивный";
+"conservative.moderate" = "Умеренный";
+"conservative.safe" = "Консервативный";
+"conservative.conservative" = "Консервативный";
+"conservative.standard" = "Стандартный";
+"conservative.conservative_desc" = "Самая консервативная настройка. Рекомендуется новичкам и осторожным дайверам.";
+"conservative.standard_desc" = "Сбалансированная консервативность для типичного рекреационного дайвинга.";
+"conservative.aggressive_desc" = "Наименее консервативная настройка. Только для опытных дайверов.";
+
+/* PPO₂ Info */
+"ppo2.working_info" = "PPO₂ погружения — это рабочий предел по кислороду. Как только парциальное давление кислорода в вашем газе достигает этого значения, часы выдают предупреждение — на любой глубине и на всех этапах погружения. Это значение также задаёт максимальную рабочую глубину (MOD), показываемую для вашей нитроксной смеси. Бездекомпрессионный предел (NDL) и декомпрессия при этом не меняются. Более высокие значения дают большую MOD, но повышают риск кислородного отравления.";
+"ppo2.deco_info" = "PPO₂ деко — это критический предел по кислороду. Как только парциальное давление кислорода в вашем газе достигает этого значения, часы подают критическую (красную) тревогу о риске кислородного отравления (CNS) — на любой глубине и на всех этапах погружения, а не только на декомпрессионных остановках. План декомпрессии и бездекомпрессионный предел (NDL) при этом не меняются. Более раннее предупреждение использует PPO₂ погружения; если оба значения одинаковы, отдельного предварительного предупреждения нет.";
+
+/* Water Type */
+"water_type.title" = "Тип воды";
+"water_type.saltwater" = "Море";
+"water_type.freshwater" = "Бассейн / Пресная";
+"water_type.description" = "Солёная вода на 2,5% плотнее пресной, поэтому одно и то же давление соответствует другой глубине. Выберите воду, в которой вы ныряете.";
+
+/* Sections */
+"settings.basic" = "Основные настройки";
+"settings.advanced" = "Расширенные настройки";
+"settings.gf_explainer" = "Градиентные факторы (GF): консервативность декомпрессии. Ниже = консервативнее, выше = более агрессивно.";
+
+/* Alarm */
+"alarm.target_dive_time" = "Целевое время погружения";
+"alarm.target_depth" = "Целевая глубина";
+"alarm.deco_time_remaining" = "Предупреждение о бездекомпрессионном пределе";
+"alarm.min_temperature" = "Мин. температура";
+
+/* General */
+"general.depth" = "Единица глубины";
+"general.weight" = "Единица веса";
+"general.kg" = "кг";
+"general.pound" = "фунт";
+"general.temperature" = "Температура";
+"general.pressure" = "Давление";
+"general.volume" = "Объём";
+"general.enable_live_activity" = "Live Activity";
+"general.live_activity_desc" = "Показывать данные погружения на экране блокировки";
+"general.enable_healthkit" = "HealthKit";
+"general.healthkit_desc" = "Требуется для тренировки погружения (глубина более %@). Если выключено, погружения нельзя начать; пульс также отключён.";
+"general.reset_defaults" = "Сбросить к умолчаниям";
+"general.connection_status" = "Статус подключения";
+"general.connected" = "Подключено";
+"general.disconnected" = "Отключено";
+"general.sync_options" = "Параметры синхронизации";
+"general.sync_to_watch" = "Синхронизировать с часами";
+"general.sync_all" = "Синхронизировать все данные";
+"general.sync_desc" = "Отправить настройки и данные на часы";
+
+/* Tank */
+"tank.title" = "Настройки баллона";
+"tank.type" = "Тип газа";
+"tank.configuration" = "Конфигурация";
+"tank.volume" = "Объём баллона";
+"tank.start_pressure" = "Начальное давление";
+"tank.summary" = "Сводка";
+"tank.total_gas" = "Всего газа";
+"tank.air_desc" = "21% O₂, стандартный воздух";
+"tank.nitrox_desc" = "Обогащённый воздух, больше O₂";
+"tank.o2_concentration" = "Концентрация O₂";
+"tank.oxygen_ratio" = "Доля кислорода";
+"tank.mod" = "Макс. рабочая глубина";
+
+/* Gas */
+"gas.air" = "Воздух";
+"gas.nitrox" = "Nitrox";
+
+/* Log */
+"log.dive_detail" = "Сведения о погружении";
+"log.dive_number" = "Погружение №";
+"log.time" = "Время";
+"log.max_depth" = "Макс. глубина";
+"log.dive_profile" = "Профиль погружения";
+"log.details" = "Подробности";
+"log.avg_depth" = "Сред. глубина";
+"log.dive_time" = "Время погружения";
+"log.avg_sac" = "Сред. SAC (оценка)";
+"log.gas_usage" = "Расход газа";
+"log.start_pressure" = "Начальное давление";
+"log.end_pressure" = "Конечное давление";
+"log.pressure_invalid" = "Введите оба значения; начальное давление должно быть больше конечного.";
+"log.pressure_out_of_range" = "Вводите давление в барах — начальное давление должно быть от %1$d до %2$d бар.";
+"log.pressure_hint" = "Введите то, что показывал ваш манометр. Расход и SAC пересчитываются по этому значению.";
+"log.usage" = "Расход";
+"log.tank_type" = "Тип баллона";
+"log.tank_volume" = "Объём баллона";
+"log.delete" = "Удалить";
+"log.delete_confirm" = "Этот журнал погружения будет удалён с этого iPhone и из резервной копии iCloud. Это нельзя отменить.";
+"log.delete_title" = "Удалить журнал";
+"log.cancel" = "Отмена";
+"log.location" = "Местоположение";
+"log.no_location" = "Нет местоположения";
+"log.notes" = "Заметки";
+"log.buddy" = "Напарник";
+"log.edit_title" = "Изменить журнал";
+"log.depth_profile" = "Профиль глубины";
+"log.temperature" = "Температура";
+"log.select" = "Выбрать";
+"log.done" = "Готово";
+"log.delete_selected_format" = "Удалить выбранные (%d)";
+"log.selected_count_format" = "Выбрано: %d";
+"log.delete_selected_title" = "Удалить выбранные журналы?";
+"log.delete_all" = "Удалить все";
+"log.delete_all_title" = "Удалить все журналы";
+"log.delete_all_confirm" = "Все журналы погружений и их ИИ-отчёты будут удалены с этого iPhone и из резервной копии iCloud, а ваши личные средние значения будут сброшены. Это действие нельзя отменить.";
+"log.delete_selected_message" = "Выбранный журнал погружения будет удалён с этого iPhone и из резервной копии iCloud. Это нельзя отменить.";
+"log.delete_selected_message_multi" = "%d выбранных журналов погружений будут удалены с этого iPhone и из резервной копии iCloud. Это нельзя отменить.";
+"log.total_time_label" = "Общее время";
+"home.start_first_dive" = "Начните своё первое погружение";
+"home.first_dive_instruction" = "Откройте приложение DiveCore на ваших Apple Watch, чтобы начать отслеживание.";
+"settings.saved" = "Сохранено";
+"a11y.more_options" = "Больше параметров";
+"a11y.delete" = "Удалить";
+"a11y.settings" = "Настройки";
+"a11y.dive_score" = "Оценка погружения %d, коснитесь для подробного отчёта";
+"a11y.total_dives" = "Всего погружений: %d";
+"a11y.total_dive_time" = "Общее время погружений: %@";
+"a11y.max_depth_value" = "Максимальная глубина: %@ метров";
+"a11y.dive_row" = "Погружение %@, максимальная глубина %@, длительность %@";
+"a11y.dive_row_score" = "Оценка погружения %d";
+"a11y.dive_row_hint" = "Открывает подробности погружения";
+"a11y.trend_chart" = "График тренда оценок недавних погружений";
+"a11y.trend_chart_value" = "Показано погружений: %1$d, средняя оценка %2$d, последняя оценка %3$d";
+"a11y.chart_point" = "%1$@, оценка %2$d, макс. глубина %3$@, %4$d минут";
+"a11y.depth_profile_chart" = "График профиля глубины";
+"a11y.depth_profile_value" = "Максимальная глубина %1$@, длительность %2$@";
+"a11y.planner_profile_chart" = "График запланированного профиля погружения";
+"a11y.planner_profile_value" = "Запланированная глубина %1$@, донное время %2$d минут";
+
+// Cloud Backup Overlay
+"backup.syncing" = "Резервное копирование";
+"backup.syncing_desc" = "Синхронизация журнала погружения с iCloud";
+"log.max_depth_label" = "Макс. глубина";
+"log.avg_depth_label" = "Сред. глубина";
+
+/* Units */
+"unit.hour" = "ч";
+"unit.minute" = "мин";
+"unit.second" = "с";
+"unit.min" = "мин";
+"unit.meters" = "метров";
+"unit.feet" = "футов";
+"unit.liters" = "литров";
+"unit.cubic_feet" = "куб. футов";
+
+/* Watch Customization */
+"watch.preview" = "Предпросмотр";
+"watch.fields" = "Поля дисплея";
+"watch.apply" = "Применить к часам";
+"watch.connected" = "Подключено";
+"watch.disconnected" = "Отключено";
+"watch.last_sync" = "Последняя синхронизация";
+"watch.no_sync_history" = "Нет истории синхронизации";
+"watch.save_success" = "Сохранено";
+"watch.save_message" = "Настройки применены к часам";
+"watch.none_selected" = "Нет";
+"button.ok" = "OK";
+"button.save" = "Сохранить";
+"button.done" = "Готово";
+"button.cancel" = "Отмена";
+"button.delete" = "Удалить";
+"button.edit" = "Изменить";
+"button.apply" = "Применить";
+"button.reset" = "Сбросить";
+
+/* Position */
+"position.top_left" = "Сверху слева";
+"position.top_right" = "Сверху справа";
+"position.center" = "По центру";
+"position.bottom_left" = "Снизу слева";
+"position.bottom_center" = "Снизу по центру";
+"position.bottom_right" = "Снизу справа";
+
+/* Fields */
+"field.none" = "Нет";
+"field.depth" = "Глубина";
+"field.temperature" = "Температура";
+"field.heart_rate" = "Частота пульса";
+"field.compass" = "Компас";
+"field.time" = "Время";
+"field.no_deco" = "Без деко";
+"field.ascent" = "Всплытие";
+"field.air_remaining" = "Остаток воздуха";
+"field.air_time" = "Время воздуха";
+
+/* Labels */
+"display.preview.depth" = "ГЛУБИНА";
+"display.preview.ndl" = "NDL";
+"display.preview.ascent_rate" = "СКОР. ВСПЛ.";
+"label.depth" = "ГЛУБИНА";
+"label.temp" = "ТЕМП.";
+"label.hr" = "ЧСС";
+"label.dir" = "НАПР.";
+"label.time" = "ВРЕМЯ";
+"label.dl" = "DL";
+"label.max" = "МАКС";
+"label.air" = "ВОЗДУХ";
+
+/* Planner */
+"planner.title" = "Планировщик погружений";
+"planner.plan_dive" = "План погружения";
+"planner.description" = "Спланируйте погружение заранее";
+"planner.target_depth" = "Целевая глубина";
+"planner.bottom_time" = "Донное время";
+"planner.breathing_gas" = "Дыхательный газ";
+"planner.gas_type" = "Тип газа";
+"planner.oxygen_ratio" = "Доля кислорода";
+"planner.mod" = "Макс. рабочая глубина";
+"planner.results" = "Результаты";
+"planner.ndl" = "Бездекомпрессионный предел";
+"planner.avg_depth" = "Сред. глубина";
+"planner.required_air" = "Необходимый газ";
+"planner.est_sac" = "Оценка SAC";
+"planner.dive_profile" = "Профиль погружения";
+"planner.chart_time" = "Время";
+"planner.chart_depth" = "Глубина";
+"planner.warnings" = "Предупреждения";
+"planner.warn_ndl_exceeded" = "Запланированное время превышает бездекомпрессионный предел";
+"planner.warn_mod_exceeded" = "Запланированная глубина превышает макс. рабочую глубину";
+"planner.warn_tank_insufficient" = "Ёмкости баллона может быть недостаточно";
+"planner.info_safety_stop" = "Остановка безопасности включена (%@, 3 мин)";
+"planner.info_use_computer" = "Для реальных погружений используйте дайв-компьютер или таблицы";
+"planner.reference_only" = "Только для справки";
+/* v1.2 (2026-06 altitude): 6-compartment planner is sea-level only — altitude disclaimer */
+"planner.sea_level_only" = "NDL и деко показаны для уровня моря (1,01325 бар). На высоте реальные пределы короче — ныряйте консервативнее и используйте высокогорные таблицы.";
+
+/* Dive Sites */
+"sites.title" = "Дайв-сайты";
+"sites.search" = "Поиск дайв-сайтов";
+"sites.max_depth" = "Макс. глубина";
+"sites.best_season" = "Лучший сезон";
+"sites.location" = "Местоположение";
+"sites.features" = "Особенности";
+"sites.open_in_maps" = "Открыть в Картах";
+"sites.add_favorite" = "Добавить в избранное";
+"sites.beginner" = "Начинающий";
+"sites.intermediate" = "Средний";
+"sites.advanced" = "Продвинутый";
+
+/* Dive Log Header */
+"log.header_title" = "Журнал погружений";
+"log.search_prompt" = "Поиск места, режима";
+"log.search_no_results" = "Нет результатов";
+"log.search_no_results_desc" = "Попробуйте другой запрос.";
+"log.no_dives_yet" = "Пока нет погружений";
+"log.empty_desc" = "Погружения, записанные на Apple Watch, появятся здесь автоматически.";
+"log.subtitle_format" = "%d погружений • Сред. оценка %d";
+
+/* Profile Settings */
+"settings.profile_edit_hint" = "Коснитесь, чтобы изменить профиль";
+"settings.profile_diver_info" = "ИНФОРМАЦИЯ О ДАЙВЕРЕ";
+"settings.profile_name" = "Имя";
+"settings.profile_name_placeholder" = "Введите ваше имя";
+"settings.profile_certification" = "СЕРТИФИКАЦИЯ";
+"settings.profile_cert_level" = "Уровень сертификации";
+"settings.profile_cert_agency" = "Организация";
+"settings.profile_emergency" = "ЭКСТРЕННЫЕ СЛУЧАИ";
+"settings.profile_emergency_contact" = "Экстренный контакт";
+"settings.profile_emergency_placeholder" = "Номер телефона";
+"settings.profile_saved" = "Сохранено!";
+
+/* Safety Settings */
+"settings.safety_sos_title" = "Экстренная информация";
+"settings.safety_sos_desc" = "Поддерживайте эту информацию актуальной. Она может быть критически важна при дайвинг-инциденте.";
+"settings.safety_emergency_contacts" = "ЭКСТРЕННЫЕ КОНТАКТЫ";
+"settings.safety_emergency_number" = "Экстренный номер";
+"settings.safety_local_emergency" = "Местная экстренная служба";
+"settings.safety_local_emergency_number" = "112";
+"settings.safety_medical_info" = "МЕДИЦИНСКАЯ ИНФОРМАЦИЯ";
+"settings.safety_blood_type" = "Группа крови";
+"settings.safety_medical_notes" = "Медицинские заметки";
+"settings.safety_medical_placeholder" = "Аллергии, лекарства, состояния…";
+"settings.safety_insurance" = "ДАЙВ-СТРАХОВКА";
+"settings.safety_insurance_provider" = "Страховщик";
+"settings.safety_insurance_number" = "Номер полиса";
+"settings.safety_insurance_placeholder" = "Номер полиса";
+
+/* App Info */
+"settings.app_license" = "Лицензия";
+"settings.app_framework" = "Фреймворк";
+"settings.app_algorithm" = "Алгоритм";
+"settings.app_watch_support" = "Поддержка часов";
+"settings.app_links" = "ССЫЛКИ";
+"settings.dev_options" = "Параметры разработчика";
+"settings.dev_options_desc" = "Диагностические журналы Apple Watch и инструменты тестирования";
+"settings.dev_mode_activated" = "Режим разработчика включён";
+"settings.dev_tools_subtitle" = "Инструменты диагностики и тестирования";
+"settings.dev_mode_off" = "Выключить режим разработчика";
+"settings.dev_mode_off_desc" = "Также останавливает диагностическую запись часов (CSV, 10 Гц)";
+"settings.dev_watch_logs" = "Логи отладки часов";
+"settings.dev_watch_logs_desc" = "Просмотр, экспорт и удаление CSV-логов датчиков Apple Watch";
+"settings.dev_logs_section" = "ЛОГИ ОТЛАДКИ";
+"settings.app_help" = "Помощь и поддержка";
+"settings.app_rate" = "Оценить приложение";
+"settings.app_feedback" = "Отправить отзыв";
+"settings.app_credits" = "Сделано с ❤️ для дайверов";
+
+/* AI Analysis - Scuba Summary */
+"analysis.summary.excellent" = "Очень стабильное и хорошо управляемое погружение.";
+"analysis.summary.good" = "В целом хорошее погружение.";
+"analysis.summary.caution" = "Некоторые участки этого погружения требовали осторожности.";
+"analysis.summary.warning" = "На нескольких участках обнаружены признаки риска.";
+
+/* AI Analysis - Stress Triggers */
+"analysis.stress.hr_spike" = "В зоне %@ наблюдался скачок частоты пульса.";
+"analysis.stress.rapid_ascent" = "Были участки, где рекомендуемая скорость всплытия была превышена.";
+"analysis.stress.cold_exposure" = "Обнаружен стресс от воздействия холодной воды.";
+"analysis.stress.ndl_approach" = "Были участки, приближающиеся к бездекомпрессионному пределу.";
+"analysis.stress.depth_oscillation" = "Обнаружены значительные колебания глубины.";
+
+/* AI Analysis - SAC Comparison */
+"analysis.sac.high" = "Вы израсходовали на %d%% больше воздуха, чем в среднем.";
+"analysis.sac.low" = "Вы израсходовали на %d%% меньше воздуха, чем в среднем.";
+
+/* AI Analysis - Recommendations (Scuba) */
+"analysis.rec.rapid_ascent" = "Тренируйтесь поддерживать скорость всплытия ниже %@.";
+"analysis.rec.hr_spike" = "Тренируйте контролируемое дыхание на стрессовых участках.";
+"analysis.rec.ndl_approach" = "Начинайте всплытие, имея достаточный запас NDL.";
+"analysis.rec.cold_exposure" = "Обнаружено воздействие холодной воды. Обеспечьте надлежащую теплозащиту.";
+"analysis.rec.depth_oscillation" = "Обнаружены колебания глубины. Потренируйтесь держать постоянную глубину.";
+"analysis.rec.high_sac" = "Ваш расход воздуха был выше обычного. Тренируйте более медленные движения под водой.";
+"analysis.rec.excellent" = "Отличное погружение. Сохраняйте текущий стиль.";
+"analysis.rec.rest_2h" = "Перед следующим погружением рекомендуется поверхностный интервал минимум 2 часа.";
+"analysis.rec.rest_1h" = "Перед следующим погружением рекомендуется поверхностный интервал минимум 1 час.";
+
+/* AI Analysis - Empty */
+"analysis.empty.summary" = "Недостаточно данных для анализа.";
+"analysis.empty.recommendation" = "Анализ станет доступен после сбора данных погружения.";
+
+/* Report View */
+"report.sac.disclaimer" = "Эти значения — оценки на основе ЧСС и могут отличаться от фактического расхода.";
+"report.disclaimer" = "Весь анализ предоставляется только в информационных целях и не заменяет декомпрессионные расчёты, медицинское заключение или защитное снаряжение.";
+"report.progression.increasing" = "Постепенное увеличение глубины (паттерн разогрева)";
+"report.progression.stable" = "Поддерживалась постоянная глубина";
+"report.progression.decreasing" = "Тренд снижения глубины (признак усталости)";
+"report.progression.mixed" = "Нерегулярные изменения глубины";
+"report.trigger.hr_spike" = "Скачок ЧСС";
+"report.trigger.rapid_ascent" = "Быстрое всплытие";
+"report.trigger.cold_exposure" = "Холодовое воздействие";
+"report.trigger.depth_oscillation" = "Колебания глубины";
+"report.trigger.ndl_approach" = "Приближение к NDL";
+"report.view_all" = "Показать всё";
+"report.empty.no_data" = "Пока нет данных ИИ-анализа";
+"report.empty.auto_analyze" = "Ныряйте с часами для автоанализа";
+"report.empty.scuba_only" = "ИИ-анализ доступен только для погружений с аквалангом. Сессии фридайвинга не анализируются.";
+"report.list.empty.title" = "Пока нет отчётов ИИ-анализа";
+"report.list.empty.desc" = "Создавайте ИИ-отчёты из журналов погружений\nили ныряйте с часами для автоанализа";
+"report.analyzing" = "Анализ…";
+"report.analyze_all" = "Анализировать все журналы";
+"report.analyze_count" = "Анализ %d журналов погружений";
+"report.analyze_missing" = "Анализировать ещё %d журналов";
+
+/* Dive Log Detail */
+"log.dive_point" = "Точка погружения";
+"log.entry" = "Вход";
+"log.exit" = "Выход";
+"log.water_temp" = "Температура воды";
+"log.water_temp_avg" = "Сред. температура";
+"log.water_temp_min" = "Мин. температура";
+"log.water_temp_max" = "Макс. температура";
+"log.no_fly" = "Ограничение полётов";
+"log.no_fly.active" = "Не летать";
+"log.no_fly.clear" = "Мин. ожидание истекло";
+"log.no_fly.remaining" = "Осталось: %d ч %d мин";
+"log.no_fly.available_at" = "Мин. ожидание до";
+"log.no_fly.dan_standard" = "DAN/UHMS: 12 ч одиночное бездекомпрессионное · 18 ч повторные или несколько дней · 24 ч декомпрессионное — ждать дольше консервативнее";
+/* Dive Log Detail — Gas / Safety / Freedive Reps / HR */
+"log.gas" = "Газ";
+"log.tank" = "Баллон";
+"log.gas_used" = "Использовано";
+"log.safety" = "Безопасность";
+"log.decompression" = "Декомпрессия";
+"log.reps" = "Погружения";
+"log.depth_short" = "Глубина";
+"log.time_short" = "Время";
+"log.total_underwater" = "Всего под водой";
+"log.total_surface" = "Всего на поверхности";
+"log.avg_surface_interval" = "Сред. поверхностный интервал";
+"log.heart_rate" = "Частота пульса";
+"log.avg_hr" = "Сред. ЧСС";
+"log.max_hr" = "Макс. ЧСС";
+"log.peak_hr" = "Пиковая ЧСС";
+"log.recovery_hr" = "ЧСС восстановления";
+"log.no" = "Нет";
+"log.yes" = "Да";
+
+/* No-Fly Timer Card */
+"nofly.do_not_fly" = "Не садитесь в самолёт";
+"nofly.almost_clear" = "Мин. ожидание почти истекло";
+"nofly.title" = "Не летать";
+"nofly.cleared_at" = "Мин. ожидание истекло в";
+/* v1.1.2 (2026-06) nofly-recheck-after-expiry: post-expiry CLEAR state in Home no-fly slot */
+"nofly.clear" = "МИН. ИСТЁК";
+"nofly.cleared_label" = "мин. истёк %@";
+
+/* No-Fly clear local notification (v1.2 — Live Activity 8h/12h system-cap backup) */
+"nofly.notification.clear_title" = "Минимальное ожидание перед полётом истекло";
+"nofly.notification.clear_body" = "Минимальный запрет на полёт истёк. DAN/UHMS: 12 ч одиночное, 18 ч повторные/несколько дней, 24 ч после декомпрессии — ждать дольше консервативнее.";
+"log.chart.depth" = "Глубина (%@)";
+"log.chart.simulated_note" = "Пример профиля — без реальных данных";
+"log.chart.no_profile" = "Профиль глубины недоступен";
+"log.chart.no_profile_note" = "Для этого погружения данные семплов не были записаны.";
+"log.chart.temp" = "Темп. (%@)";
+"log.dive_mode" = "Режим погружения";
+"log.ai.generate" = "Создать ИИ-отчёт";
+"log.ai.section_title" = "ИИ-анализ";
+"log.ai.dive_score" = "Оценка погружения %d/100";
+"log.ai.stress_zones" = "%d зон(ы) стресса";
+"log.ai.generate_desc" = "Создать отчёт ИИ-анализа на основе данных погружения";
+"log.ai.outside_window" = "ИИ-отчёты хранятся для %d последних погружений с аквалангом. Это погружение старше.";
+
+/* Sign In */
+"signin.subtitle" = "Умный дайв-компьютер для Apple Watch Ultra";
+"signin.feature_sync" = "Облачная синхронизация";
+"signin.feature_sync_desc" = "Надёжно копируйте данные погружений в iCloud";
+"signin.feature_watch" = "Apple Watch";
+"signin.feature_watch_desc" = "Мониторинг погружения в реальном времени и синхронизация данных";
+"signin.feature_ai" = "ИИ-анализ";
+"signin.feature_ai_desc" = "Персональные ИИ-отчёты о результатах после каждого погружения";
+"signin.feature_studio" = "DiveCore Studio";
+"signin.feature_studio_desc" = "ИИ-редактор подводных фото для восстановления потерянных цветов";
+"signin.privacy_note" = "Безопасный вход с вашим Apple ID.\nВаши данные шифруются и хранятся в iCloud.";
+"signin.privacy_policy" = "Политика конфиденциальности";
+"signin.terms_of_service" = "Условия использования";
+
+/* Settings — Other */
+"settings.group_other" = "Прочее";
+"settings.profile" = "Профиль";
+"settings.profile_desc" = "Имя, сертификаты, экстренные случаи";
+"settings.safety" = "Безопасность";
+"settings.safety_setting_desc" = "Экстренный контакт, страховка";
+"settings.subscription_desc" = "Pro-функции и подписка";
+"settings.app_info" = "О приложении";
+"settings.app_info_desc" = "Версия, отзывы, лицензии";
+
+/* Account Deletion (v4.0.5 — Apple Guideline 5.1.1(v)) */
+"settings.group_account" = "АККАУНТ";
+"settings.danger_zone" = "Опасная зона";
+"settings.delete_account" = "Удалить аккаунт";
+"settings.delete_account_desc" = "Безвозвратно удалить все ваши данные";
+"delete_account.nav_title" = "Удалить аккаунт";
+"delete_account.title" = "Удаление аккаунта";
+"delete_account.subtitle" = "Это действие необратимо и его нельзя отменить. Все ваши данные будут стёрты с этого устройства и из iCloud.";
+"delete_account.data_list_title" = "Что будет удалено";
+"delete_account.item_logs" = "%d журналов погружений";
+"delete_account.item_photos" = "%d фотопроектов";
+"delete_account.item_videos" = "%d видеопроектов";
+"delete_account.item_cloudkit" = "Все данные резервной копии iCloud";
+"delete_account.item_account" = "Учётные данные входа через Apple";
+"delete_account.item_settings" = "Все настройки и предпочтения приложения";
+"delete_account.subscription_warning_title" = "Активная подписка";
+"delete_account.subscription_warning_message" = "Ваша подписка DiveCore Pro НЕ будет отменена автоматически. Чтобы избежать будущих списаний, отмените подписку отдельно в настройках вашего Apple ID.";
+"delete_account.manage_subscription_button" = "Управление подпиской →";
+"delete_account.nofly_warning_title" = "Активны ограничение полётов / остаточный азот";
+"delete_account.nofly_warning_message" = "Запрет полётов до %@ — удаление сейчас также стирает остаточный азот (16 тканей N2) и записи «не летать» на ваших часах. Ваше следующее погружение будет считаться первым, поэтому отображаемый бездекомпрессионный предел (NDL) может оказаться длиннее, чем допускает ваш реальный остаточный азот. Если вы планируете нырять снова сегодня, рекомендуем удалять аккаунт только после всех погружений и окончания периода «не летать».";
+"delete_account.confirm_title" = "Подтвердите удаление";
+"delete_account.confirm_instruction" = "Введите «%@» ниже, чтобы подтвердить безвозвратное удаление.";
+"delete_account.delete_button" = "Удалить мой аккаунт";
+"delete_account.final_confirm_title" = "Последний шанс";
+"delete_account.final_confirm_message" = "Вы абсолютно уверены? Все ваши журналы погружений, фото, видео и данные аккаунта будут безвозвратно удалены. Это нельзя отменить.";
+"delete_account.final_confirm_button" = "Да, удалить всё";
+"delete_account.deleting" = "Удаление вашего аккаунта…";
+"delete_account.failed_title" = "Не удалось удалить";
+"delete_account.failed_message" = "Не удалось удалить ваши данные iCloud. Ваши локальные данные сохранены. Убедитесь, что это устройство вошло в iCloud и подключено к сети, затем повторите попытку.";
+"delete_account.failed_local_title" = "Удаление не завершено";
+"delete_account.failed_local_message" = "Ваши данные iCloud удалены, но нам не удалось удалить файлы данных на этом устройстве. Удаление аккаунта не завершено — повторите попытку.";
+
+/* Feedback (v4.0.4) */
+"settings.feedback" = "Отправить отзыв";
+"settings.feedback_desc" = "Сообщения об ошибках, предложения функций";
+"feedback.nav_title" = "Отправить отзыв";
+"feedback.header_title" = "Помогите нам улучшить DiveCore";
+"feedback.header_subtitle" = "Ваш отзыв формирует следующую версию. На большинство обращений мы отвечаем лично.";
+"feedback.type_title" = "Тип отзыва";
+"feedback.type.bug" = "Сообщение об ошибке";
+"feedback.type.feature" = "Предложение функции";
+"feedback.type.general" = "Общий отзыв";
+"feedback.description_title" = "Опишите ваш отзыв";
+"feedback.description_placeholder" = "Расскажите, что произошло, что вы ожидали, и шаги для воспроизведения. (На английском или корейском — оба приветствуются!)";
+"feedback.diagnostics_title" = "Диагностика";
+"feedback.include_diagnostics" = "Включить диагностические логи";
+/* v1.2 (2026-06 audit V10-diag-disclosure): 첨부 실내용(수심·시간 CSV 최대 3개 + 로캘/시간대)과 일치하도록 정확화 — '개인정보 없음' 단정 제거 */
+"feedback.diagnostics_explainer" = "Чтобы помочь нам устранить проблемы, мы прикрепляем: модель устройства, версию ОС и приложения, статус подписки, язык и часовой пояс, журнал действий и ошибок, ваши погружения (глубина, время, место), до 3 последних CSV-файлов сессий, а также модель ваших Apple Watch, версии watchOS и приложения и диагностику датчика глубины и тренировки. Имя и e-mail не включаются.";
+"feedback.diag_app_version" = "Версия приложения";
+"feedback.diag_device" = "Устройство";
+"feedback.diag_os" = "ОС";
+"feedback.diag_subscription" = "Подписка";
+"feedback.diag_sub_active" = "Активна";
+"feedback.diag_sub_none" = "Нет";
+"feedback.diag_sub_expired" = "Истекла";
+"feedback.diag_dive_count" = "Кол-во погружений";
+"feedback.diag_app_log" = "Журнал действий и ошибок (без личных данных)";
+"feedback.diag_dive_logs_file" = "Файл журналов (глубина, время, место)";
+"feedback.diag_csv_logs" = "Недавние CSV-логи";
+"feedback.diag_watch" = "Apple Watch";
+"feedback.diag_watch_sensor" = "Диагностика датчика глубины и тренировки (без местоположения и пульса)";
+"feedback.diag_watch_none" = "Пока нет данных";
+"watch.app_version.label" = "DiveCore на Apple Watch";
+"watch.app_version.older_fmt" = "Версия не сообщена (ниже %@ или приложение не открывали после обновления)";
+"feedback.diagnostics_no_pii" = "Имя, эл. почта, пульс, заметки и имена напарников не включаются. Журналы могут содержать местоположение и глубину.";
+"feedback.send_button" = "Отправить по email";
+"feedback.email_signature" = "Отправлено из встроенного отзыва DiveCore";
+"feedback.mail_unavailable_title" = "Почта недоступна";
+"feedback.mail_unavailable_message" = "На этом устройстве не настроен почтовый аккаунт. Скопируйте ваше сообщение, чтобы отправить его вручную на support@furyus.dev.";
+"feedback.copy_to_clipboard" = "Копировать в буфер обмена";
+"feedback.attachments_unavailable_title" = "Не удаётся прикрепить файлы";
+"feedback.attachments_unavailable_message" = "На этом iPhone не настроена почта, поэтому диагностические файлы из списка выше нельзя прикрепить — ссылка на письмо передаёт только текст. Поделитесь файлами через другое приложение и отправьте их на support@furyus.dev или отправьте только текст.";
+"feedback.share_diagnostics" = "Поделиться файлами диагностики";
+"feedback.send_text_only" = "Отправить только текст";
+"feedback.thanks_title" = "Спасибо!";
+"feedback.thanks_message" = "Мы получили ваш отзыв и ответим как можно скорее.";
+
+/* iCloud restore overlay (v4.0.6 — device migration) */
+"restore.cloud_syncing_title" = "Синхронизация с iCloud";
+"restore.cloud_fetching" = "Загрузка ваших записей погружений из iCloud…";
+
+/* Subscription */
+"subscription.title" = "DiveCore Pro";
+"subscription.subtitle" = "Улучшите свой дайвинг-опыт с премиум-функциями";
+"subscription.nav_title" = "Подписка";
+/* v1.1.4 (2026-06) free-promo banner shown on the subscription screen during the launch period */
+"subscription.promo_free_banner" = "Все функции бесплатны до конца 2026 года — пользуйтесь DiveCore, подписка пока не нужна.";
+"subscription.features_title" = "Pro-функции";
+"subscription.feature_cloud" = "Безлимитная облачная синхронизация";
+"subscription.feature_analytics" = "Расширенные ИИ-отчёты";
+"subscription.feature_export" = "Экспорт данных погружений";
+"subscription.feature_buddy" = "Система напарника (скоро)";
+"subscription.status_pro" = "Подписчик Pro";
+"subscription.status_pro_desc" = "Все премиум-функции разблокированы";
+"subscription.status_free" = "Бесплатный план";
+"subscription.status_free_desc" = "Перейдите на Pro, чтобы разблокировать все функции";
+"subscription.restore" = "Восстановить покупки";
+"subscription.manage" = "Управление подпиской Apple ID";
+
+/* Subscription v3.9 — Status / Details / Actions */
+"subscription.status_loading" = "Загрузка…";
+"subscription.status_loading_desc" = "Проверка статуса вашей подписки";
+"subscription.status_trial" = "Бесплатный период активен";
+"subscription.status_active" = "DiveCore Pro";
+"subscription.status_active_desc" = "Продление %@";
+"subscription.status_autorenew_off_desc" = "Автопродление отключено · действует до %@";
+"subscription.status_active_generic" = "Ваша подписка Pro активна";
+"subscription.status_promo_desc" = "Бесплатная акция — у вас нет подписки";
+"subscription.status_expired_title" = "Подписка истекла";
+"subscription.status_revoked_title" = "Подписка возвращена";
+"subscription.status_revoked_desc" = "Ваша подписка была возвращена или отозвана Apple, поэтому доступ к Pro завершён. Вы можете подписаться снова в любое время.";
+"subscription.status_expired_desc" = "Продлите, чтобы восстановить доступ к Pro";
+"subscription.status_none" = "Нет активной подписки";
+"subscription.status_none_desc" = "Начните 7-дневный бесплатный период, чтобы открыть Pro";
+
+"subscription.trial_day_x_of_y" = "День %d из %d";
+"subscription.details_title" = "Сведения о подписке";
+"subscription.plan_label" = "План";
+"subscription.price_label" = "Цена";
+"subscription.started_label" = "Начало";
+"subscription.next_renewal_label" = "Следующее продление";
+"subscription.trial_ends_label" = "Конец пробного периода";
+"subscription.expired_on_label" = "Истекла";
+"subscription.expires_label" = "Истекает";
+"subscription.expiring_soon" = "Истекает в течение 7 дней";
+"subscription.per_year" = "/ год";
+"subscription.per_month" = "/ месяц";
+"subscription.day_pass_suffix" = "(дневной абонемент)";
+
+"subscription.actions_title" = "Управление";
+"subscription.manage_button" = "Управление подпиской";
+"subscription.manage_button_desc" = "Сменить план, отменить или обновить способ оплаты";
+"subscription.restore_button" = "Восстановить покупки";
+"subscription.restore_button_desc" = "Восстановить подписку на новом устройстве";
+"subscription.terms_button" = "Условия использования";
+"subscription.terms_button_desc" = "Просмотреть условия подписки";
+"subscription.privacy_button" = "Политика конфиденциальности";
+"subscription.privacy_button_desc" = "Как мы обрабатываем ваши данные";
+
+"subscription.restore_success_title" = "Успешно восстановлено";
+"subscription.restore_success_desc" = "Ваша подписка DiveCore Pro восстановлена.";
+
+/* Display Customization — Settings */
+"settings.display_section" = "Дисплей погружения";
+"settings.dive_display" = "Дисплей погружения";
+"settings.dive_display_desc" = "Настройте раскладку экрана погружения на часах";
+/* v1.1.4 (2026-06) prominent Profile entry to the watch dive-screen customizer */
+"settings.dive_display_entry" = "Настроить экран погружения";
+
+/* Watch Setup Guide */
+"settings.watch_setup_section" = "Руководство по настройке";
+"settings.watch_setup_title" = "Начало работы с Apple Watch";
+"settings.watch_setup_desc" = "Разрешения + настройка кнопки действия";
+
+"watch_setup.intro" = "Настройте DiveCore на Apple Watch Ultra за два быстрых шага перед первым погружением.";
+
+"watch_setup.step1.tag" = "ШАГ 1";
+"watch_setup.step1.title" = "Предоставьте разрешения";
+"watch_setup.step1.desc" = "При первом запуске DiveCore запрашивает следующие разрешения на Apple Watch. Нажмите «Разрешить» для всех.";
+"watch_setup.step1.dialog_title" = "Разрешить доступ DiveCore";
+"watch_setup.step1.dialog_allow" = "Разрешить";
+"watch_setup.step1.dialog_deny" = "Запретить";
+"watch_setup.step1.permission.health" = "Здоровье (HealthKit)";
+"watch_setup.step1.permission.health_desc" = "Тренировка-погружение и частота пульса";
+"watch_setup.step1.permission.motion" = "Движение и фитнес";
+"watch_setup.step1.permission.motion_desc" = "Датчики глубины, положения и направления";
+"watch_setup.step1.permission.location" = "Геопозиция";
+"watch_setup.step1.permission.location_desc" = "GPS-координаты входа / выхода";
+"watch_setup.step1.hint" = "Если вы ранее запретили разрешение: Apple Watch → Настройки → Конфиденциальность и безопасность → предоставьте DiveCore доступ к этому пункту.";
+
+"watch_setup.step2.tag" = "ШАГ 2";
+"watch_setup.step2.title" = "Назначьте кнопку действия";
+"watch_setup.step2.desc" = "Назначьте оранжевую кнопку действия на левой стороне Apple Watch Ultra на DiveCore, чтобы одно нажатие переводило в режим готовности из любого места.";
+"watch_setup.step2.illust_button" = "Кнопка действия";
+"watch_setup.step2.illust_assign" = "Назначить на DiveCore";
+"watch_setup.step2.subtitle" = "С iPhone";
+"watch_setup.step2.s1" = "Откройте приложение «Watch» на iPhone";
+"watch_setup.step2.s2" = "Вкладка «Мои часы» → «Кнопка действия»";
+"watch_setup.step2.s3" = "Действие → Приложение → «DiveCore»";
+"watch_setup.step2.s4" = "При желании так же назначьте «Нажать и удерживать»";
+"watch_setup.step2.alt_title" = "Или прямо на Apple Watch";
+"watch_setup.step2.alt_desc" = "Настройки → Кнопка действия → Действие → Приложение → DiveCore";
+"watch_setup.step2.result" = "После этого нажатие кнопки действия запускает DiveCore и переводит в режим готовности с автоматической системной водной блокировкой.";
+
+"watch_setup.callout.title" = "Совет";
+"watch_setup.callout.body" = "Переход в режим готовности автоматически включает системную водную блокировку. На поверхности нажмите и удерживайте колёсико Digital Crown, чтобы снять её, — это также завершит режим готовности. Сама блокировка не отключается.";
+
+/* Display Customization — Sections */
+"display.section.layout" = "Стиль раскладки";
+"display.section.footer" = "Нижние поля";
+"display.section.stats" = "Поля статистики";
+"display.section.alerts" = "Стиль сигнала";
+"display.fields_count" = "полей";
+"display.footer_desc" = "Выберите данные под глубиной. NDL всегда включён для безопасности.";
+"display.stats_desc" = "Выберите 6 полей для экрана статистики (сетка 2×3).";
+"display.slot" = "Слот";
+"display.safety_locked" = "Требуется для безопасности";
+"display.preview" = "Предпросмотр";
+"display.preview_note" = "Примерные значения — во время погружения отображаются реальные показания.";
+"display.reset_defaults" = "Сбросить к умолчаниям";
+
+/* Display Customization — Layout Styles */
+"display.layout.gauge" = "Манометр";
+"display.layout.minimal" = "Минимальный";
+"display.layout.technical" = "Технический";
+
+/* Display Customization — Color Themes (legacy v1 — kept for ocean_blue/garmin/mk3i; v2 keys defined below) */
+"display.theme.ocean_blue" = "Океанский синий";
+"display.theme.garmin" = "Garmin";
+"display.theme.mk3i" = "Shearwater";
+
+/* Display Customization — Data Fields */
+"display.field.depth" = "Глубина";
+"display.field.max_depth" = "Макс. глубина";
+"display.field.avg_depth" = "Сред. глубина";
+"display.field.ndl" = "NDL";
+"display.field.dive_time" = "Время погружения";
+"display.field.water_temp" = "Темп. воды";
+"display.field.ascent_rate" = "Скорость всплытия";
+"display.field.heart_rate" = "Частота пульса";
+"display.field.tissue_load" = "Насыщение тканей";
+"display.field.safety_stop" = "Остановка безопасности";
+"display.field.gf" = "GF";
+"display.field.dive_count" = "Кол-во погружений";
+"display.field.surface_interval" = "Поверхностный интервал";
+
+/* Display Customization — Alert Styles */
+"display.alert.vibration" = "Только вибрация";
+"display.alert.color_flash" = "Цветовая вспышка";
+"display.alert.text_banner" = "Текстовый баннер";
+"display.alert.all" = "Всё (вибрация + цвет + баннер)";
+
+/* Display Config v2 */
+"display.section.theme" = "Цветовой пресет";
+"display.layout_variant" = "Раскладка экрана погружения";
+"display.layout_variant_desc" = "Выберите предпочитаемый дизайн главного экрана.";
+"display.layout_v5" = "Технический";
+"display.layout_v5_desc" = "Большой манометр · много информации сразу";
+"display.layout_classic" = "Минимальный";
+"display.layout_classic_desc" = "Простая сетка из 4 карточек · настраиваемый цвет";
+"display.theme_desc" = "Подобранные цветовые пресеты — проверены на читаемость. Изменение любого цвета ниже переключает на «Свой».";
+"display.theme.classic_dark" = "Классический тёмный";
+"display.theme.ocean" = "Океан";
+"display.theme.sunset" = "Закат";
+"display.theme.night_dive" = "Ночное погружение";
+"display.theme.tech" = "Техно";
+"display.theme.high_contrast" = "Высокий контраст";
+"display.theme.custom" = "Свой";
+
+/* Estimated Dive Route */
+"route.section.title" = "Расчётный маршрут погружения";
+"route.disclaimer" = "Не реальное GPS-отслеживание. Оценено по компасу, датчикам движения и прошедшему времени, скорректировано по GPS-фиксациям на поверхности при входе/выходе.";
+"route.metric.avg_speed" = "СРЕД. СКОРОСТЬ";
+"route.metric.activity" = "АКТИВНОСТЬ";
+"route.metric.pattern" = "ПАТТЕРН";
+"route.metric.drift" = "СНОС ТЕЧЕНИЕМ";
+"route.metric.tortuosity" = "извилистость";
+"route.metric.path_length" = "ДЛИНА ПУТИ";
+"route.no_gps" = "GPS на поверхности недоступен — показаны только аналитические данные";
+"log.no_gps_hint" = "Для этого погружения GPS не записан — если на ваших Apple Watch отключена геопозиция для DiveCore, точки входа/выхода и названия дайв-сайтов сохранить нельзя.";
+"route.open_in_maps" = "Открыть в Картах";
+"route.section.3d" = "3D-путь под водой";
+"route.3d.hint" = "Проведите вбок для поворота · сведите пальцы для масштаба";
+"route.3d.legend_axis" = "Ниже = глубже · Точка = текущая позиция";
+"route.3d.depth_profile" = "Профиль глубины";
+
+/* Share Card */
+"share.gas" = "Газ";
+"share.sac" = "SAC (оценка)";
+"share.pressure" = "Давление";
+"share.pressure_est" = "Давление (оценка)";
+"share.algorithm" = "Алгоритм";
+"share.dive_no" = "Погружение";
+"share.no_fly" = "Не летать";
+"share.preview.title" = "Предпросмотр публикации";
+"share.preview.options" = "Включить в карточку";
+"share.preview.always_shown" = "График глубины, макс. глубина и темп. воды всегда показаны";
+"share.preview.always_shown_fmt" = "Всегда на карточке: %@";
+"share.share" = "Поделиться";
+"share.option.mode" = "Режим погружения";
+"share.option.date" = "Дата";
+"share.option.location" = "Местоположение";
+"share.option.duration" = "Время погружения";
+"share.option.avg_depth" = "Сред. глубина";
+"route.pattern.straight" = "Прямой";
+"route.pattern.loop" = "Петля";
+"route.pattern.exploratory" = "Исследовательский";
+"route.speed_class.relaxed" = "Расслабленный";
+"route.speed_class.cruising" = "Крейсерский";
+"route.speed_class.active" = "Активный";
+"route.activity_class.low" = "Низкая";
+"route.activity_class.medium" = "Средняя";
+"route.activity_class.high" = "Высокая";
+"display.section.accent_color" = "Акцентный цвет";
+"display.pick_color" = "Выбрать цвет";
+"display.color.cyan" = "Голубой";
+"display.color.blue" = "Синий";
+"display.color.green" = "Зелёный";
+"display.color.orange" = "Оранжевый";
+"display.color.white" = "Белый";
+"display.section.bottom_cards" = "Нижние карточки";
+"display.bottom_cards_desc" = "Выберите данные для отображения в 3 нижних слотах карточек.";
+"display.fixed_fields_note" = "Глубина, скорость всплытия и NDL показаны всегда.";
+"display.section.max_ring" = "Кольцо MAX";
+"display.max_ring_desc" = "Выберите данные для отображения в кольце MAX.";
+"display.ring_field" = "Данные кольца";
+"display.section.individual_colors" = "Индивидуальные цвета";
+"display.depth_color" = "Число глубины";
+"display.max_ring_color" = "Кольцо MAX";
+"display.section.scuba_cards" = "Нижние карточки акваланга";
+"display.scuba_cards_desc" = "Выберите данные для отображения в 3 нижних слотах карточек во время погружения с аквалангом.";
+
+/* AI Report — Section Headers (XAI Localization) */
+"report.title" = "ИИ-отчёт";
+"report.list_title" = "ИИ-отчёты";
+"report.card_title" = "ИИ-отчёт о погружении";
+"report.dive_score" = "ОЦЕНКА ПОГРУЖЕНИЯ";
+"report.ai_analysis" = "ИИ-АНАЛИЗ";
+"report.depth_risk_profile" = "ПРОФИЛЬ ГЛУБИНЫ И РИСКА";
+"report.stress_zones" = "ЗОНЫ СТРЕССА";
+"report.air_consumption" = "РАСХОД ВОЗДУХА (ОЦЕНКА)";
+"report.vs_average" = "ОТНОСИТЕЛЬНО ВАШЕГО СРЕДНЕГО";
+"report.recommendations" = "РЕКОМЕНДАЦИИ";
+"report.risk_timeline" = "ХРОНОЛОГИЯ РИСКА";
+"a11y.risk_timeline_chart" = "График хронологии риска";
+"a11y.risk_timeline_value" = "Средний риск %1$d из 100, пик %2$d (с начала погружения: %3$@)";
+"report.individual_dives" = "ОТДЕЛЬНЫЕ ПОГРУЖЕНИЯ";
+"report.depth_consistency" = "ПОСТОЯНСТВО ГЛУБИНЫ";
+"report.hr_recovery" = "ВОССТАНОВЛЕНИЕ ЧСС";
+"report.ai_performance" = "ИИ-анализ";
+"report.ai_subtitle" = "Аналитика результатов погружений на основе ИИ";
+"report.score_history" = "История оценок";
+"report.all_reports" = "Отчёты";
+"report.latest" = "ПОСЛЕДНИЙ ОТЧЁТ";
+"report.score" = "ОЦЕНКА";
+"report.zones_count" = "зон";
+
+/* AI Report — Risk Levels */
+"report.risk.safe" = "НИЗКИЙ";
+"report.risk.moderate" = "УМЕРЕННО";
+"report.risk.elevated" = "ПОВЫШЕННЫЙ";
+"report.risk.high" = "ВЫСОКИЙ";
+
+/* AI Report — Metrics */
+"report.metric.max_depth" = "МАКС. ГЛУБИНА";
+"report.metric.duration" = "ДЛИТЕЛЬНОСТЬ";
+"report.metric.avg_hr" = "СРЕД. ЧСС";
+"report.metric.max_hr" = "МАКС. ЧСС";
+
+/* AI Report — Trend Dashboard */
+"report.trend.avg_score" = "СРЕД. ОЦЕНКА";
+"report.trend.trend" = "ТРЕНД";
+"report.trend.avg_risk" = "СРЕД. РИСК";
+"report.trend.top_trigger" = "ГЛАВНЫЙ ТРИГГЕР";
+
+/* AI Report — Comparison Tiles */
+"report.comparison.sac" = "SAC";
+"report.comparison.ndl" = "NDL";
+"report.comparison.hr" = "ЧСС";
+"report.comparison.depth" = "ГЛУБИНА";
+"report.comparison.time" = "ВРЕМЯ";
+
+/* Score Breakdown (XAI) */
+"breakdown.title" = "Разбор оценки";
+"breakdown.base" = "Базовая оценка";
+"breakdown.rapid_ascent" = "Быстрое всплытие";
+"breakdown.ndl_approach" = "Приближение к NDL";
+"breakdown.deco_obligation" = "Возникла декомпрессионная обязанность";
+"breakdown.high_avg_risk" = "Высокий сред. риск";
+"breakdown.depth_oscillation" = "Колебания глубины";
+"breakdown.hr_spike" = "Скачок ЧСС";
+"breakdown.stable_hr" = "Стабильная частота пульса";
+"breakdown.good_ascent" = "Хорошая скорость всплытия";
+"breakdown.total" = "Итоговая оценка";
+"breakdown.info_button" = "Как рассчитывается эта оценка?";
+"breakdown.count_format" = "%d × %d балл.";
+"breakdown.minutes_format" = "%d мин × %d балл./мин";
+"breakdown.avg_risk_format" = "Сред. риск %d (превышение × -0,5)";
+
+/* Score Methodology Sheet */
+"methodology.title" = "Как рассчитывается оценка?";
+"methodology.risk_weights" = "Веса ИНДЕКСА РИСКА";
+"methodology.weight.hr" = "Стресс по частоте пульса";
+"methodology.weight.ascent" = "Риск скорости всплытия";
+"methodology.weight.depth" = "Изменчивость глубины";
+"methodology.weight.repetitive" = "Повторное погружение";
+"methodology.weight.thermal" = "Тепловой стресс";
+"methodology.penalty_title" = "Правила штрафов";
+"methodology.penalty.rapid_ascent" = "Быстрое всплытие: -5 балл. каждое";
+"methodology.penalty.ndl" = "NDL < 5 мин пребывания: -3 балл./мин";
+"methodology.penalty.deco" = "Декомпрессионное обязательство: -5 баллов/мин";
+"methodology.penalty.yoyo" = "Колебания глубины: -8 балл. каждое";
+"methodology.penalty.hr_spike" = "Скачок ЧСС: -3 балл. каждый";
+"methodology.penalty.high_risk" = "Сред. риск > 50: превышение × -0,5";
+"methodology.bonus_title" = "Правила бонусов";
+"methodology.bonus.stable_hr" = "Стабильная ЧСС (σ < 10 уд/мин): +5 балл.";
+"methodology.bonus.good_ascent" = "Хорошая скорость всплытия (%@): +5 балл.";
+"methodology.disclaimer" = "Эта оценка дана только для справки и не заменяет защитное снаряжение.";
+
+/* SAC Disclaimer (enhanced) */
+"report.sac.disclaimer.enhanced" = "Эти значения — лишь оценки на основе ЧСС. Фактический расход воздуха может значительно отличаться. Не используйте для планирования погружений.";
+
+/* Disclaimer */
+"disclaimer.not_certified" = "Это приложение не заменяет сертифицированный дайв-компьютер. Используйте только для рекреационной помощи в дайвинге и ведения журнала.";
+
+/* Safety Disclaimer Modal */
+"disclaimer.title" = "Важное уведомление о безопасности";
+"disclaimer.heading" = "Перед погружением";
+"disclaimer.point1_title" = "Не сертифицированный дайв-компьютер";
+"disclaimer.point1_desc" = "DiveCore — это рекреационный помощник для дайвинга и инструмент ведения журнала. Он НЕ заменяет сертифицированный дайв-компьютер. Всегда имейте при себе сертифицированный основной дайв-компьютер.";
+"disclaimer.point2_title" = "Без медицинских рекомендаций";
+"disclaimer.point2_desc" = "Декомпрессионные расчёты, оценки риска и весь анализ предоставляются только в информационных целях. Они не являются медицинскими или защитными рекомендациями.";
+"disclaimer.point3_title" = "Погружайтесь на свой риск";
+"disclaimer.point3_desc" = "Дайвинг сопряжён с неотъемлемыми рисками, включая декомпрессионную болезнь (ДКБ), баротравму и утопление. Надлежащая подготовка, снаряжение и процедуры с напарником — ваша ответственность.";
+"disclaimer.point4_title" = "Точность данных";
+"disclaimer.point4_desc" = "Данные датчиков, показания глубины и расчёты могут содержать ошибки. Никогда не полагайтесь только на это приложение для критически важных решений под водой.";
+"disclaimer.point5_desc" = "Никогда не занимайтесь фридайвингом в одиночку. Потеря сознания на всплытии наступает без предупреждения, и приложение её не обнаружит. В режиме фридайвинга отключены сигналы декомпрессии, бездекомпрессионного предела и газа. Погружайтесь только под непосредственным присмотром обученного человека.";
+"disclaimer.point5_title" = "Фридайвинг несёт свои риски";
+"disclaimer.accept" = "Понимаю и принимаю";
+"disclaimer.scroll_hint" = "Прокрутите до конца, чтобы продолжить";
+"disclaimer.footer" = "Продолжая, вы подтверждаете, что прочитали и поняли эти предупреждения о безопасности.";
+
+/* Privacy Policy */
+"privacy.title" = "Политика конфиденциальности";
+"privacy.section_data" = "Сбор данных";
+"privacy.data_desc" = "DiveCore записывает данные погружений (глубину, длительность, частоту пульса) с датчиков Apple Watch и хранит их локально на вашем устройстве. Журналы и отчёты о погружениях — за исключением данных частоты пульса — синхронизируются с вашей частной базой данных iCloud при входе через Apple ID.";
+"privacy.section_health" = "Данные HealthKit";
+"privacy.health_desc" = "Данные частоты пульса и подводной глубины запрашиваются через HealthKit только во время сессий погружения (включая краткую фазу готовности). Измерения частоты пульса и записи событий ЧСС (зоны скачков, элементы оценки на основе ЧСС, хронология риска) остаются на вашем устройстве — они никогда не загружаются в iCloud, на наши серверы или к третьим лицам. Сводная статистика, синхронизируемая с iCloud, например оценка погружения и расчётный расход воздуха (SAC), вычисляется на устройстве по нескольким датчикам, включая частоту пульса, но не содержит значений частоты пульса.";
+"privacy.section_location" = "Данные о местоположении";
+"privacy.location_desc" = "GPS-координаты записываются в точках входа и выхода погружения. Данные о местоположении хранятся только в ваших журналах погружений и частной базе данных iCloud.";
+"privacy.section_cloud" = "Синхронизация iCloud";
+"privacy.cloud_desc" = "Журналы погружений, отчёты и настройки синхронизируются через вашу частную базу данных iCloud, шифруются при передаче и хранении (сквозное шифрование при включённой расширенной защите данных в вашем Apple ID). Данные погружений, здоровья и местоположения не хранятся на наших серверах. Единственные данные на стороне сервера — это непрозрачный токен «Вход через Apple», хранимый исключительно для отзыва вашего входа при удалении аккаунта.";
+"privacy.section_sharing" = "Передача данных";
+"privacy.sharing_desc" = "DiveCore не продаёт, не передаёт и не отправляет ваши персональные данные третьим лицам. Все данные остаются на вашем устройстве и в вашем частном аккаунте iCloud.";
+"privacy.section_delete" = "Удаление данных";
+"privacy.delete_desc" = "Вы можете удалить отдельные журналы и отчёты погружений в любое время. Удаление приложения стирает все локальные данные. Данными iCloud можно управлять через Настройки > Apple ID > iCloud.";
+"privacy.contact" = "По вопросам конфиденциальности: support@furyus.dev";
+
+/* App Info Links */
+"settings.app_privacy" = "Политика конфиденциальности";
+"settings.app_terms" = "Условия использования";
+
+/* Tab Bar — Studio */
+"tab.studio" = "Студия";
+
+/* DiveCore Studio */
+"studio.subtitle" = "Коррекция подводных фото";
+"studio.import" = "Импорт";
+/* v1.2 (2026-06 실사용 점검): Studio 파일 백업 미포함 고지 + 복원 후 무음 정리 1회 안내 */
+"studio.local_only_notice" = "Фото и видео Studio хранятся только на этом устройстве и не восстанавливаются из резервной копии iCloud или при переносе устройства. Экспортируйте результаты, которые хотите сохранить, в приложение «Фото».";
+"studio.pruned_title" = "Некоторые проекты удалены";
+"studio.pruned_message" = "Проекты, исходные файлы которых не удалось найти, были удалены из библиотеки. Файлы Studio не включаются в резервную копию iCloud, поэтому их нельзя восстановить после переноса или восстановления устройства.";
+"studio.projects_count" = "проектов";
+"studio.empty_title" = "Пока нет фото";
+"studio.empty_subtitle" = "Импортируйте подводные фото и восстановите\nцвета, потерянные под водой.";
+"studio.import_first" = "Импортировать первое фото";
+"studio.linked" = "Привязано к погружению";
+"studio.feature.manual" = "Ручная коррекция";
+"studio.feature.manual_desc" = "Точная настройка красного, контраста и насыщенности с помощью точных ползунков.";
+"studio.feature.auto" = "ИИ-автокоррекция";
+"studio.feature.auto_desc" = "Автоматический анализ цвета и подводная коррекция.";
+"studio.feature.depth" = "Коррекция на основе глубины";
+"studio.feature.depth_desc" = "Физическая коррекция на основе данных вашего журнала погружения.";
+
+/* Photo Editor */
+"photo.mode.auto" = "Авто";
+"photo.mode.manual" = "Вручную";
+"photo.mode.depth" = "Глубина";
+"photo.water.tropical" = "Тропическая";
+"photo.water.temperate" = "Умеренная";
+"photo.water.cold_green" = "Холодная/зелёная";
+"photo.water.murky" = "Мутная";
+"photo.water.deep_blue" = "Глубокая синяя";
+"photo.water_type" = "Тип воды";
+"photo.water_type.auto" = "ИИ авто";
+"photo.water_type.manual" = "Вручную";
+"photo.slider.red" = "Восстановление красного";
+"photo.slider.contrast" = "Контраст";
+"photo.slider.saturation" = "Насыщенность";
+"photo.slider.color_temp" = "Цветовая температура";
+"photo.slider.dehaze" = "Удаление дымки";
+"photo.slider.clarity" = "Чёткость";
+"photo.slider.brightness" = "Яркость";
+"photo.slider.green" = "Зелёный";
+"photo.slider.blue" = "Синий";
+"photo.slider.intensity" = "Интенсивность";
+"photo.enhancement_style" = "Стиль улучшения";
+"photo.intensity.natural" = "Естественный";
+"photo.intensity.balanced" = "Умеренный";
+"photo.intensity.enhanced" = "Усиленный";
+"photo.intensity.natural_desc" = "Естественный документальный стиль — как видели ваши глаза";
+"photo.intensity.balanced_desc" = "Умеренное усиление цвета — мягкое улучшение";
+"photo.intensity.enhanced_desc" = "Заметное восстановление цвета — усиление подводных цветов";
+"photo.reset" = "Сбросить всё";
+"photo.original" = "Оригинал";
+"photo.corrected" = "Скорректировано";
+"photo.compare" = "Сравнить";
+"photo.export" = "Экспорт";
+"photo.export_success" = "Фото успешно экспортировано";
+"photo.delete" = "Удалить";
+"photo.done" = "Готово";
+"photo.cancel" = "Отмена";
+"photo.pro_hint" = "Разблокируйте расширенные ползунки с DiveCore Pro";
+"photo.compare.title" = "До / После";
+"photo.compare.before" = "До";
+"photo.compare.split" = "Разделение";
+"photo.compare.after" = "После";
+"photo.analysis.title" = "ИИ-анализ";
+"photo.depth.select_log" = "Привязать журнал погружения";
+"photo.depth.no_logs_title" = "Пока нет записей погружений";
+"photo.depth.no_logs_message" = "Коррекция по глубине использует глубину записанного погружения. Запишите погружение на Apple Watch, а затем привяжите его здесь.";
+"photo.depth.absorbed" = "поглощено";
+"photo.depth.red_absorbed_fmt" = "Поглощено красного: %@";
+"photo.depth.shallow" = "Минимальная потеря цвета";
+"photo.depth.red_loss" = "Начинается выцветание красного";
+"photo.depth.orange_loss" = "Оранжевый/красный потерян";
+"photo.depth.yellow_loss" = "Жёлтый/красный потерян";
+"photo.depth.deep_blue" = "Преобладает синий";
+"photo.error.load_failed" = "Не удалось загрузить изображение";
+"photo.error.export_failed" = "Не удалось экспортировать";
+"photo.error.save_to_photos_failed" = "Не удалось сохранить в «Фото»";
+
+/* Watermark */
+"photo.watermark.title" = "Водяной знак DiveCore";
+"photo.watermark.style.minimal" = "Минимальный";
+"photo.watermark.style.detailed" = "Подробный";
+"photo.watermark.style.logoOnly" = "Логотип";
+"photo.watermark.style.diveLogCard" = "Карточка погружения";
+"photo.watermark.logo_toggle" = "Логотип";
+
+/* Studio Sections */
+"studio.section.photo" = "ИИ-РЕДАКТИРОВАНИЕ ФОТО";
+"studio.section.video" = "ИИ-РЕДАКТИРОВАНИЕ ВИДЕО";
+"studio.batch" = "Пакетно";
+"studio.import_photo" = "Импортировать фото";
+"studio.import_video" = "Импортировать видео";
+"studio.video_empty_desc" = "Импортируйте подводные видео и примените ИИ-цветокоррекцию.";
+"studio.title" = "DiveCore Studio";
+"studio.before" = "ДО";
+"studio.after" = "ПОСЛЕ";
+"studio.delete_confirm_title" = "Удалить проект?";
+"studio.delete_confirm" = "Удалить";
+"studio.delete_cancel" = "Отмена";
+"studio.delete_confirm_message" = "Этот проект будет безвозвратно удалён.";
+
+/* Photo Editor — Additional */
+"photo.slider.denoise" = "Шумоподавление";
+"photo.upscale" = "УВЕЛИЧЕНИЕ";
+"photo.ai_auto" = "ИИ авто";
+
+/* Video Editor */
+"video.title" = "Редактирование видео";
+"video.preview_frame" = "КАДР ПРЕДПРОСМОТРА";
+"video.ai_auto" = "ИИ авто";
+"video.reset" = "Сбросить";
+"video.output_resolution" = "ВЫХОДНОЕ РАЗРЕШЕНИЕ";
+"video.export" = "Экспортировать видео";
+"video.export_success" = "Экспорт завершён — сохранено в «Фото»";
+"video.export_success_local" = "Экспорт завершён — сохранено в DiveCore Studio";
+"video.play_original" = "Оригинал";
+"video.play_exported" = "Воспроизвести скорректированное";
+"video.status.exported" = "Экспортировано";
+"video.status.processing" = "Обработка";
+"video.status.failed" = "Не удалось";
+"video.status.preparing" = "Подготовка…";
+"video.status.frames" = "Обработка кадров…";
+"video.status.audio" = "Копирование звука…";
+"video.status.finalizing" = "Завершение…";
+"video.status.complete" = "Готово";
+
+/* Batch Processing */
+"batch.title" = "Пакетная обработка";
+"batch.header" = "Пакетная ИИ-обработка";
+"batch.subtitle" = "Выберите фото и примените коррекции массово";
+"batch.upscale" = "УВЕЛИЧЕНИЕ";
+"batch.watermark" = "Водяной знак";
+"batch.processing" = "Обработка…";
+"batch.queue" = "Очередь";
+"batch.clear" = "Очистить";
+"batch.select_photos" = "ВЫБРАТЬ ФОТО";
+"batch.empty" = "В студии нет фото. Сначала импортируйте фото.";
+"batch.status.queued" = "В очереди";
+"batch.status.processing" = "Обработка…";
+"batch.status.completed" = "Завершено";
+"batch.status.failed" = "Не удалось: %@";
+
+/* iCloud Backup Settings */
+"cloud.nav_label" = "Резервное копирование журналов в iCloud";
+"cloud.nav_subtitle" = "Создавайте копии, синхронизируйте и восстанавливайте журналы погружений при переустановке и смене устройства.";
+"cloud.nav_title" = "Резервная копия iCloud";
+"cloud.status_title" = "Резервное копирование Apple-аккаунта";
+"cloud.status_on" = "Ваши журналы погружений можно копировать и восстанавливать с вашим Apple-аккаунтом.";
+"cloud.status_off" = "Резервное копирование iCloud отключено. Журналы погружений хранятся только локально на этом iPhone.";
+"cloud.status_unavailable" = "iCloud недоступен. Проверьте настройки Apple ID и iCloud Drive.";
+"cloud.label_signed_in" = "Выполнен вход";
+"cloud.signed_in_apple_account" = "Аккаунт Apple";
+"cloud.label_backup" = "Резервная копия";
+"cloud.label_last_backup" = "Последняя копия";
+"cloud.label_local_logs" = "Локальные журналы";
+"cloud.value_enabled" = "Включено";
+"cloud.value_off" = "Выкл.";
+"cloud.value_never" = "Никогда";
+"cloud.section_controls" = "УПРАВЛЕНИЕ КОПИРОВАНИЕМ";
+"cloud.toggle_use" = "Использовать резервное копирование iCloud";
+"cloud.toggle_desc" = "Сохраняет журналы погружений восстановимыми после переустановки и на новом iPhone.";
+"cloud.msg_enabled" = "Резервное копирование iCloud включено.";
+"cloud.msg_disabled" = "Резервное копирование iCloud отключено. Журналы остаются только локально.";
+"cloud.btn_syncing" = "Синхронизация…";
+"cloud.btn_backup_now" = "Создать копию сейчас";
+"cloud.btn_backup_desc" = "Загрузить текущие журналы и маркеры удаления в iCloud.";
+"cloud.section_restore" = "ВОССТАНОВЛЕНИЕ";
+"cloud.btn_restore_merge" = "Восстановить и объединить";
+"cloud.btn_restore_merge_desc" = "Объединить локальные журналы с iCloud и удалить дубликаты по ID журнала.";
+"cloud.btn_restore_replace" = "Заменить локальные на iCloud";
+"cloud.btn_restore_replace_desc" = "Использовать копию iCloud как эталон на этом iPhone.";
+"cloud.alert_merge_title" = "Объединить с журналами iCloud?";
+"cloud.alert_merge_msg" = "Локальные журналы будут объединены с журналами iCloud. Дубликаты ID удаляются, а удалённые журналы остаются удалёнными.";
+"cloud.alert_replace_title" = "Заменить локальные журналы?";
+"cloud.alert_replace_msg" = "Это заменит локальные журналы копией iCloud. Удалённые записи, отслеживаемые в iCloud, остаются удалёнными.";
+"cloud.alert_cancel" = "Отмена";
+"cloud.alert_merge" = "Объединить";
+"cloud.alert_replace" = "Заменить";
+"cloud.section_privacy" = "КОНФИДЕНЦИАЛЬНОСТЬ";
+"cloud.privacy_desc" = "Журналы погружений, отчёты, маркеры удаления и метаданные профиля хранятся в вашей частной базе данных iCloud. Данные привязаны к вашему Apple-аккаунту и не передаются другим пользователям.";
+"cloud.msg_initial_sync" = "Начальная синхронизация iCloud завершена.";
+"cloud.msg_backup_done" = "Резервное копирование завершено в %@.";
+"cloud.msg_unavailable" = "Резервное копирование iCloud недоступно.";
+"cloud.msg_backup_failed" = "Не удалось создать копию. Проверьте сеть и повторите попытку.";
+"cloud.msg_sync_in_progress" = "Синхронизация уже выполняется. Повторите попытку через мгновение.";
+
+/* v4.0.8 (audit fixes M5/M7/iPhone UX/U8) */
+"settings.mail_not_configured" = "Почта не настроена на этом устройстве. Отправьте отзыв на support@furyus.dev";
+"delete_account.failed_retry" = "Повторить";
+"home.status.syncing" = "СИНХРОНИЗАЦИЯ";
+"home.status.synced" = "СИНХРОНИЗИРОВАНО";
+"home.status.local_only" = "ТОЛЬКО ЛОКАЛЬНО";
+/* v1.1.2 (2026-06) localonly-chip-actionable: LOCAL ONLY 칩 탭 → iCloud 백업 설정 이동 힌트 */
+"home.status.local_only.hint" = "Дважды коснитесь для настройки резервного копирования iCloud";
+"home.status.offline" = "ОФЛАЙН";
+"home.status.sync_failed" = "СБОЙ СИНХРОНИЗАЦИИ";
+"home.cloud_error.retry" = "Повторить";
+/* v1.1.2 (2026-06) classified cloud-error copy — transient(network) shown calmly, never the raw CKError */
+"cloud.error.transient" = "Сохранено на этом iPhone — копия создастся автоматически, когда вы снова будете онлайн.";
+"cloud.error.auth" = "Войдите в iCloud, чтобы создавать резервные копии журналов погружений.";
+"cloud.error.quota" = "Ваше хранилище iCloud заполнено. Освободите место, чтобы продолжать копирование.";
+"cloud.error.generic" = "При резервном копировании возникла проблема. Ваши журналы в безопасности на этом iPhone; повторите попытку позже.";
+"cloud.error.account" = "Не удаётся подключиться к iCloud. Убедитесь, что вы вошли и в iCloud есть свободное место, затем повторите.";
+"cloud.error.empty_cloud" = "В iCloud ещё нет сохранённых журналов, поэтому замена отменена. Ваши локальные журналы сохранены.";
+"general.close" = "Закрыть";
+"restore.taking_longer" = "Занимает больше времени, чем ожидалось — продолжается в фоне";
+
+/* DebugLogs view (M3 cleanup) */
+"debuglogs.nav_title" = "Логи отладки";
+"debuglogs.delete_all_title" = "Удалить все логи?";
+"debuglogs.delete_all_button" = "Удалить все";
+"debuglogs.delete_all_confirm_format" = "Это безвозвратно удалит все %d файлов логов отладки.";
+"debuglogs.section_title" = "Логи датчиков погружения";
+"debuglogs.files_count_format" = "%d файлов · %@";
+"debuglogs.section_explanation" = "CSV-логи автоматически отправляются с Apple Watch после каждого погружения. Коснитесь лога, чтобы поделиться им для анализа.";
+"debuglogs.empty_title" = "Нет логов отладки";
+"debuglogs.empty_subtitle" = "Логи появятся здесь после завершения погружения с вашими Apple Watch.";
+"cloud.msg_restore_unavailable" = "Восстановление из iCloud недоступно.";
+"cloud.msg_restore_failed" = "Не удалось восстановить. Ваши локальные данные остались без изменений. Проверьте сеть и повторите попытку.";
+"cloud.msg_merge_done" = "Локальные журналы и журналы iCloud успешно объединены.";
+"cloud.msg_replace_done" = "Локальные журналы заменены копией iCloud.";
+
+/* Dive Log Detail — Photos */
+"log.photos" = "Фото";
+
+/* Gas Card */
+"gas.pressure" = "Давление";
+
+/* Watch Standalone Settings */
+"settings.watch_standalone_title" = "Настройки часов";
+"settings.watch_gas_type" = "Тип газа";
+"settings.watch_volume" = "Объём";
+"settings.watch_start_pressure" = "Начальное давление";
+"settings.watch_tank" = "Баллон";
+"settings.watch_crown_hint" = "Используйте Digital Crown для настройки значений";
+"settings.watch_ppo2_max" = "ppO2 макс.";
+"settings.watch_conservatism" = "Консервативность";
+"settings.watch_conservatism_footer" = "Консервативные настройки сокращают бездекомпрессионный предел и удлиняют остановки";
+"settings.watch_save_close" = "Сохранить и закрыть";
+
+/* Dive Score — Accessibility labels (color-blind friendly) */
+"dive_score.label.excellent" = "Отлично";
+"dive_score.label.good" = "Хорошо";
+"dive_score.label.caution" = "Осторожно";
+"dive_score.label.warning" = "Предупреждение";
+
+/* v1.2 (2026-06 UX) — Score disclaimer (statistical metric, not a safety rating) */
+"dive_score.disclaimer" = "Статистический показатель — не рейтинг безопасности";
+
+/* Dive Report — score breakdown hint */
+"dive_report.score_breakdown_hint" = "Коснитесь, чтобы увидеть разбор оценки";
+
+/* Home — Hero CTA when report is nil */
+"home.hero.tap_to_analyze" = "Коснитесь, чтобы начать ИИ-анализ";
+"home.hero.trend_title" = "Недавние оценки погружений";
+
+/* Settings — saved toast */
+"settings.saved_toast" = "Настройки сохранены";
+
+/* v3.3/v3.4 — Common Actions */
+"common.cancel" = "Отмена";
+"common.i_understand" = "Я понимаю";
+"common.reset" = "Сбросить";
+
+/* v3.3/v3.4 — Alert Dialogs */
+"alert.reset_defaults.title" = "Сбросить к умолчаниям?";
+"alert.reset_defaults.body" = "Это восстановит все настройки к значениям по умолчанию. Ваши журналы погружений и данные профиля будут сохранены.";
+"alert.ppo2_toxicity.title" = "Риск кислородного отравления";
+"alert.ppo2_dive.body" = "PPO₂ 1.50+ выше рекреационных пределов.\nКислородное отравление может вызвать судорогу CNS под водой — только для опытных технических дайверов.";
+
+/* v3.3/v3.4 — Settings Warnings */
+"settings.ppo2.dive_warning" = "Риск кислородного отравления — только для опытных дайверов";
+"home.trend_header" = "ТРЕНД РЕЗУЛЬТАТОВ";
+"batch.warn.downscaled" = "Входное изображение уменьшено для безопасности памяти";
+"batch.warn.upscale_reduced" = "Увеличение снижено до %@ для безопасности памяти";
+"batch.warn.photos_denied" = "Сохранено только локально — доступ к «Фото» запрещён";
+
+/* Cert levels — display labels (v5 r 2026-05-29; stored tag stays English) */
+"cert.open_water" = "Open Water";
+"cert.advanced" = "Advanced Open Water";
+"cert.rescue" = "Rescue Diver";
+"cert.divemaster" = "Divemaster";
+"cert.instructor" = "Instructor";
+
+/* v2.0 — 프리다이빙 완성(DNF/스타일/랩 거리/길게 누르기/세션 시간) */
+"freedive.discipline.dnf" = "Динамика без ласт (DNF)";
+"freedive.style.cwt" = "CWT — Constant Weight";
+"freedive.style.cwtb" = "CWTB — Bi-Fins";
+"freedive.style.fim" = "FIM — Free Immersion";
+"freedive.set.depth_style" = "Стиль дисциплины";
+"freedive.set.pool_length" = "Длина бассейна";
+"freedive.session.span" = "Сессия";
+"freedive.session.dive_total" = "Время нырков";
+"freedive.session.rest_total" = "Общий отдых";
+"share.freedive_discipline" = "Дисциплина";
+"unit.bpm" = "bpm";
+"unit.hour_short" = "ч";
+"paywall.purchase_pending_title" = "Ожидание одобрения";
+"cert.none" = "Нет";
+
+// ── Phase 2 (Pressure Slate): 4탭 IA · Today · Me ──
+"tab.today" = "Сегодня";
+"tab.me" = "Профиль";
+"me.studio_library" = "Библиотека проектов";
+"me.studio_library_desc" = "Фото- и видеопроекты Studio";
+"today.hero.watch_title" = "Apple Watch не готовы";
+"today.hero.watch_unpaired" = "Приложение Watch не подключено. Проверьте создание пары и установку приложения.";
+"today.hero.watch_healthkit_off" = "HealthKit выключен — глубина не будет записываться.";
+"today.hero.watch_cta" = "Открыть настройки";
+"today.watch_update.title" = "Откройте DiveCore на Apple Watch";
+"today.watch_update.body" = "Этот iPhone не получил актуальных сведений о версии от DiveCore на Apple Watch. Один раз откройте DiveCore на часах. Если App Store на часах предлагает обновление DiveCore, сначала установите его.";
+"today.hero.sync_pending_format" = "Элементов в очереди синхронизации с Watch: %d";
+"today.latest_dive" = "Последнее погружение";
+
+// ── Phase 3 (Pressure Slate): 데이터 출처 표기 ──
+"provenance.full_record" = "Полная запись";
+"provenance.partial" = "Частично измерено";
+"provenance.estimated_summary" = "Оценка по сводке";
+"provenance.short.partial" = "Частично";
+"provenance.short.summary" = "Сводка";
+"provenance.estimated_tag" = "Оценка";
+"provenance.temp_source_note" = "Источник не записан · датчик или оценка";
+"provenance.synthetic_report" = "Синтезировано по сводке — без измеренного профиля пульс, стресс и риск всплытия не отображаются.";
+// v2.1 (오너 결정 2026-09-21): '부분 측정' 뱃지를 탭하면 펼쳐지는 '이 다이빙에 없는 기록'
+"provenance.detail.title" = "Не записано для этого погружения";
+"provenance.missing.route" = "Маршрут под водой";
+"provenance.missing.route.hint" = "Посекундный трек маршрута не поступил с часов. Погружение записано более ранней версией приложения, или передача подробной записи не завершилась.";
+"provenance.missing.entry_gps" = "GPS точки входа";
+"provenance.missing.entry_gps.hint" = "Местоположение при входе в воду не определено. Если для приложения на часах отключён доступ к геопозиции, это поле всегда остаётся пустым.";
+"provenance.missing.water_temp" = "Температура воды";
+"provenance.missing.water_temp.hint" = "Показания температуры воды для этого погружения не поступили.";
+"provenance.missing.gf" = "Настройка консервативности (GF)";
+"provenance.missing.gf.hint" = "Значения GF, использованные в этом погружении, не поступили. Погружение записано более ранней версией приложения, или передача подробной записи не завершилась.";
+"provenance.detail.footer" = "Записанные значения, например глубина и время, — это по-прежнему измерения. Для этого погружения отсутствуют только пункты, перечисленные выше.";
+"provenance.detail.a11y_hint" = "Дважды коснитесь, чтобы показать, что не записано для этого погружения";
+
+// ── Phase 5 (Pressure Slate): Dive Brief ──
+"plan.brief.title" = "Дайв-бриф";
+"plan.brief.desc" = "Отправляет текущий план (глубина, время, газ, снимок GF) на экран Ready часов как карточку брифинга. Только отображение — настройки часов не меняются.";
+"plan.brief.send" = "Отправить бриф на часы";
+"plan.brief.sent" = "Отправлено — ожидание часов";
+"plan.brief.queued" = "Не в сети — доставится при подключении";
+"plan.brief.acked" = "Подтверждено на часах";
+
+// ── P1-5: Dive Brief 게이팅 ──
+"plan.brief.failed" = "Сбой отправки — проверьте пару/установку";
+"plan.brief.blocked" = "Планы с превышением NDL/MOD отправить нельзя — скорректируйте план.";
+"plan.brief.gas_confirm" = "В плане предупреждение о нехватке газа. Всё равно отправить?";
+"plan.brief.gas_confirm_send" = "Подтверждаю — Отправить";
+
+// ── v1.1.7 (2026-08): Planner — PADI RDP (metric) ──
+"planner.nitrox_ead_note" = "Найтрокс планируется по воздушной таблице RDP через эквивалентную воздушную глубину (EAD). Проверьте также MOD выше.";
+"planner.repetitive_dive" = "Повторное погружение";
+"planner.repetitive_desc" = "Учитывает остаточный азот после предыдущего погружения (таблицы 2·3 RDP). Предполагается одинаковый газ для обоих погружений.";
+"planner.previous_depth" = "Глубина предыдущего погружения";
+"planner.previous_time" = "Предыдущее донное время";
+"planner.surface_interval" = "Поверхностный интервал";
+"planner.group_after_dive1" = "Группа после 1-го погружения";
+"planner.group_after_si" = "Группа после интервала";
+"planner.rnt" = "Время остаточного азота (RNT)";
+"planner.adjusted_ndl" = "Скорректированный бездекомпрессионный предел";
+"planner.no_residual" = "Поверхностный интервал выходит за пределы таблицы — остаточного азота нет. Планируется как новое погружение.";
+"planner.warn_prev_exceeds_ndl" = "Предыдущее погружение превышает бездекомпрессионный предел RDP — группу давления определить нельзя";
+"planner.pressure_group" = "Группа давления";
+"planner.total_bottom_time" = "Общее донное время";
+"planner.rdp_basis" = "На основе PADI Recreational Dive Planner (метрической) — глубина и время округляются вверх по правилам RDP. Действительно от уровня моря до высоты 300 м. Только для планирования; следуйте показаниям подводного компьютера. Часы считают по Bühlmann ZHL-16C (с учётом вашего уровня консерватизма), поэтому для того же плана бездекомпрессионное время может быть меньше — в этом случае следуйте часам.";
+"planner.warn_depth_beyond_rdp" = "Глубина вне таблицы RDP (макс. 42 м)";
+"planner.warn_repetitive_depth_limit" = "RDP: повторные погружения ограничены 40 м";
+"planner.warn_repetitive_not_permitted" = "RDP: повторное погружение на эту глубину в этой группе давления не допускается — подождите дольше или планируйте мельче";
+"planner.emergency_deco_short" = "Аварийное правило RDP (превышение ≤ 5 мин): остановка 8 мин на %@, затем 6 ч без погружений";
+"planner.emergency_deco_long" = "Аварийное правило RDP (превышение > 5 мин): остановка 15 мин на %@ (если хватит воздуха), затем 24 ч без погружений";
+"planner.warn_min_si_wx" = "RDP: при планировании 3 и более погружений в день группы давления W/X требуют поверхностного интервала не менее 1 ч";
+"planner.warn_min_si_yz" = "RDP: при планировании 3 и более погружений в день группы давления Y/Z требуют поверхностного интервала не менее 3 ч";
+"planner.warn_42m_emergency" = "RDP: 42 м — только для аварийных случаев, планируйте 40 м или мельче";
+"planner.safety_stop_required" = "Остановка безопасности обязательна — 3 мин на %1$@ (RDP: в пределах 3 групп от предела или от %2$@)";
+"planner.info_rdp_rules" = "RDP предполагает прямоугольный профиль и всплытие не быстрее %1$@. Холодное или тяжёлое погружение: планируйте на %2$@ глубже.";
+"planner.ead_format" = "EAD %@ → колонка RDP %@";
+"planner.rdp_depth_format" = "Колонка RDP %@";
+"planner.continuous_column_format" = "Непрерывное погружение — колонка RDP %@ (более глубокое погружение)";
+"planner.continuous_dive" = "Поверхностный интервал менее 10 мин — RDP считает оба погружения одним непрерывным (донное время суммируется, берётся бо́льшая глубина)";
+
+
+// MARK: - 계정 소유권 잠금 화면 (v1.1.7 지역화)
+"account.locked.title" = "Данные о погружениях защищены";
+"account.locked.other_owner" = "На этом устройстве хранятся данные о погружениях, принадлежащие другой учётной записи Apple. Войдите в неё, чтобы открыть их.";
+"account.locked.unresolved_legacy" = "Существующие данные о погружениях не удалось безопасно связать с этой учётной записью Apple, поэтому они остались нетронутыми. Войдите в исходную учётную запись или обратитесь в поддержку.";
+"account.locked.generic" = "Текущая учётная запись не может открыть данные о погружениях на этом устройстве.";
+"account.locked.sign_out" = "Выйти";
+"account.locked.claim_confirm_body" = "Делайте это, только если погружения на этом iPhone — ваши. Ничего не удаляется, данные становятся доступными и синхронизируемыми в этом аккаунте.";
+"account.locked.claim_confirm_title" = "Связать эти данные с вашим аккаунтом?";
+"account.locked.claim" = "Это мои данные — связать с аккаунтом";
+
+// v2.0 (감사): 3D 경로 재생 컨트롤 VoiceOver 라벨
+"a11y.play" = "Воспроизвести";
+"a11y.pause" = "Пауза";
+"a11y.playback_speed" = "Скорость воспроизведения";
+"a11y.playback_position" = "Позиция воспроизведения";
+"settings.sync_requested" = "Отправлено на Apple Watch";
+
+
+/* ── App Intents / Siri / 바로가기 (v2.0 감사) ────────────────────────────
+   LocalizedStringResource·IntentDescription은 **리터럴 자체를 키로** 메인 번들에서 찾는다.
+   그 키가 .strings에 없어서 14개 로케일 전부 영어로 노출됐다. 키는 영어 원문 그대로 둔다. */
+"Start Dive Computer" = "Запустить дайв-компьютер";
+"Opens the DiveCore app. Start the actual dive on your watch." = "Открывает приложение DiveCore. Погружение начните на часах.";
+"Diving" = "Дайвинг";
+"Start your dive on the Apple Watch — press the Action Button or open DiveCore there." = "Начните погружение на Apple Watch — нажмите кнопку «Действие» или откройте DiveCore там.";
+"How to End a Dive" = "Как завершить погружение";
+"Explains how to end a dive. Dives can only be ended on the watch — this cannot end one remotely." = "Объясняет, как завершить погружение. Это возможно только на часах, не удалённо.";
+"This can’t end an active dive. End it on your Apple Watch: at the surface, press and hold the Digital Crown to release Water Lock — that ends the dive. While a decompression obligation is still owed, the dive keeps running." = "Это не завершит текущее погружение. Завершите его на Apple Watch: на поверхности нажмите и удерживайте Digital Crown, чтобы снять водную блокировку, — погружение завершится. Пока остаётся декомпрессионная обязанность, погружение продолжается.";
+"Quick Start Dive" = "Быстрый старт погружения";
+"Opens the app. Start the actual dive on your watch." = "Открывает приложение. Погружение начните на часах.";
+"Dive Mode" = "Режим погружения";
+"Start Dive" = "Начать погружение";
+"Scuba Diving" = "Дайвинг с аквалангом";
+"Start your dive on the Apple Watch (Action Button or the app)." = "Начните погружение на Apple Watch (кнопка «Действие» или приложение).";
+
+/* v2.0 전체 감사: 하드코딩 영어 정정 */
+"cloud.error.foreign_owner" = "Владелец данных iCloud не совпадает с выполнившей вход учётной записью Apple. Резервное копирование приостановлено для защиты данных обеих учётных записей.";
+
+/* v2.0 전체 감사: 1일권은 비갱신 상품 — '자동 갱신' 문구와 분리 */
+"subscription.status_daypass_desc" = "Истекает %@ · без автопродления";
+
+/* v2.0 전체 감사: 임포트 실패가 조용히 버려지던 것 — 사용자 피드백 */
+"studio.import_failed_title" = "Не удалось импортировать";
+"studio.import_failed_photos" = "Не удалось сохранить фото: %d. Проверьте свободное место и повторите попытку.";
+"studio.import_failed_video" = "Не удалось сохранить видео. Проверьте свободное место и повторите попытку.";
+"studio.import_failed_video_load" = "Не удалось загрузить видео из медиатеки. Если оно хранится в iCloud, проверьте подключение и повторите попытку.";
+"studio.importing_video" = "Импорт видео…";
+
+/* v2.0 전체 감사: 배치·영상 처리 상태·오류가 하드코딩 영어였다 */
+"batch.summary_fmt" = "Готово: %1$d, не удалось: %2$d";
+"batch.err.load_original" = "Не удалось загрузить оригинал";
+"batch.err.correction" = "Не удалось выполнить коррекцию";
+"batch.err.save" = "Не удалось сохранить";
+"batch.warn.photos_export" = "Сохранено только локально — не удалось экспортировать в Фото";
+"video.err.no_track" = "Видеодорожка не найдена";
+"video.err.reader" = "Не удалось подготовить чтение видео";
+"video.err.writer" = "Не удалось подготовить запись видео";
+"video.err.dimensions" = "Недопустимые размеры видео";
+"video.err.duration" = "Не удалось определить длительность видео";
+"video.err.frame" = "Не удалось обработать кадр видео";
+"video.err.encode" = "Не удалось записать видео";
+"video.err.processing_fmt" = "Ошибка обработки: %@";
+"video.err.cancelled" = "Обработка отменена";
+"video.err.original_missing" = "Исходное видео не найдено";
+"video.err.photos_save_fmt" = "Не удалось сохранить в Фото: %@";
+"video.err.export_cancelled" = "Экспорт отменён";
+"video.err.export_interrupted" = "Экспорт остановлен, потому что DiveCore ушло с экрана. Не закрывайте приложение до окончания экспорта и повторите попытку.";
+"video.err.busy" = "Другое видео ещё экспортируется. Дождитесь завершения и повторите попытку.";
+
+/* 2.2 lane F */
+"me.diver_card_desc" = "Сертификат и история погружений для дайв-центра";
+"diver_card.title" = "Карта дайвера";
+"diver_card.no_name" = "Имя не указано";
+"diver_card.no_cert" = "Сертификат не указан";
+"diver_card.cert_number" = "№ сертификата";
+"diver_card.cert_date" = "Выдан";
+"diver_card.present" = "Показать на весь экран";
+"diver_card.share" = "Поделиться картой дайвера";
+"diver_card.edit_title" = "Изменить карту дайвера";
+"diver_card.field.cert_number" = "Номер сертификата";
+"diver_card.field.cert_date" = "Дата сертификации";
+"diver_card.fields_local_note" = "Имя и сертификат также обновятся в профиле. Номер и дата сертификата хранятся на этом iPhone и не синхронизируются с iCloud.";
+"diver_card.photos_section" = "Фото карты";
+"diver_card.photo_front" = "Лицевая сторона";
+"diver_card.photo_back" = "Оборот";
+"diver_card.photo_add" = "Добавить фото";
+"diver_card.photo_replace" = "Заменить";
+"diver_card.photo_remove" = "Удалить фото";
+"diver_card.photo_remove_short" = "Удалить";
+"diver_card.photo_view" = "Показывает фото на весь экран";
+"diver_card.photo_save_failed_title" = "Не удалось добавить фото";
+"diver_card.photo_save_failed" = "Не удалось загрузить или сохранить фото. Проверьте свободное место на iPhone и повторите попытку.";
+"diver_card.photo_remove_failed_title" = "Не удалось удалить фото";
+"diver_card.photo_remove_failed" = "Фото не удалось удалить, и оно по-прежнему хранится на этом iPhone. Повторите попытку.";
+"diver_card.photos_local_note" = "Фото карты сохраняются на этом iPhone в уменьшенном размере и входят в резервную копию iPhone, поэтому остаются на новом iPhone, восстановленном из этой копии. Через синхронизацию iCloud в DiveCore они не загружаются.";
+"diver_card.history_section" = "История погружений";
+"diver_card.stat.scuba_dives" = "Погружения с аквалангом";
+"diver_card.stat.bottom_time" = "Общее время под водой";
+"diver_card.stat.deepest" = "Самое глубокое погружение";
+"diver_card.stat.last_dive" = "Последнее погружение";
+"diver_card.freedive_section" = "Фридайвинг";
+"diver_card.stat.freedive_sessions" = "Сессии";
+"diver_card.pb.depth" = "Лучшая глубина";
+"diver_card.pb.static" = "Лучшая статика";
+"diver_card.pb.distance" = "Лучшая динамика";
+"diver_card.no_dives" = "Погружений пока нет";
+"diver_card.history_disclaimer" = "История рассчитывается по погружениям, записанным в DiveCore. Эта карта не является официальным документом о сертификации — имейте при себе карту или электронную карту вашей организации.";
+"diver_card.share_include_photos" = "Включить фото";
+"diver_card.share_include_photos_desc" = "Добавляет фото профиля и фото карты в изображение для отправки. По умолчанию выключено.";
+"log.mode_all" = "Все погружения";
+"log.mode_trips" = "Поездки";
+"log.mode_picker" = "Вид журнала";
+"trip.untitled_format" = "Поездка · %@";
+"trip.stat.dives" = "Погружения";
+"trip.stat.bottom_time" = "Время под водой";
+"trip.rename" = "Переименовать поездку";
+"trip.rename_placeholder" = "Название поездки";
+"trip.rename_reset" = "Использовать автоназвание";
+"trip.rename_message" = "Оставьте пустым, чтобы использовать автоматическое название. Названия поездок хранятся на этом iPhone и не синхронизируются с iCloud.";
+"trip.dives_section" = "Погружения";
+"trip.a11y_hint" = "Показывает погружения этой поездки";
+
+/* 2.2 lane A */
+"settings.group_data" = "Данные";
+"export.entry" = "Экспорт и импорт";
+"export.entry_desc" = "Экспорт погружений в CSV, UDDF или JSON · Импорт файлов UDDF";
+"export.title" = "Экспорт и импорт";
+"export.section.format" = "Формат";
+"export.format.csv" = "CSV (таблица)";
+"export.format.csv_desc" = "Одна строка на погружение. Открывается в Excel, Numbers или Google Таблицах.";
+"export.format.uddf" = "UDDF";
+"export.format.uddf_desc" = "Для Subsurface и других журналов погружений. Включает профиль глубины.";
+"export.format.json" = "Полный экспорт (JSON)";
+"export.format.json_desc" = "Все значения каждой записи о погружении, включая профили глубины. Для вашего архива — DiveCore не может импортировать этот файл обратно.";
+"export.section.scope" = "Погружения";
+"export.scope.all" = "Все";
+"export.scope.range" = "Период";
+"export.range.from" = "С";
+"export.range.to" = "По";
+"export.include_imported" = "Включить импортированные погружения";
+"export.action" = "Экспортировать";
+"export.note.csv" = "Значения в метрических единицах (м, °C, бар). Конечное давление и SAC — оценки, если вы не вводили показания манометра; это указано в столбцах pressure_source и sac_source.";
+"export.note.uddf" = "Давление в баллоне включается, только если вы ввели его по манометру. Сессии фридайвинга в бассейне (STA, DYN, DNF) не включаются — для них используйте CSV или полный экспорт.";
+"export.note.json" = "Копия всех значений ваших журналов DiveCore, включая профили и отметки. DiveCore не может импортировать этот файл обратно: на новом iPhone журналы восстанавливаются из резервной копии iCloud, когда вы входите с тем же Apple ID. ИИ-отчёты и фото не включаются.";
+"export.error_title" = "Не удалось экспортировать";
+"export.error_message" = "Не удалось создать файл. Проверьте, есть ли свободное место на iPhone, и повторите попытку.";
+"export.single_title" = "Экспортировать это погружение";
+"export.paywall_entry" = "Экспортировать мои журналы";
+"import.section" = "Импорт";
+"import.action" = "Импортировать файл UDDF";
+"import.action_desc" = "Из Subsurface или другого дайв-компьютера";
+"import.footer" = "Импортированные погружения появляются в журнале с пометкой «Импорт». Они хранятся только на этом iPhone — не синхронизируются с iCloud и не отправляются на часы, — и DiveCore не использует их для ограничения полётов, NDL и ИИ-анализа.";
+"import.delete_all_fmt" = "Удалить все импортированные (%d)";
+"import.delete_all_title" = "Удалить все импортированные погружения?";
+"import.delete_all_message" = "Импортированные погружения будут удалены с этого iPhone. Погружения, записанные DiveCore, не затрагиваются. Это нельзя отменить.";
+"import.result_title" = "Импорт завершён";
+"import.result_nothing_title" = "Нечего импортировать";
+"import.result.incomplete" = "Файл неожиданно оборвался, поэтому погружения после этого места не прочитаны.";
+"import.result.where" = "Они находятся в конце журнала с пометкой «Импорт».";
+"import.error_title" = "Не удалось импортировать файл";
+"import.error.unreadable_file" = "DiveCore не удалось открыть этот файл. Сохраните его в приложении «Файлы» на этом iPhone и повторите попытку.";
+"import.error.too_large" = "Файл слишком большой для импорта. Экспортируйте меньше погружений за раз и повторите попытку.";
+"import.error.not_xml" = "Не удалось прочитать файл. Возможно, он повреждён или это не журнал погружений UDDF.";
+"import.error.not_uddf" = "Это не журнал погружений UDDF. Экспортируйте погружения из Subsurface в формате UDDF и импортируйте этот файл.";
+"import.error.no_dives" = "В этом файле UDDF нет погружений.";
+"imported.badge" = "Импортировано";
+"imported.section_title" = "Импортированные погружения";
+"imported.detail_title" = "Импортированное погружение";
+"imported.notice" = "Импортировано для вашего архива. DiveCore не использует это погружение для ограничения полётов, NDL и ИИ-анализа. Оно хранится только на этом iPhone и не синхронизируется с iCloud и не отправляется на часы.";
+"imported.delete_title" = "Удалить это импортированное погружение?";
+"imported.delete_message" = "Оно будет удалено с этого iPhone. Исходный файл не изменится.";
+"imported.source_title" = "Источник";
+"imported.source_file_fmt" = "%1$@ · импорт %2$@";
+"export.note.uddf_single" = "Давление в баллоне включается, только если вы ввели его по манометру.";
+"export.uddf_skipped_title" = "Некоторые сессии не включены";
+"export.uddf_skipped_hint" = "В UDDF нельзя сохранить сессии статики и динамики, а также сессии без профиля глубины. CSV и полный экспорт включают все сессии.";
+"import.error.not_ready" = "Журнал погружений ещё загружается. Подождите немного и повторите попытку.";
+
+/* 2.2 lane D */
+/* 다이빙 디스플레이 — 테크니컬 히어로 하단 바 3칸 선택 */
+"display.bar.section" = "Нижняя строка";
+"display.bar.desc" = "Выберите, что показывают три поля под сеткой на техническом экране.";
+"display.bar.fixed_note" = "Глубину, NDL, TTS, STOP AT, скорость всплытия и тревоги нельзя скрыть или переместить.";
+"display.bar.slot_left" = "Слева";
+"display.bar.slot_center" = "В центре";
+"display.bar.slot_right" = "Справа";
+"display.bar.option.gas_mix" = "Газовая смесь";
+"display.bar.option.none" = "Нет";
+"display.bar.time_note" = "Время погружения всегда остаётся в строке, чтобы время на дне было видно во время погружения. Чтобы переместить его, выберите «Время погружения» в другом поле.";
+"display.bar.applies_after_dive" = "Изменения, отправленные во время погружения, вступят в силу после его окончания.";
+
+/* 2.2 lane C */
+// 프리다이빙 정보 알림 설정(FreediveAlertSettingsView)과 로그 상세의 잠수 분석(FreediveAnalysisCard).
+"freedive.alerts.header" = "Сигналы фридайвинга";
+"freedive.alerts.depth" = "Сигналы глубины";
+"freedive.alerts.time" = "Сигналы времени погружения";
+"freedive.alerts.rest" = "Сигнал времени отдыха";
+"freedive.alerts.interval" = "Каждые";
+"freedive.alerts.rest_at" = "Сигнал через";
+"freedive.alerts.depth_note" = "Вибрирует один раз на каждой новой отметке при спуске. На целевой глубине звучит только сигнал цели.";
+"freedive.alerts.rest_note" = "Таймер, который вы задаёте сами. Если включено предупреждение о коротком отдыхе, сигнал ждёт ещё и окончания рекомендуемого отдыха.";
+"freedive.alerts.note" = "Только для информации: часы вибрируют и ненадолго показывают баннер, нажимать ничего не нужно. Эти сигналы не могут обнаружить потерю сознания — всегда ныряйте с напарником. Изменения действуют со следующей сессии.";
+"freedive.analysis.title" = "Анализ погружений";
+"freedive.analysis.col_turn" = "Разворот";
+"freedive.analysis.col_descent" = "Спуск";
+"freedive.analysis.col_ascent" = "Подъём";
+"freedive.analysis.col_bottom" = "Дно";
+"freedive.analysis.col_pace" = "Темп";
+"freedive.analysis.deepest" = "Самый глубокий разворот";
+"freedive.analysis.avg_turn" = "Ср. глубина разворота";
+"freedive.analysis.avg_time" = "Ср. время погружения";
+"freedive.analysis.avg_descent" = "Ср. скорость спуска";
+"freedive.analysis.avg_ascent" = "Ср. скорость подъёма";
+"freedive.analysis.avg_bottom" = "Ср. время на дне";
+"freedive.analysis.avg_hold" = "Ср. задержка";
+"freedive.analysis.avg_distance" = "Ср. дистанция";
+"freedive.analysis.best_pace" = "Лучший темп";
+"freedive.analysis.avg_pace" = "Ср. темп";
+"freedive.analysis.note_depth" = "Разворот — самая глубокая точка. Дно — участок в пределах 10% от самой глубокой точки. Скорость спуска считается от первого замера до дна, скорость подъёма — от дна до поверхности.";
+"freedive.analysis.note_pace_fmt" = "Темп — время на %@, по числу отрезков × длине бассейна. Средний темп учитывает каждое погружение пропорционально его дистанции.";
+"freedive.analysis.note_resampled" = "≈ отмечает погружения, где часть посекундных замеров пропала, пока экран был затемнён; их время равномерно распределено по измеренной длительности.";
+"freedive.analysis.note_incomplete" = "Средние значения не учитывают погружения с отметкой ⚠︎ (прерванные).";
+"freedive.analysis.note_incomplete_pace" = "Средние значения и лучший темп не учитывают погружения с отметкой ⚠︎ (прерванные).";
+
+/* 2.2 lane B */
+"log.o2.cns_end" = "CNS O₂ в конце погружения";
+"log.o2.otu" = "OTU (это погружение)";
+"log.o2.calculated_tag" = "Расчёт";
+"log.o2.calculated_note" = "Рассчитано по записанному профилю глубины и кислородной смеси в баллоне (воздух, если смесь не записана). Остаточный CNS от предыдущих погружений не учтён.";
+"log.o2.recorded_note" = "Включает остаточный CNS от предыдущих погружений. Расчёт по пределам кислородной нагрузки NOAA.";
+
+/* 2.2 lane timezone — log detail time-zone line (which clock the dive time is shown in). %@ = zone label like "GMT+8" */
+"log.time_zone.dive_local_fmt" = "Местное время на месте погружения (%@)";
+"log.time_zone.estimated_fmt" = "Часовой пояс %@ (оценка)";
+"log.time_zone.unknown" = "Часовой пояс неизвестен · показано время этого iPhone";
+/* 2.2 lane timezone review — imported dive with no zone in the file: the file's own clock time is shown unchanged */
+"log.time_zone.unknown_as_imported" = "Часовой пояс неизвестен · время показано как при импорте";
+
+/* 2.2 lane io */
+/* 가져온 다이브 CloudKit 동기화(ImportedDiveCloudSync.fieldsDeployed)가 켜진 뒤에만 쓰는 문구. 게이트가 꺼져 있는 동안은 기존 import.footer·imported.notice·import.delete_all_message·imported.delete_message가 사실이다(ImportedDiveSyncCopy). */
+"import.footer_synced" = "Импортированные погружения появляются в журнале с пометкой «Импорт» и учитываются в статистике журнала. Если резервное копирование в iCloud включено, они сохраняются в iCloud вместе с остальными погружениями; на часы они не отправляются. DiveCore не использует их для ограничения полётов, NDL, декомпрессии, кислородной нагрузки (CNS) и ИИ-анализа.";
+"imported.notice_synced" = "Импортировано для вашего архива. DiveCore не использует это погружение для ограничения полётов, NDL, декомпрессии, кислородной нагрузки (CNS) и ИИ-анализа. Если резервное копирование в iCloud включено, оно сохраняется вместе с остальными погружениями; на часы оно не отправляется.";
+"import.delete_all_message_synced" = "Импортированные погружения будут удалены с этого iPhone и из резервной копии iCloud. Погружения, записанные DiveCore, не затрагиваются. Это нельзя отменить.";
+"imported.delete_message_synced" = "Оно будет удалено с этого iPhone и из резервной копии iCloud. Исходный файл не изменится.";
+
+/* 2.2 wave1 tripscard (owner decisions 2026-09-27 §2·§10·§11) — BEGIN */
+"trip.suggestions_section" = "Предлагаемые поездки";
+"trip.suggestion.question" = "Объединить эти погружения в одну поездку?";
+"trip.suggestion.extend_format" = "Добавить эти погружения в «%@»?";
+"trip.suggestion.accept" = "Объединить";
+"trip.suggestion.accept_extend" = "Добавить";
+"trip.suggestion.dismiss" = "Скрыть";
+"trip.suggestion.note" = "Предложения строятся из погружений, близких по времени (около 2 дней) и месту (около 100 км). Поездка сохраняется, только когда вы её принимаете, а скрытые предложения больше не показываются.";
+"trip.suggestion.a11y_hint" = "Показывает предложенные погружения";
+"trip.suggestion.preview_title" = "Предлагаемая поездка";
+"trip.new" = "Новая поездка";
+"trip.add_dives" = "Добавить погружения";
+"trip.picker.select_dives" = "Выберите погружения";
+"trip.picker.move_note" = "Если выбрать погружение из другой поездки, оно будет перенесено в эту поездку.";
+"trip.picker.in_trip_format" = "В поездке «%@»";
+"trip.picker.none_available" = "Нет погружений для добавления";
+"trip.remove_dive" = "Убрать из поездки";
+"trip.split_here" = "Начать здесь новую поездку";
+"trip.merge_previous" = "Объединить с предыдущей поездкой";
+"trip.merge_next" = "Объединить со следующей поездкой";
+"trip.ungroup" = "Расформировать поездку";
+"trip.ungroup_confirm_title" = "Расформировать эту поездку?";
+"trip.ungroup_confirm_message" = "Ваши погружения останутся в журнале погружений. Они больше не будут предлагаться как поездка.";
+"trip.empty_title" = "Пока нет поездок";
+"trip.empty_message" = "DiveCore предлагает поездки из погружений, близких по времени и месту. Вы также можете создать поездку сами.";
+"trip.more_actions" = "Действия с поездкой";
+"trip.gone" = "Этой поездки больше нет";
+"diver_card.share_include_cert_number" = "Включить № сертификата";
+"diver_card.share_include_cert_number_desc" = "Добавляет номер сертификата в изображение для отправки. По умолчанию выключено; последний выбор запоминается.";
+"diver_card.photos_cloud_note" = "Фото карты сохраняются в уменьшенном размере и входят в резервную копию iPhone, поэтому остаются и на новом iPhone. Если резервное копирование в iCloud включено, они также хранятся в вашей частной базе данных iCloud.";
+"trip.suggestion.question_one" = "Сохранить это погружение как поездку?";
+"trip.suggestion.extend_one_format" = "Добавить это погружение в «%@»?";
+"diver_card.share_photos_show_cert_number" = "На фото карты может быть виден номер сертификата.";
+/* 2.2 wave1 tripscard — END */
+
+/* v2.2 cns 레인 (오너 결정 2026-09-27 §3) — CNS/OTU */
+"alarm.cns_caution_alert" = "Раннее предупреждение CNS при 80%: вибрация и звук";
+"alarm.cns_caution_alert_note" = "80% — осторожный порог раннего предупреждения DiveCore, а не предел токсичности. Если выключить, отключатся только вибрация и звук — часы по-прежнему покажут предупреждение. Предупреждение CNS 100% отключить нельзя: оно остаётся на экране до конца погружения и всегда сопровождается вибрацией.";
+"log.o2.model_range_exceeded" = "В этом погружении PPO₂ превысило 1,6 бар — за пределами диапазона модели CNS. CNS за это время считался по скорости для 1,6 бар, поэтому реальное значение может быть выше.";
+
+/* 2.2 wave1 watchui (오너 결정 2026-09-27 §2 — 하단 바 HDG) */
+"display.bar.option.heading" = "Курс (HDG)";
+"display.bar.heading_note" = "HDG показывает курс по компасу. Если курсу нельзя доверять – например, выключен доступ к геопозиции или компас нужно откалибровать, – отображается --.";
+
+/* 2.2 wave2 entitlement (오너 결정 §13): 구매 이력 없는 기본 보관함 배너 */
+"entitlement.archive_banner" = "Без подписки — журналы и экспорт данных остаются доступными";
+"entitlement.archive_banner_cta" = "Оформить Pro";
+
+/* ==== 2.2 deviceaudit §15·§17 — begin ==== */
+"dive_mode.scuba_unavailable_watch" = "Ваши Apple Watch не измеряют глубину погружения с аквалангом, поэтому подводный компьютер для акваланга на них недоступен. Для него нужны Apple Watch Ultra.";
+"log.no_fly.other_dive" = "Текущее минимальное ожидание связано с другим погружением.";
+"settings.safety_emergency_number_invalid" = "Введите от 2 до 20 цифр. До тех пор сохраняется прежний номер.";
+"settings.profile_partly_saved" = "Некоторые изменения не сохранены";
+"settings.profile_not_saved" = "Не сохранено";
+/* ==== 2.2 deviceaudit §15·§17 — end ==== */
+
+/* 2.2 통합 w2 (기본 보관함 실행 안내) — 프로모 종료 정보 알림 */
+"entitlement.promo_ended.title" = "Бесплатный период закончился";
+"entitlement.promo_ended.message" = "Журналы, подробности погружений, экспорт данных и резервная копия iCloud остаются доступными без подписки. Для новых отчётов ИИ, новых проектов Studio и новых погружений на Apple Watch нужен DiveCore Pro.";
+
+/* datum 프로필 레인 (오너 결정 2026-09-27 §1.8 — 수온 띠) — BEGIN */
+"datum.profile.temp_none" = "В этом профиле нет замеров температуры воды.";
+"datum.profile.temp_range_a11y" = "от %1$@ до %2$@";
+"datum.profile.at_time_a11y" = "%@ от начала погружения";
+"datum.profile.elapsed_axis" = "Прошедшее время";
+"datum.profile.temp_gap_a11y" = "в этот момент не записана";
+/* datum 프로필 레인 — END */
+
+/* 2.3 Datum (datum-watch 레인, 오너 결정 2026-09-27 §1.6) — 워치 클래식 재도안: 칸 값만 고른다(DatumClassicGate → UIRenewal.datumClassic 뒤, 2.2 Release ON). 그 플래그를 끄면 2.2(154)의 테마·색 선택이 돌아온다(오너 추가 결정 5). */
+"display.layout_classic_desc_datum" = "Крупная глубина · сетка тонких линий";
+"display.section.classic_fields" = "Нижние поля";
+"display.classic_fields_desc" = "Выберите 3 значения в нижней строке первой страницы. Их цвета фиксированы и отражают только состояние погружения.";

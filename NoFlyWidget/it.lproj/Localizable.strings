@@ -1,0 +1,35 @@
+/* No-Fly Live Activity / Dynamic Island labels — v1.1.4 (2026-06) */
+"TIME REMAINING" = "TEMPO RIMANENTE";
+"NO FLY" = "NON VOLARE";
+"ACTIVE" = "ATTIVO";
+"FINAL HOUR" = "ULTIMA ORA";
+"MAX DEPTH" = "PROF. MAX";
+"DURATION" = "DURATA";
+"min" = "min";
+
+/* 2.2 lane E */
+"widget.min_wait.title" = "ATTESA MIN.";
+"widget.min_wait.ends_fmt" = "Termina alle %@";
+"widget.min_wait.ended" = "Attesa terminata";
+"widget.min_wait.ended_at_fmt" = "Finita alle %@";
+"widget.min_wait.none" = "Nessuna registrata";
+"widget.min_wait.gallery_name" = "Attesa minima prima del volo";
+"widget.min_wait.gallery_desc" = "Tempo che manca alla fine dell'attesa minima prima del volo per le tue immersioni registrate. Attendere di più è più conservativo.";
+"widget.inline.min_wait" = "Attesa min.";
+"widget.inline.min_wait_ended" = "Attesa min. terminata";
+"widget.inline.min_wait_none" = "Attesa non registrata";
+"widget.si.title" = "INT. SUPERFICIE";
+"widget.si.none" = "Nessuna immersione";
+"widget.si.over_48h" = "Oltre 48 h";
+"widget.si.gallery_name" = "Intervallo di superficie";
+"widget.si.gallery_desc" = "Tempo trascorso dalla tua ultima immersione con ARA, con un riepilogo di quell'immersione.";
+"widget.inline.si" = "Superficie";
+"widget.last_dive" = "Ultima immersione";
+"widget.compact.hours_fmt" = "%d h";
+"widget.compact.under_hour" = "<1 h";
+"widget.compact.over_48h" = ">48 h";
+"widget.duration_min_fmt" = "%d min";
+"MIN. WAIT ENDS IN" = "ATTESA MIN. FINISCE TRA";
+"MIN. WAIT ENDED" = "ATTESA MIN. TERMINATA";
+"MIN. ENDED" = "MIN. FINITO";
+"MIN. WAIT ENDS" = "FINE ATTESA";

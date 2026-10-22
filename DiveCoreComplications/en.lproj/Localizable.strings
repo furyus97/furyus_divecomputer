@@ -1,0 +1,27 @@
+/* DiveCore watch complications — minimum wait / surface interval / launcher */
+
+/* 2.2 lane E */
+"widget.min_wait.title" = "MIN. WAIT";
+"widget.min_wait.ends_fmt" = "Ends %@";
+"widget.min_wait.ended" = "Minimum wait ended";
+"widget.min_wait.ended_at_fmt" = "Ended at %@";
+"widget.min_wait.none" = "No wait recorded";
+"widget.min_wait.gallery_name" = "No-Fly Minimum Wait";
+"widget.min_wait.gallery_desc" = "Time left until the no-fly minimum wait from your logged dives ends. Waiting longer is more conservative.";
+"widget.inline.min_wait" = "Min. wait";
+"widget.inline.min_wait_ended" = "Min. wait ended";
+"widget.inline.min_wait_none" = "No min. wait recorded";
+"widget.si.title" = "SURFACE INTERVAL";
+"widget.si.none" = "No dive logged";
+"widget.si.over_48h" = "Over 48 h";
+"widget.si.gallery_name" = "Surface Interval";
+"widget.si.gallery_desc" = "Time since your last scuba dive, with a summary of that dive.";
+"widget.inline.si" = "Surface int.";
+"widget.last_dive" = "Last dive";
+"widget.compact.hours_fmt" = "%dh";
+"widget.compact.under_hour" = "<1h";
+"widget.compact.over_48h" = ">48h";
+"widget.duration_min_fmt" = "%d min";
+"widget.launcher.gallery_name" = "Open DiveCore";
+"widget.launcher.gallery_desc" = "Opens DiveCore from your watch face — handy before a dive.";
+"widget.launcher.subtitle" = "Dive computer";

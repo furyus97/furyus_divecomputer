@@ -1,0 +1,6 @@
+/* Watch 권한 사용 설명 — 한국어 (v5 r 2026-05-29) */
+"NSHealthShareUsageDescription" = "다이빙 중 심박수와 수심 데이터를 기록하기 위해 건강 데이터 접근이 필요합니다.";
+"NSHealthUpdateUsageDescription" = "다이빙 운동 데이터를 건강 앱에 저장하기 위해 필요합니다.";
+"NSLocationWhenInUseUsageDescription" = "다이빙 입수/출수 위치를 다이빙 로그에 기록하고 나침반(방위)을 표시하기 위해 위치 및 센서 접근 권한이 필요합니다.";
+"NSMotionUsageDescription" = "수중 경로 추정(추정 다이빙 경로)을 위해 가속도계와 자이로스코프 접근이 필요합니다.";
+"CMWaterSubmersionUsageDescription" = "자동 잠수 감지 및 수심·수온 데이터를 위해 수중 센서 접근이 필요합니다.";

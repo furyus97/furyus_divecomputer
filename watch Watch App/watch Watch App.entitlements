@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>com.apple.developer.healthkit</key>
+	<true/>
+	<!--
+		com.apple.developer.submerged-shallow-depth-and-pressure
+		필수: CMWaterSubmersionManager를 통한 실시간 수심/수압 측정에 필요.
+		Apple Watch Ultra의 깊이 게이지 센서 접근을 위해 반드시 포함해야 함.
+		이 entitlement 없이는 WaterSubmersionManager가 수심 데이터를 제공하지 않음.
+	-->
+	<key>com.apple.developer.submerged-shallow-depth-and-pressure</key>
+	<true/>
+	<!--
+		v2.2 lane E: 비행금지 최소 대기·수면 휴식 위젯/컴플리케이션이 앱과 스냅샷을 공유하는 App Group.
+		아이폰 앱·NoFlyWidget, 워치 앱·DiveCoreComplications가 같은 그룹을 쓴다(기기별 컨테이너는 따로다).
+	-->
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<string>group.furyus.dev.DiveComputer1</string>
+	</array>
+</dict>
+</plist>

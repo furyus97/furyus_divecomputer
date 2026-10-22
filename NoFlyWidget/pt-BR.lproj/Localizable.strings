@@ -1,0 +1,35 @@
+/* No-Fly Live Activity / Dynamic Island labels — v1.1.4 (2026-06) */
+"TIME REMAINING" = "TEMPO RESTANTE";
+"NO FLY" = "NÃO VOAR";
+"ACTIVE" = "ATIVO";
+"FINAL HOUR" = "ÚLTIMA HORA";
+"MAX DEPTH" = "PROF. MÁX";
+"DURATION" = "DURAÇÃO";
+"min" = "min";
+
+/* 2.2 lane E */
+"widget.min_wait.title" = "ESPERA MÍN.";
+"widget.min_wait.ends_fmt" = "Termina às %@";
+"widget.min_wait.ended" = "Espera encerrada";
+"widget.min_wait.ended_at_fmt" = "Encerrada às %@";
+"widget.min_wait.none" = "Nenhuma registrada";
+"widget.min_wait.gallery_name" = "Espera mínima para voar";
+"widget.min_wait.gallery_desc" = "Tempo restante até o fim da espera mínima para voar dos seus mergulhos registrados. Esperar mais é mais conservador.";
+"widget.inline.min_wait" = "Espera mín.";
+"widget.inline.min_wait_ended" = "Espera mín. encerrada";
+"widget.inline.min_wait_none" = "Sem espera registrada";
+"widget.si.title" = "INT. SUPERFÍCIE";
+"widget.si.none" = "Nenhum mergulho";
+"widget.si.over_48h" = "Mais de 48 h";
+"widget.si.gallery_name" = "Intervalo de superfície";
+"widget.si.gallery_desc" = "Tempo desde o seu último mergulho autônomo, com um resumo desse mergulho.";
+"widget.inline.si" = "Superfície";
+"widget.last_dive" = "Último mergulho";
+"widget.compact.hours_fmt" = "%d h";
+"widget.compact.under_hour" = "<1 h";
+"widget.compact.over_48h" = ">48 h";
+"widget.duration_min_fmt" = "%d min";
+"MIN. WAIT ENDS IN" = "ESPERA MÍN. TERMINA EM";
+"MIN. WAIT ENDED" = "ESPERA MÍN. ENCERRADA";
+"MIN. ENDED" = "MÍN. FIM";
+"MIN. WAIT ENDS" = "FIM DA ESPERA";

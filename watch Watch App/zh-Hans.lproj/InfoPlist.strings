@@ -1,0 +1,6 @@
+/* Watch permission usage descriptions — English override (v5 r 2026-05-29) */
+"NSHealthShareUsageDescription" = "需要访问健康数据以在潜水过程中记录心率和深度。";
+"NSHealthUpdateUsageDescription" = "需要此权限以将您的潜水锻炼数据保存到健康 App。";
+"NSLocationWhenInUseUsageDescription" = "需要位置和传感器访问权限以记录您的入水/出水位置并显示罗盘航向。";
+"NSMotionUsageDescription" = "需要访问加速度计和陀螺仪以估算您的水下路线。";
+"CMWaterSubmersionUsageDescription" = "需要访问水下传感器以实现自动入水检测以及深度/温度数据。";

@@ -1,0 +1,1795 @@
+/* App */
+"app.name" = "DiveCore";
+"app.subtitle" = "智能潜水电脑";
+"app.tagline" = "更聪明地潜水。";
+
+/* v3.8 Paywall — Subscription Gate */
+"paywall.title" = "DiveCore Pro";
+"paywall.subtitle" = "完整使用专业\n潜水电脑。";
+"paywall.features_title" = "包含内容";
+"paywall.feature.depth.title" = "实时深度追踪";
+"paywall.feature.depth.desc" = "基于 Apple 深度传感器的 %@ 显示精度（最深 %@）";
+"paywall.feature.deco.title" = "Bühlmann ZHL-16C 减压";
+"paywall.feature.deco.desc" = "实时 16 隔室组织模拟";
+"paywall.feature.ai.title" = "AI 潜水分析";
+"paywall.feature.ai.desc" = "潜水评分 · 压力区段 · SAC 曲线";
+"paywall.feature.cloud.title" = "iCloud 备份 — 所有人免费";
+"paywall.feature.cloud.desc" = "无论是否订阅 Pro 均包含：潜水日志会同步到您的 iCloud。";
+"paywall.feature.studio.title" = "DiveCore Studio";
+"paywall.feature.studio.desc" = "为水下照片和视频提供 AI 色彩校正";
+
+"paywall.free_trial_badge" = "7 天免费试用";
+"paywall.per_year" = "/ 年";
+"paywall.per_month" = "/ 月";
+"paywall.per_day" = "/ 天";
+"paywall.tier.annual" = "年度";
+"paywall.tier.monthly" = "月度";
+"paywall.tier.daily" = "日票";
+"paywall.best_value" = "最超值";
+"paywall.buy_pass_button" = "获取日票";
+"paywall.tier.annual_sub_trial" = "7 天免费试用，之后自动续订";
+"paywall.tier.annual_sub" = "按年自动续订";
+"paywall.tier.monthly_sub" = "按月自动续订";
+"paywall.tier.daily_sub" = "24 小时使用 · 不续订";
+"paywall.monthly_explainer" = "按月计费。可随时取消。";
+"paywall.daily_explainer" = "一次性 24 小时通行证。不会自动续订。";
+"paywall.trial_explainer" = "7 天免费，之后按年续订。可随时取消。";
+"paywall.non_trial_explainer" = "按年计费。可随时取消。";
+"paywall.start_trial_button" = "开始 7 天免费试用";
+"paywall.subscribe_button" = "立即订阅";
+"paywall.restore_button" = "恢复购买";
+"paywall.restore_failed" = "恢复失败";
+"paywall.restore_failed_generic" = "未找到有效订阅。请确认您已登录 App Store。";
+"paywall.purchase_failed" = "订阅失败";
+"paywall.products_unavailable" = "订阅商品暂时不可用。请检查您的网络连接后重试。";
+"paywall.verification_failed" = "无法验证此次购买。请轻点“恢复购买”，或稍后重试。";
+"paywall.purchase_pending" = "您的购买正在等待批准。完成后会通知您。";
+
+/* Paywall exit confirmation (v4.0.7 — Apple Guideline 5.6) */
+"paywall.exit_title" = "退出 DiveCore 登录？";
+"paywall.exit_message" = "您可随时重新登录以继续使用您的订阅。";
+"paywall.exit_confirm" = "退出登录";
+"paywall.exit_cancel" = "保持登录";
+
+/* v1.2 (2026-06 실사용 잔여): 만료 read-only 티어 — 만료 배너 (기록 열람은 계속 가능) */
+"paywall.expired_banner" = "Pro 已过期 — 您仍可查看日志";
+"paywall.expired_banner_cta" = "续订";
+
+/* Profile photo dialog (v4.0.7 — was hardcoded Korean) */
+"profile.photo_dialog_title" = "头像照片";
+"profile.photo_choose_library" = "从图库选择";
+"profile.photo_delete" = "移除照片";
+
+/* Sign-in error (v4.0.7) */
+"signin.error_title" = "登录失败";
+"signin.error_generic" = "无法使用 Apple 登录。请检查您的网络连接后重试。";
+
+/* Unsaved logs retry (v4.0.7) */
+"logbook.unsaved.retry_now" = "立即重试";
+
+/* Cloud sync background (v4.0.7) */
+"restore.continuing_in_background" = "正在后台继续";
+"paywall.try_again" = "重试";
+"paywall.cancel" = "取消";
+"paywall.loading_products" = "正在加载订阅详情…";
+"paywall.terms_link" = "条款";
+"paywall.privacy_link" = "隐私";
+"paywall.terms_of_use_link" = "使用条款";
+"paywall.subscription_terms" = "年度和月度计划会自动续订，除非在当前周期结束前至少 24 小时取消。1 天通行证为一次性购买，不会自动续订。可在您的 Apple ID 账户设置中管理。";
+"paywall.terms_title" = "订阅条款";
+"paywall.terms_body" = "DiveCore Pro 订阅条款\n\n• 年度计划：为新订阅者提供 7 天免费试用。除非在试用结束前至少 24 小时取消，否则将按所示年度价格收费（可能适用当地货币）并按年自动续订。\n• 月度计划：按所示价格按月自动续订（无免费试用）。\n• 1 天通行证：一次性 24 小时通行证。不会自动续订，自购买之时起授予 24 小时使用权限。\n• 自动续订计划会续订，除非在当前周期结束前至少 24 小时取消；计费由您的 Apple ID（iTunes）账户处理。\n• 可在您的 Apple ID 账户设置中管理或取消自动续订。\n• 如包含免费试用，购买订阅时任何未使用部分将作废。\n\n适用 Apple 的标准订阅条款。";
+
+"common.ok" = "好";
+"common.notice" = "提示";
+"common.done" = "完成";
+"common.edit" = "编辑";
+"common.error" = "错误";
+
+/* Tab Bar */
+"tab.home" = "主页";
+"tab.logbook" = "日志";
+"tab.plan" = "计划";
+"tab.planner" = "计划器";
+"tab.tank" = "气瓶";
+"tab.settings" = "设置";
+"tab.watch" = "手表";
+"tab.ai" = "AI";
+"tab.profile" = "个人资料";
+
+/* Home */
+"home.total_dive_time" = "总潜水时间";
+"home.total_dives" = "总潜水次数";
+"home.activity_map" = "活动地图";
+"home.cumulative_depth" = "累计深度";
+"home.view_all_data" = "查看全部";
+"home.subtitle" = "DiveCore";
+"home.watch_connected" = "手表已连接";
+"home.watch_disconnected" = "手表已断开";
+"home.recent_dives" = "近期潜水";
+"home.no_dives" = "暂无潜水";
+"home.start_diving" = "用您的 Apple Watch 开始潜水";
+"home.empty_title" = "暂无潜水记录";
+"home.empty_subtitle" = "记录您的第一次潜水即可查看\n评分、趋势和分析。";
+"home.empty_plan_title" = "规划一次潜水";
+"home.empty_plan_desc" = "计算 NDL、MOD 和气体规划";
+"home.empty_watch_title" = "连接 Apple Watch";
+"home.empty_watch_desc" = "同步设置并开始潜水";
+"home.dive_locations" = "潜水地点";
+"home.quick_actions" = "快捷操作";
+"home.add_mock_dive" = "添加测试潜水";
+"home.sync_watch" = "同步手表";
+"home.max_depth" = "最大深度";
+"home.pending" = "待处理";
+"home.dive_sites" = "潜点";
+"home.dive_statistics" = "潜水统计";
+"home.total_dives_label" = "总潜水次数";
+"home.total_time_label" = "总时间";
+"home.max_depth_label" = "最大深度";
+"home.avg_depth_label" = "平均深度";
+"home.avg_temp_label" = "平均温度";
+"home.avg_sac_label" = "平均 SAC";
+"home.today_summary" = "今日摘要";
+"home.last_dive" = "上次潜水";
+"home.plan_dive" = "规划一次潜水";
+"home.view_reports" = "查看报告";
+"home.days_ago" = "%d 天前";
+
+/* Profile */
+"profile.header" = "我的资料";
+"profile.subtitle" = "潜水员设置与信息";
+
+/* Settings */
+"settings.title" = "设置";
+"settings.dive_settings" = "潜水设置";
+"settings.conservatism" = "保守度";
+"settings.gas" = "气体";
+"settings.alarms" = "警报";
+"settings.watch" = "Apple Watch";
+"settings.general" = "通用";
+"settings.subtitle" = "自定义您的潜水电脑";
+"settings.group_subscription" = "订阅";
+"settings.subscription" = "DiveCore Pro";
+"settings.subscription_loading" = "正在检查状态…";
+"settings.subscription_active_subtitle" = "有效 · 管理订阅";
+"settings.subscription_expired_subtitle" = "已过期 · 立即续订";
+"settings.subscription_none_subtitle" = "开始 7 天免费试用";
+
+"settings.group_diving" = "潜水";
+"settings.dive_settings_desc" = "模式、气体混合、气瓶";
+"settings.conservatism_desc" = "GF、ppO2 限值";
+"settings.alarms_desc" = "深度、时间、温度";
+"settings.group_device" = "设备";
+"settings.watch_desc" = "显示、同步选项";
+"settings.group_general" = "通用";
+"settings.general_desc" = "单位、健康、默认值";
+"settings.safety_title" = "安全提示";
+"settings.safety_desc" = "本 App 仅为备用设备。请始终使用经认证的潜水电脑作为主设备。";
+
+/* Dive Mode */
+"dive_mode.auto_start" = "自动开始";
+"dive_mode.scuba" = "水肺潜水";
+"dive_mode.freedive" = "自由潜水";
+"freedive.discipline.title" = "自由潜水项目";
+"dive_mode.freedive_note" = "在自由潜水模式下，减压、NDL 和气体警报均被禁用。切勿独自潜水 — 浅水昏迷可能在上升时突发。";
+"freedive.discipline.depth" = "深度";
+"freedive.discipline.static" = "静态闭气 (STA)";
+"freedive.discipline.dynamic" = "动态平潜 (DYN)";
+
+// Freedive session detail (DiveLogDetailView)
+"freedive.session.title" = "自由潜水训练";
+"freedive.session.empty" = "未记录任何潜水。";
+"freedive.stat.dives" = "潜次";
+"freedive.incomplete.note" = "因传感器丢失/强制结束 — 记录不完整";
+"freedive.stat.longest_static" = "最长闭气";
+"freedive.stat.longest_dive" = "最长潜水";
+"freedive.stat.longest_distance" = "最长距离";
+"freedive.col.depth" = "深度";
+"freedive.col.distance" = "距离";
+"freedive.col.hold" = "闭气";
+"freedive.col.time" = "时间";
+"freedive.col.rest" = "休息";
+"freedive.profile.title" = "深度曲线";
+"freedive.col.target" = "目标";
+"freedive.stat.target_dist" = "目标距离";
+"freedive.subdive.target" = "目标 %d 米";
+
+// Freedive targets & alarms (SettingsView)
+"freedive.set.header" = "自由潜水目标与警报";
+"freedive.set.target_depth" = "目标深度";
+"freedive.set.max_time" = "最长潜水时间";
+"freedive.set.si_min" = "最短水面间隔";
+"freedive.set.si_multiplier" = "休息倍数";
+"freedive.set.si_multiplier_note" = "建议休息 = 上次下潜时间 × 此值";
+"freedive.set.sta_target" = "目标闭气时间";
+"freedive.set.dyn_target" = "目标距离";
+"freedive.set.alarm_target" = "达到目标提醒";
+"freedive.set.alarm_blackout" = "上升注意提醒";
+"freedive.set.alarm_si" = "水面间隔过短警告";
+"freedive.set.dyn_note" = "距离不会自动测量 — 潜水后在手表上输入趟数，按泳池长度×趟数记录。";
+"stats.scuba_max_depth" = "水肺最大深度";
+"stats.scuba_avg_depth" = "水肺平均深度";
+
+/* Conservative */
+"conservative.algorithm_factor" = "算法系数";
+"conservative.ppo2_dive" = "ppO2 潜水";
+"conservative.ppo2_deco" = "ppO2 减压";
+"conservative.aggressive" = "激进";
+"conservative.moderate" = "适中";
+"conservative.safe" = "保守";
+"conservative.conservative" = "保守";
+"conservative.standard" = "标准";
+"conservative.conservative_desc" = "最保守的设置。推荐初学者和谨慎的潜水员使用。";
+"conservative.standard_desc" = "适合典型休闲潜水的均衡保守度。";
+"conservative.aggressive_desc" = "保守度最低的设置。仅限有经验的潜水员使用。";
+
+/* PPO₂ Info */
+"ppo2.working_info" = "ppO2 潜水是氧分压的工作上限。当呼吸气体的氧分压达到此值时，手表会发出警告——在任何深度、潜水的每个阶段都适用。高氧混合气显示的最大作业深度（MOD）也由此值决定。它不会改变免减压极限（NDL）或减压。值越高，MOD 越深，但氧中毒风险越大。";
+"ppo2.deco_info" = "ppO2 减压是氧分压的临界上限。当呼吸气体的氧分压达到此值时，手表会发出提示中枢神经系统氧中毒风险的危急（红色）警报——不仅在减压停留期间，而是在任何深度、潜水的每个阶段都适用。它不会改变减压计划或免减压极限（NDL）。更早的警告使用 ppO2 潜水的值；如果两者设为相同的值，就不会有单独的提前警告。";
+
+/* Water Type */
+"water_type.title" = "水体类型";
+"water_type.saltwater" = "海水";
+"water_type.freshwater" = "泳池 / 淡水";
+"water_type.description" = "海水密度比淡水高 2.5%，同样的压力对应的深度不同。请选择与潜水水域相符的水体类型。";
+
+/* Sections */
+"settings.basic" = "基本设置";
+"settings.advanced" = "高级设置";
+"settings.gf_explainer" = "梯度因子 (GF)：减压保守度。越低 = 越保守，越高 = 越激进。";
+
+/* Alarm */
+"alarm.target_dive_time" = "目标潜水时间";
+"alarm.target_depth" = "目标深度";
+"alarm.deco_time_remaining" = "免减压时间警告";
+"alarm.min_temperature" = "最低温度";
+
+/* General */
+"general.depth" = "深度单位";
+"general.weight" = "重量单位";
+"general.kg" = "kg";
+"general.pound" = "lb";
+"general.temperature" = "温度";
+"general.pressure" = "压力";
+"general.volume" = "容积";
+"general.enable_live_activity" = "Live Activity";
+"general.live_activity_desc" = "在锁定屏幕上显示潜水数据";
+"general.enable_healthkit" = "HealthKit";
+"general.healthkit_desc" = "潜水体能训练（超过 %@深度）所需。关闭后无法开始水肺潜水，心率记录也会停用。";
+"general.reset_defaults" = "恢复默认值";
+"general.connection_status" = "连接状态";
+"general.connected" = "已连接";
+"general.disconnected" = "已断开";
+"general.sync_options" = "同步选项";
+"general.sync_to_watch" = "同步到手表";
+"general.sync_all" = "同步全部数据";
+"general.sync_desc" = "将设置和数据发送到手表";
+
+/* Tank */
+"tank.title" = "气瓶设置";
+"tank.type" = "气体类型";
+"tank.configuration" = "配置";
+"tank.volume" = "气瓶容积";
+"tank.start_pressure" = "起始压力";
+"tank.summary" = "摘要";
+"tank.total_gas" = "总气量";
+"tank.air_desc" = "21% O₂，标准空气";
+"tank.nitrox_desc" = "高氧空气，O₂ 比例更高";
+"tank.o2_concentration" = "O₂ 浓度";
+"tank.oxygen_ratio" = "氧气比例";
+"tank.mod" = "最大操作深度";
+
+/* Gas */
+"gas.air" = "空气";
+"gas.nitrox" = "Nitrox";
+
+/* Log */
+"log.dive_detail" = "潜水详情";
+"log.dive_number" = "潜水编号";
+"log.time" = "时间";
+"log.max_depth" = "最大深度";
+"log.dive_profile" = "潜水曲线";
+"log.details" = "详情";
+"log.avg_depth" = "平均深度";
+"log.dive_time" = "潜水时间";
+"log.avg_sac" = "平均 SAC（估算）";
+"log.gas_usage" = "气体消耗";
+"log.start_pressure" = "起始压力";
+"log.end_pressure" = "结束压力";
+"log.pressure_invalid" = "两个都要填写，且起始压力需大于结束压力。";
+"log.pressure_out_of_range" = "请以 bar 为单位输入压力——起始压力应在 %1$d 至 %2$d bar 之间。";
+"log.pressure_hint" = "填写压力表上实际读到的数值，消耗量与 SAC 会据此重新计算。";
+"log.usage" = "消耗";
+"log.tank_type" = "气瓶类型";
+"log.tank_volume" = "气瓶容积";
+"log.delete" = "删除";
+"log.delete_confirm" = "此潜水日志将从此 iPhone 和您的 iCloud 备份中移除。此操作无法撤销。";
+"log.delete_title" = "删除日志";
+"log.cancel" = "取消";
+"log.location" = "位置";
+"log.no_location" = "无位置";
+"log.notes" = "备注";
+"log.buddy" = "潜伴";
+"log.edit_title" = "编辑日志";
+"log.depth_profile" = "深度曲线";
+"log.temperature" = "温度";
+"log.select" = "选择";
+"log.done" = "完成";
+"log.delete_selected_format" = "删除所选 (%d)";
+"log.selected_count_format" = "已选择 %d 项";
+"log.delete_selected_title" = "删除所选日志？";
+"log.delete_all" = "全部删除";
+"log.delete_all_title" = "删除全部日志";
+"log.delete_all_confirm" = "所有潜水日志及其 AI 报告将从此 iPhone 和您的 iCloud 备份中移除，您的个人平均水平也将重置。此操作无法撤销。";
+"log.delete_selected_message" = "所选潜水日志将从此 iPhone 和您的 iCloud 备份中移除。此操作无法撤销。";
+"log.delete_selected_message_multi" = "所选的 %d 条潜水日志将从此 iPhone 和您的 iCloud 备份中移除。此操作无法撤销。";
+"log.total_time_label" = "总时间";
+"home.start_first_dive" = "开始您的第一次潜水";
+"home.first_dive_instruction" = "在您的 Apple Watch 上打开 DiveCore App 即可开始追踪。";
+"settings.saved" = "已保存";
+"a11y.more_options" = "更多选项";
+"a11y.delete" = "删除";
+"a11y.settings" = "设置";
+"a11y.dive_score" = "潜水评分 %d，轻点查看详细报告";
+"a11y.total_dives" = "总潜水次数：%d";
+"a11y.total_dive_time" = "总潜水时间：%@";
+"a11y.max_depth_value" = "最大深度：%@ 米";
+"a11y.dive_row" = "%@ 的潜水，最大深度 %@，时长 %@";
+"a11y.dive_row_score" = "潜水评分 %d";
+"a11y.dive_row_hint" = "打开潜水详情";
+"a11y.trend_chart" = "近期潜水评分趋势图";
+"a11y.trend_chart_value" = "显示 %1$d 次潜水，平均评分 %2$d，最新评分 %3$d";
+"a11y.chart_point" = "%1$@，评分 %2$d，最大深度 %3$@，%4$d 分钟";
+"a11y.depth_profile_chart" = "深度曲线图";
+"a11y.depth_profile_value" = "最大深度 %1$@，时长 %2$@";
+"a11y.planner_profile_chart" = "计划潜水曲线图";
+"a11y.planner_profile_value" = "计划深度 %1$@，底部时间 %2$d 分钟";
+
+// Cloud Backup Overlay
+"backup.syncing" = "正在备份";
+"backup.syncing_desc" = "正在将潜水日志同步到 iCloud";
+"log.max_depth_label" = "最大深度";
+"log.avg_depth_label" = "平均深度";
+
+/* Units */
+"unit.hour" = "时";
+"unit.minute" = "分";
+"unit.second" = "秒";
+"unit.min" = "分钟";
+"unit.meters" = "米";
+"unit.feet" = "英尺";
+"unit.liters" = "升";
+"unit.cubic_feet" = "立方英尺";
+
+/* Watch Customization */
+"watch.preview" = "预览";
+"watch.fields" = "显示字段";
+"watch.apply" = "应用到手表";
+"watch.connected" = "已连接";
+"watch.disconnected" = "已断开";
+"watch.last_sync" = "上次同步";
+"watch.no_sync_history" = "无同步历史";
+"watch.save_success" = "已保存";
+"watch.save_message" = "设置已应用到手表";
+"watch.none_selected" = "无";
+"button.ok" = "好";
+"button.save" = "保存";
+"button.done" = "完成";
+"button.cancel" = "取消";
+"button.delete" = "删除";
+"button.edit" = "编辑";
+"button.apply" = "应用";
+"button.reset" = "重置";
+
+/* Position */
+"position.top_left" = "左上";
+"position.top_right" = "右上";
+"position.center" = "居中";
+"position.bottom_left" = "左下";
+"position.bottom_center" = "底部居中";
+"position.bottom_right" = "右下";
+
+/* Fields */
+"field.none" = "无";
+"field.depth" = "深度";
+"field.temperature" = "温度";
+"field.heart_rate" = "心率";
+"field.compass" = "罗盘";
+"field.time" = "时间";
+"field.no_deco" = "免减压";
+"field.ascent" = "上升";
+"field.air_remaining" = "剩余气量";
+"field.air_time" = "剩余气时";
+
+/* Labels */
+"display.preview.depth" = "深度";
+"display.preview.ndl" = "NDL";
+"display.preview.ascent_rate" = "上升速率";
+"label.depth" = "深度";
+"label.temp" = "温度";
+"label.hr" = "心率";
+"label.dir" = "方向";
+"label.time" = "时间";
+"label.dl" = "DL";
+"label.max" = "最大";
+"label.air" = "气量";
+
+/* Planner */
+"planner.title" = "潜水计划器";
+"planner.plan_dive" = "潜水计划";
+"planner.description" = "提前规划潜水";
+"planner.target_depth" = "目标深度";
+"planner.bottom_time" = "底部时间";
+"planner.breathing_gas" = "呼吸气体";
+"planner.gas_type" = "气体类型";
+"planner.oxygen_ratio" = "氧气比例";
+"planner.mod" = "最大操作深度";
+"planner.results" = "结果";
+"planner.ndl" = "免减压极限";
+"planner.avg_depth" = "平均深度";
+"planner.required_air" = "所需气量";
+"planner.est_sac" = "估算 SAC";
+"planner.dive_profile" = "潜水曲线";
+"planner.chart_time" = "时间";
+"planner.chart_depth" = "深度";
+"planner.warnings" = "警告";
+"planner.warn_ndl_exceeded" = "计划时间超过免减压极限";
+"planner.warn_mod_exceeded" = "计划深度超过最大操作深度";
+"planner.warn_tank_insufficient" = "气瓶容量可能不足";
+"planner.info_safety_stop" = "已包含安全停留（%@，3 分钟）";
+"planner.info_use_computer" = "实际潜水请使用潜水电脑或潜水表";
+"planner.reference_only" = "仅供参考";
+/* v1.2 (2026-06 altitude): 6-compartment planner is sea-level only — altitude disclaimer */
+"planner.sea_level_only" = "所示 NDL 和减压假定为海平面（1.01325 bar）。在高海拔处实际极限更短 — 请更保守地潜水并使用高海拔潜水表。";
+
+/* Dive Sites */
+"sites.title" = "潜点";
+"sites.search" = "搜索潜点";
+"sites.max_depth" = "最大深度";
+"sites.best_season" = "最佳季节";
+"sites.location" = "位置";
+"sites.features" = "特色";
+"sites.open_in_maps" = "在地图中打开";
+"sites.add_favorite" = "添加到收藏";
+"sites.beginner" = "初级";
+"sites.intermediate" = "中级";
+"sites.advanced" = "高级";
+
+/* Dive Log Header */
+"log.header_title" = "潜水日志";
+"log.search_prompt" = "搜索地点、模式";
+"log.search_no_results" = "无结果";
+"log.search_no_results_desc" = "请尝试其他搜索词。";
+"log.no_dives_yet" = "暂无潜水";
+"log.empty_desc" = "用 Apple Watch 记录的潜水会自动显示在这里。";
+"log.subtitle_format" = "%d 潜 • 平均评分 %d";
+
+/* Profile Settings */
+"settings.profile_edit_hint" = "轻点编辑资料";
+"settings.profile_diver_info" = "潜水员信息";
+"settings.profile_name" = "姓名";
+"settings.profile_name_placeholder" = "输入您的姓名";
+"settings.profile_certification" = "认证";
+"settings.profile_cert_level" = "认证等级";
+"settings.profile_cert_agency" = "认证机构";
+"settings.profile_emergency" = "紧急情况";
+"settings.profile_emergency_contact" = "紧急联系人";
+"settings.profile_emergency_placeholder" = "电话号码";
+"settings.profile_saved" = "已保存！";
+
+/* Safety Settings */
+"settings.safety_sos_title" = "紧急信息";
+"settings.safety_sos_desc" = "请保持此信息为最新。在潜水紧急情况下它可能至关重要。";
+"settings.safety_emergency_contacts" = "紧急联系人";
+"settings.safety_emergency_number" = "紧急电话";
+"settings.safety_local_emergency" = "当地紧急电话";
+"settings.safety_local_emergency_number" = "120";
+"settings.safety_medical_info" = "医疗信息";
+"settings.safety_blood_type" = "血型";
+"settings.safety_medical_notes" = "医疗备注";
+"settings.safety_medical_placeholder" = "过敏、药物、病史…";
+"settings.safety_insurance" = "潜水保险";
+"settings.safety_insurance_provider" = "保险公司";
+"settings.safety_insurance_number" = "保单号";
+"settings.safety_insurance_placeholder" = "保单号";
+
+/* App Info */
+"settings.app_license" = "许可证";
+"settings.app_framework" = "框架";
+"settings.app_algorithm" = "算法";
+"settings.app_watch_support" = "手表支持";
+"settings.app_links" = "链接";
+"settings.dev_options" = "开发者选项";
+"settings.dev_options_desc" = "Apple Watch 诊断日志和测试工具";
+"settings.dev_mode_activated" = "开发者模式已开启";
+"settings.dev_tools_subtitle" = "诊断与测试工具";
+"settings.dev_mode_off" = "关闭开发者模式";
+"settings.dev_mode_off_desc" = "同时停止手表的诊断记录（10Hz CSV）";
+"settings.dev_watch_logs" = "手表调试日志";
+"settings.dev_watch_logs_desc" = "查看、导出和清除 Apple Watch 的传感器 CSV 日志";
+"settings.dev_logs_section" = "调试日志";
+"settings.app_help" = "帮助与支持";
+"settings.app_rate" = "评价 App";
+"settings.app_feedback" = "发送反馈";
+"settings.app_credits" = "为潜水员用 ❤️ 打造";
+
+/* AI Analysis - Scuba Summary */
+"analysis.summary.excellent" = "一次非常稳定且管理得当的潜水。";
+"analysis.summary.good" = "整体良好的一次潜水。";
+"analysis.summary.caution" = "本次潜水中部分阶段需要注意。";
+"analysis.summary.warning" = "在多个阶段检测到风险信号。";
+
+/* AI Analysis - Stress Triggers */
+"analysis.stress.hr_spike" = "在 %@ 区域观察到心率骤升。";
+"analysis.stress.rapid_ascent" = "存在超过建议上升速率的阶段。";
+"analysis.stress.cold_exposure" = "检测到冷水暴露带来的压力。";
+"analysis.stress.ndl_approach" = "存在接近免减压极限的阶段。";
+"analysis.stress.depth_oscillation" = "检测到明显的深度波动。";
+
+/* AI Analysis - SAC Comparison */
+"analysis.sac.high" = "您比平均水平多消耗了 %d%% 的气体。";
+"analysis.sac.low" = "您比平均水平少消耗了 %d%% 的气体。";
+
+/* AI Analysis - Recommendations (Scuba) */
+"analysis.rec.rapid_ascent" = "练习将上升速率保持在 %@ 以下。";
+"analysis.rec.hr_spike" = "在紧张阶段练习控制呼吸。";
+"analysis.rec.ndl_approach" = "在 NDL 仍有充足余量时开始上升。";
+"analysis.rec.cold_exposure" = "检测到冷水暴露。请确保有适当的保暖防护。";
+"analysis.rec.depth_oscillation" = "检测到深度波动。请练习保持稳定的深度。";
+"analysis.rec.high_sac" = "您的气体消耗高于平常。练习在水下减缓动作。";
+"analysis.rec.excellent" = "出色的潜水。请保持当前的状态。";
+"analysis.rec.rest_2h" = "建议在下次潜水前至少进行 2 小时的水面间隔。";
+"analysis.rec.rest_1h" = "建议在下次潜水前至少进行 1 小时的水面间隔。";
+
+/* AI Analysis - Empty */
+"analysis.empty.summary" = "数据不足，无法分析。";
+"analysis.empty.recommendation" = "收集到潜水数据后即可进行分析。";
+
+/* Report View */
+"report.sac.disclaimer" = "这些数值基于心率估算，可能与实际消耗存在差异。";
+"report.disclaimer" = "所有分析仅供参考，不能替代减压计算、医疗判断或安全设备。";
+"report.progression.increasing" = "深度逐渐增加（热身模式）";
+"report.progression.stable" = "保持稳定的深度";
+"report.progression.decreasing" = "深度呈下降趋势（疲劳迹象）";
+"report.progression.mixed" = "深度变化不规则";
+"report.trigger.hr_spike" = "心率骤升";
+"report.trigger.rapid_ascent" = "快速上升";
+"report.trigger.cold_exposure" = "冷水暴露";
+"report.trigger.depth_oscillation" = "深度波动";
+"report.trigger.ndl_approach" = "接近 NDL";
+"report.view_all" = "查看全部";
+"report.empty.no_data" = "暂无 AI 分析数据";
+"report.empty.auto_analyze" = "用您的手表潜水以自动分析";
+"report.empty.scuba_only" = "AI 分析仅适用于水肺潜水，不分析自由潜水训练。";
+"report.list.empty.title" = "暂无 AI 分析报告";
+"report.list.empty.desc" = "从潜水日志生成 AI 报告，\n或用您的手表潜水以自动分析";
+"report.analyzing" = "分析中…";
+"report.analyze_all" = "分析全部日志";
+"report.analyze_count" = "正在分析 %d 条潜水日志";
+"report.analyze_missing" = "分析另外 %d 条日志";
+
+/* Dive Log Detail */
+"log.dive_point" = "潜点";
+"log.entry" = "入水";
+"log.exit" = "出水";
+"log.water_temp" = "水温";
+"log.water_temp_avg" = "平均温度";
+"log.water_temp_min" = "最低温度";
+"log.water_temp_max" = "最高温度";
+"log.no_fly" = "飞行限制";
+"log.no_fly.active" = "禁飞";
+"log.no_fly.clear" = "最短等待结束";
+"log.no_fly.remaining" = "剩余：%d小时 %d分钟";
+"log.no_fly.available_at" = "最短等待结束时间";
+"log.no_fly.dan_standard" = "DAN/UHMS：单次免减压 12 小时 · 重复/多日 18 小时 · 减压 24 小时 — 等待越久越保守";
+/* Dive Log Detail — Gas / Safety / Freedive Reps / HR */
+"log.gas" = "气体";
+"log.tank" = "气瓶";
+"log.gas_used" = "已用";
+"log.safety" = "安全";
+"log.decompression" = "减压";
+"log.reps" = "潜次";
+"log.depth_short" = "深度";
+"log.time_short" = "时间";
+"log.total_underwater" = "水下总时间";
+"log.total_surface" = "水面总时间";
+"log.avg_surface_interval" = "平均水面间隔";
+"log.heart_rate" = "心率";
+"log.avg_hr" = "平均心率";
+"log.max_hr" = "最高心率";
+"log.peak_hr" = "峰值心率";
+"log.recovery_hr" = "恢复心率";
+"log.no" = "否";
+"log.yes" = "是";
+
+/* No-Fly Timer Card */
+"nofly.do_not_fly" = "请勿登机";
+"nofly.almost_clear" = "最短等待即将结束";
+"nofly.title" = "禁飞";
+"nofly.cleared_at" = "最短等待结束于";
+/* v1.1.2 (2026-06) nofly-recheck-after-expiry: post-expiry CLEAR state in Home no-fly slot */
+"nofly.clear" = "最短已过";
+"nofly.cleared_label" = "%@ 最短结束";
+
+/* No-Fly clear local notification (v1.2 — Live Activity 8h/12h system-cap backup) */
+"nofly.notification.clear_title" = "禁飞最短等待已结束";
+"nofly.notification.clear_body" = "禁飞最短时间已结束。DAN/UHMS：单次 12 小时、重复/多日 18 小时、减压后 24 小时 — 等待越久越保守。";
+"log.chart.depth" = "深度 (%@)";
+"log.chart.simulated_note" = "示例曲线 — 无真实采样数据";
+"log.chart.no_profile" = "深度曲线不可用";
+"log.chart.no_profile_note" = "本次潜水未记录采样数据。";
+"log.chart.temp" = "温度 (%@)";
+"log.dive_mode" = "潜水模式";
+"log.ai.generate" = "生成 AI 报告";
+"log.ai.section_title" = "AI 分析";
+"log.ai.dive_score" = "潜水评分 %d/100";
+"log.ai.stress_zones" = "%d 个压力区段";
+"log.ai.generate_desc" = "根据潜水数据生成 AI 分析报告";
+"log.ai.outside_window" = "AI 报告仅保留最近 %d 次水肺潜水。这次潜水更早。";
+
+/* Sign In */
+"signin.subtitle" = "为 Apple Watch Ultra 打造的智能潜水电脑";
+"signin.feature_sync" = "云同步";
+"signin.feature_sync_desc" = "将潜水数据安全备份到 iCloud";
+"signin.feature_watch" = "Apple Watch";
+"signin.feature_watch_desc" = "实时潜水监测与数据同步";
+"signin.feature_ai" = "AI 分析";
+"signin.feature_ai_desc" = "每次潜水后提供个性化 AI 表现报告";
+"signin.feature_studio" = "DiveCore Studio";
+"signin.feature_studio_desc" = "AI 水下照片编辑器，还原丢失的色彩";
+"signin.privacy_note" = "使用您的 Apple ID 安全登录。\n您的数据经过加密并存储在 iCloud 中。";
+"signin.privacy_policy" = "隐私政策";
+"signin.terms_of_service" = "服务条款";
+
+/* Settings — Other */
+"settings.group_other" = "其他";
+"settings.profile" = "个人资料";
+"settings.profile_desc" = "姓名、认证、紧急情况";
+"settings.safety" = "安全";
+"settings.safety_setting_desc" = "紧急联系人、保险信息";
+"settings.subscription_desc" = "Pro 功能与订阅";
+"settings.app_info" = "App 信息";
+"settings.app_info_desc" = "版本、反馈、许可证";
+
+/* Account Deletion (v4.0.5 — Apple Guideline 5.1.1(v)) */
+"settings.group_account" = "账户";
+"settings.danger_zone" = "危险区域";
+"settings.delete_account" = "删除账户";
+"settings.delete_account_desc" = "永久移除您的所有数据";
+"delete_account.nav_title" = "删除账户";
+"delete_account.title" = "删除您的账户";
+"delete_account.subtitle" = "此操作为永久性且无法撤销。您的所有数据将从此设备和 iCloud 中抹除。";
+"delete_account.data_list_title" = "将被删除的内容";
+"delete_account.item_logs" = "%d 条潜水日志";
+"delete_account.item_photos" = "%d 个照片项目";
+"delete_account.item_videos" = "%d 个视频项目";
+"delete_account.item_cloudkit" = "所有 iCloud 备份数据";
+"delete_account.item_account" = "Apple 登录凭据";
+"delete_account.item_settings" = "所有 App 设置与偏好";
+"delete_account.subscription_warning_title" = "有效订阅";
+"delete_account.subscription_warning_message" = "您的 DiveCore Pro 订阅不会自动取消。为避免日后扣费，请在您的 Apple ID 设置中单独取消订阅。";
+"delete_account.manage_subscription_button" = "管理订阅 →";
+"delete_account.nofly_warning_title" = "禁飞 / 残余氮气仍有效";
+"delete_account.nofly_warning_message" = "禁飞至 %@ — 现在删除还会抹除您手表的残余氮气（16 隔室 N2）和禁飞记录。您的下次潜水将被视为首次潜水，因此显示的免减压极限 (NDL) 可能比实际残余氮气所允许的更长。如果您今天还打算再次潜水，建议在所有潜水和禁飞期结束后再删除账户。";
+"delete_account.confirm_title" = "确认删除";
+"delete_account.confirm_instruction" = "在下方输入 \"%@\" 以确认永久删除。";
+"delete_account.delete_button" = "删除我的账户";
+"delete_account.final_confirm_title" = "最后机会";
+"delete_account.final_confirm_message" = "您完全确定吗？您的所有潜水日志、照片、视频和账户数据将被永久删除。此操作无法撤销。";
+"delete_account.final_confirm_button" = "是的，删除全部";
+"delete_account.deleting" = "正在删除您的账户…";
+"delete_account.failed_title" = "删除失败";
+"delete_account.failed_message" = "我们无法删除您的 iCloud 数据。您的本地数据已保留。请确认此设备已登录 iCloud 并已连接网络，然后重试。";
+"delete_account.failed_local_title" = "删除未完成";
+"delete_account.failed_local_message" = "您的 iCloud 数据已删除，但我们无法清除此设备上的数据文件。账户删除尚未完成，请重试以完成删除。";
+
+/* Feedback (v4.0.4) */
+"settings.feedback" = "发送反馈";
+"settings.feedback_desc" = "错误报告、功能请求";
+"feedback.nav_title" = "发送反馈";
+"feedback.header_title" = "帮助我们改进 DiveCore";
+"feedback.header_subtitle" = "您的反馈将塑造下一个版本。大多数问题都会得到个人回复。";
+"feedback.type_title" = "反馈类型";
+"feedback.type.bug" = "错误报告";
+"feedback.type.feature" = "功能请求";
+"feedback.type.general" = "一般反馈";
+"feedback.description_title" = "描述您的反馈";
+"feedback.description_placeholder" = "告诉我们发生了什么、您的预期，以及任何复现步骤。（英文或韩文 — 都欢迎！）";
+"feedback.diagnostics_title" = "诊断信息";
+"feedback.include_diagnostics" = "包含诊断日志";
+/* v1.2 (2026-06 audit V10-diag-disclosure): 첨부 실내용(수심·시간 CSV 최대 3개 + 로캘/시간대)과 일치하도록 정확화 — '개인정보 없음' 단정 제거 */
+"feedback.diagnostics_explainer" = "为帮助我们排查问题，将附上：设备型号、系统与应用版本、订阅状态、区域与时区、应用行为与错误日志、你的潜水日志（深度、时间、位置）、最近的会话 CSV（最多 3 个），以及 Apple Watch 的型号、watchOS 与应用版本、深度传感器与体能训练诊断。不包含姓名和邮箱。";
+"feedback.diag_app_version" = "App 版本";
+"feedback.diag_device" = "设备";
+"feedback.diag_os" = "操作系统";
+"feedback.diag_subscription" = "订阅";
+"feedback.diag_sub_active" = "有效";
+"feedback.diag_sub_none" = "无";
+"feedback.diag_sub_expired" = "已过期";
+"feedback.diag_dive_count" = "潜水次数";
+"feedback.diag_app_log" = "应用行为与错误日志（无个人信息）";
+"feedback.diag_dive_logs_file" = "潜水日志文件（深度、时间、位置）";
+"feedback.diag_csv_logs" = "近期 CSV 日志";
+"feedback.diag_watch" = "Apple Watch";
+"feedback.diag_watch_sensor" = "深度传感器与体能训练诊断（不含位置和心率）";
+"feedback.diag_watch_none" = "暂无";
+"watch.app_version.label" = "Apple Watch 上的 DiveCore";
+"watch.app_version.older_fmt" = "未报告版本（早于 %@，或更新后尚未打开）";
+"feedback.diagnostics_no_pii" = "不包含姓名、邮箱、心率、备注和潜伴姓名。潜水日志可能包含位置和深度。";
+"feedback.send_button" = "通过邮件发送";
+"feedback.email_signature" = "发自 DiveCore App 内反馈";
+"feedback.mail_unavailable_title" = "邮件不可用";
+"feedback.mail_unavailable_message" = "此设备未配置任何邮件账户。请复制您的信息以手动发送至 support@furyus.dev。";
+"feedback.copy_to_clipboard" = "复制到剪贴板";
+"feedback.attachments_unavailable_title" = "无法附加文件";
+"feedback.attachments_unavailable_message" = "此 iPhone 未设置“邮件”，因此无法附加上面列出的诊断文件——邮件链接只能发送正文。请用其他 App 共享这些文件并发送至 support@furyus.dev，或仅发送正文。";
+"feedback.share_diagnostics" = "共享诊断文件";
+"feedback.send_text_only" = "仅发送正文";
+"feedback.thanks_title" = "谢谢！";
+"feedback.thanks_message" = "我们已收到您的反馈，会尽快回复。";
+
+/* iCloud restore overlay (v4.0.6 — device migration) */
+"restore.cloud_syncing_title" = "正在与 iCloud 同步";
+"restore.cloud_fetching" = "正在从 iCloud 获取您的潜水记录…";
+
+/* Subscription */
+"subscription.title" = "DiveCore Pro";
+"subscription.subtitle" = "通过高级功能提升您的潜水体验";
+"subscription.nav_title" = "订阅";
+/* v1.1.4 (2026-06) free-promo banner shown on the subscription screen during the launch period */
+"subscription.promo_free_banner" = "所有功能在 2026 年底前免费 — 尽情享受 DiveCore，目前无需订阅。";
+"subscription.features_title" = "Pro 功能";
+"subscription.feature_cloud" = "无限云同步";
+"subscription.feature_analytics" = "高级 AI 报告";
+"subscription.feature_export" = "潜水数据导出";
+"subscription.feature_buddy" = "潜伴系统（即将推出）";
+"subscription.status_pro" = "Pro 订阅者";
+"subscription.status_pro_desc" = "已解锁所有高级功能";
+"subscription.status_free" = "免费计划";
+"subscription.status_free_desc" = "升级到 Pro 以解锁所有功能";
+"subscription.restore" = "恢复购买";
+"subscription.manage" = "管理 Apple ID 订阅";
+
+/* Subscription v3.9 — Status / Details / Actions */
+"subscription.status_loading" = "加载中…";
+"subscription.status_loading_desc" = "正在检查您的订阅状态";
+"subscription.status_trial" = "免费试用进行中";
+"subscription.status_active" = "DiveCore Pro";
+"subscription.status_active_desc" = "将于 %@ 续订";
+"subscription.status_autorenew_off_desc" = "自动续订已关闭 · 将于 %@ 到期";
+"subscription.status_active_generic" = "您的 Pro 订阅已生效";
+"subscription.status_promo_desc" = "促销免费使用中 — 您没有订阅";
+"subscription.status_expired_title" = "订阅已过期";
+"subscription.status_revoked_title" = "订阅已退款";
+"subscription.status_revoked_desc" = "您的订阅已被 Apple 退款或撤销，因此 Pro 使用权限已结束。您可随时重新订阅。";
+"subscription.status_expired_desc" = "续订以恢复 Pro 使用权限";
+"subscription.status_none" = "无有效订阅";
+"subscription.status_none_desc" = "开始 7 天免费试用以解锁 Pro";
+
+"subscription.trial_day_x_of_y" = "第 %d 天，共 %d 天";
+"subscription.details_title" = "订阅详情";
+"subscription.plan_label" = "计划";
+"subscription.price_label" = "价格";
+"subscription.started_label" = "开始于";
+"subscription.next_renewal_label" = "下次续订";
+"subscription.trial_ends_label" = "试用结束";
+"subscription.expired_on_label" = "过期于";
+"subscription.expires_label" = "到期";
+"subscription.expiring_soon" = "7 天内到期";
+"subscription.per_year" = "/ 年";
+"subscription.per_month" = "/ 月";
+"subscription.day_pass_suffix" = "（1 天通行证）";
+
+"subscription.actions_title" = "管理";
+"subscription.manage_button" = "管理订阅";
+"subscription.manage_button_desc" = "更改计划、取消或更新付款方式";
+"subscription.restore_button" = "恢复购买";
+"subscription.restore_button_desc" = "在新设备上恢复订阅";
+"subscription.terms_button" = "服务条款";
+"subscription.terms_button_desc" = "查看订阅条款";
+"subscription.privacy_button" = "隐私政策";
+"subscription.privacy_button_desc" = "我们如何处理您的数据";
+
+"subscription.restore_success_title" = "恢复成功";
+"subscription.restore_success_desc" = "您的 DiveCore Pro 订阅已恢复。";
+
+/* Display Customization — Settings */
+"settings.display_section" = "潜水显示";
+"settings.dive_display" = "潜水显示";
+"settings.dive_display_desc" = "自定义手表潜水屏幕布局";
+/* v1.1.4 (2026-06) prominent Profile entry to the watch dive-screen customizer */
+"settings.dive_display_entry" = "自定义潜水屏幕";
+
+/* Watch Setup Guide */
+"settings.watch_setup_section" = "设置指南";
+"settings.watch_setup_title" = "开始使用 Apple Watch";
+"settings.watch_setup_desc" = "权限 + 操作按钮设置";
+
+"watch_setup.intro" = "在您的第一次潜水前，通过两个快速步骤在 Apple Watch Ultra 上设置 DiveCore。";
+
+"watch_setup.step1.tag" = "步骤 1";
+"watch_setup.step1.title" = "授予权限";
+"watch_setup.step1.desc" = "首次启动时，DiveCore 会在 Apple Watch 上请求以下权限。请对所有项目轻点\"允许\"。";
+"watch_setup.step1.dialog_title" = "允许 DiveCore 访问";
+"watch_setup.step1.dialog_allow" = "允许";
+"watch_setup.step1.dialog_deny" = "不允许";
+"watch_setup.step1.permission.health" = "健康 (HealthKit)";
+"watch_setup.step1.permission.health_desc" = "潜水锻炼和心率";
+"watch_setup.step1.permission.motion" = "运动与健身";
+"watch_setup.step1.permission.motion_desc" = "深度、姿态和航向传感器";
+"watch_setup.step1.permission.location" = "位置";
+"watch_setup.step1.permission.location_desc" = "入水 / 出水 GPS 坐标";
+"watch_setup.step1.hint" = "如果您之前拒绝了某项权限：Apple Watch → 设置 → 隐私与安全性 → 为该项目授予 DiveCore 访问权限。";
+
+"watch_setup.step2.tag" = "步骤 2";
+"watch_setup.step2.title" = "分配操作按钮";
+"watch_setup.step2.desc" = "将 Apple Watch Ultra 左侧的橙色操作按钮映射到 DiveCore，这样在任何地方单击一次即可进入就绪模式。";
+"watch_setup.step2.illust_button" = "操作按钮";
+"watch_setup.step2.illust_assign" = "分配给 DiveCore";
+"watch_setup.step2.subtitle" = "通过 iPhone";
+"watch_setup.step2.s1" = "在 iPhone 上打开\"Watch\"App";
+"watch_setup.step2.s2" = "我的手表标签页 → \"操作按钮\"";
+"watch_setup.step2.s3" = "操作 → App → \"DiveCore\"";
+"watch_setup.step2.s4" = "也可以以相同方式分配\"按住\"";
+"watch_setup.step2.alt_title" = "或直接在 Apple Watch 上";
+"watch_setup.step2.alt_desc" = "设置 → 操作按钮 → 操作 → App → DiveCore";
+"watch_setup.step2.result" = "完成后，按下操作按钮即可启动 DiveCore 并进入就绪模式，系统防水锁定会自动开启。";
+
+"watch_setup.callout.title" = "提示";
+"watch_setup.callout.body" = "进入就绪模式会自动开启系统防水锁定。在水面上按住数码表冠即可解除，同时退出就绪模式。锁定不会自动解除。";
+
+/* Display Customization — Sections */
+"display.section.layout" = "布局样式";
+"display.section.footer" = "底部字段";
+"display.section.stats" = "统计字段";
+"display.section.alerts" = "提醒样式";
+"display.fields_count" = "个字段";
+"display.footer_desc" = "选择在深度下方显示的数据。为安全起见，NDL 始终包含在内。";
+"display.stats_desc" = "为统计屏幕选择 6 个字段（2×3 网格）。";
+"display.slot" = "槽位";
+"display.safety_locked" = "安全必需";
+"display.preview" = "预览";
+"display.preview_note" = "示例数值，潜水时显示实际读数。";
+"display.reset_defaults" = "恢复默认值";
+
+/* Display Customization — Layout Styles */
+"display.layout.gauge" = "仪表";
+"display.layout.minimal" = "极简";
+"display.layout.technical" = "技术";
+
+/* Display Customization — Color Themes (legacy v1 — kept for ocean_blue/garmin/mk3i; v2 keys defined below) */
+"display.theme.ocean_blue" = "海洋蓝";
+"display.theme.garmin" = "Garmin";
+"display.theme.mk3i" = "Shearwater";
+
+/* Display Customization — Data Fields */
+"display.field.depth" = "深度";
+"display.field.max_depth" = "最大深度";
+"display.field.avg_depth" = "平均深度";
+"display.field.ndl" = "NDL";
+"display.field.dive_time" = "潜水时间";
+"display.field.water_temp" = "水温";
+"display.field.ascent_rate" = "上升速率";
+"display.field.heart_rate" = "心率";
+"display.field.tissue_load" = "组织负荷";
+"display.field.safety_stop" = "安全停留";
+"display.field.gf" = "GF";
+"display.field.dive_count" = "潜水次数";
+"display.field.surface_interval" = "水面间隔";
+
+/* Display Customization — Alert Styles */
+"display.alert.vibration" = "仅振动";
+"display.alert.color_flash" = "颜色闪烁";
+"display.alert.text_banner" = "文字横幅";
+"display.alert.all" = "全部（振动 + 颜色 + 横幅）";
+
+/* Display Config v2 */
+"display.section.theme" = "主题预设";
+"display.layout_variant" = "潜水屏幕布局";
+"display.layout_variant_desc" = "选择您偏好的主屏幕设计。";
+"display.layout_v5" = "技术";
+"display.layout_v5_desc" = "大仪表 · 一目了然的多信息";
+"display.layout_classic" = "极简";
+"display.layout_classic_desc" = "简洁的 4 卡片网格 · 颜色可自定义";
+"display.theme_desc" = "精选配色预设 — 经过可读性测试。调整下方任意颜色将切换为自定义。";
+"display.theme.classic_dark" = "经典深色";
+"display.theme.ocean" = "海洋";
+"display.theme.sunset" = "日落";
+"display.theme.night_dive" = "夜潜";
+"display.theme.tech" = "科技";
+"display.theme.high_contrast" = "高对比度";
+"display.theme.custom" = "自定义";
+
+/* Estimated Dive Route */
+"route.section.title" = "估算潜水路线";
+"route.disclaimer" = "并非真实 GPS 追踪。根据罗盘、运动传感器和经过时间估算，并通过入水/出水时的水面 GPS 定位进行校正。";
+"route.metric.avg_speed" = "平均速度";
+"route.metric.activity" = "活动量";
+"route.metric.pattern" = "模式";
+"route.metric.drift" = "水流漂移";
+"route.metric.tortuosity" = "曲折度";
+"route.metric.path_length" = "路径长度";
+"route.no_gps" = "无可用水面 GPS — 仅显示洞察";
+"log.no_gps_hint" = "本次潜水未记录 GPS — 如果您 Apple Watch 上 DiveCore 的位置已关闭，将无法保存入水/出水点和潜点名称。";
+"route.open_in_maps" = "在地图中打开";
+"route.section.3d" = "3D 水下路径";
+"route.3d.hint" = "左右拖动旋转 · 捏合缩放";
+"route.3d.legend_axis" = "越往下越深 · 亮点＝当前位置";
+"route.3d.depth_profile" = "深度曲线";
+
+/* Share Card */
+"share.gas" = "气体";
+"share.sac" = "SAC（估算）";
+"share.pressure" = "压力";
+"share.pressure_est" = "压力（估算）";
+"share.algorithm" = "算法";
+"share.dive_no" = "潜水";
+"share.no_fly" = "禁飞";
+"share.preview.title" = "分享预览";
+"share.preview.options" = "包含在卡片中";
+"share.preview.always_shown" = "深度图、最大深度和水温始终显示";
+"share.preview.always_shown_fmt" = "始终显示在卡片上：%@";
+"share.share" = "分享";
+"share.option.mode" = "潜水模式";
+"share.option.date" = "日期";
+"share.option.location" = "位置";
+"share.option.duration" = "潜水时间";
+"share.option.avg_depth" = "平均深度";
+"route.pattern.straight" = "直线";
+"route.pattern.loop" = "环形";
+"route.pattern.exploratory" = "探索式";
+"route.speed_class.relaxed" = "轻松";
+"route.speed_class.cruising" = "巡游";
+"route.speed_class.active" = "活跃";
+"route.activity_class.low" = "低";
+"route.activity_class.medium" = "中";
+"route.activity_class.high" = "高";
+"display.section.accent_color" = "强调色";
+"display.pick_color" = "选取颜色";
+"display.color.cyan" = "青色";
+"display.color.blue" = "蓝色";
+"display.color.green" = "绿色";
+"display.color.orange" = "橙色";
+"display.color.white" = "白色";
+"display.section.bottom_cards" = "底部卡片";
+"display.bottom_cards_desc" = "选择要在 3 个底部卡片槽位中显示的数据。";
+"display.fixed_fields_note" = "深度、上升速率和 NDL 始终显示。";
+"display.section.max_ring" = "MAX 环";
+"display.max_ring_desc" = "选择要在 MAX 环中显示的数据。";
+"display.ring_field" = "环数据";
+"display.section.individual_colors" = "单独颜色";
+"display.depth_color" = "深度数字";
+"display.max_ring_color" = "MAX 环";
+"display.section.scuba_cards" = "水肺底部卡片";
+"display.scuba_cards_desc" = "选择在水肺潜水时要在 3 个底部卡片槽位中显示的数据。";
+
+/* AI Report — Section Headers (XAI Localization) */
+"report.title" = "AI 报告";
+"report.list_title" = "AI 报告";
+"report.card_title" = "AI 潜水报告";
+"report.dive_score" = "潜水评分";
+"report.ai_analysis" = "AI 分析";
+"report.depth_risk_profile" = "深度与风险曲线";
+"report.stress_zones" = "压力区段";
+"report.air_consumption" = "气体消耗（估算）";
+"report.vs_average" = "对比您的平均水平";
+"report.recommendations" = "建议";
+"report.risk_timeline" = "风险时间线";
+"a11y.risk_timeline_chart" = "风险时间线图表";
+"a11y.risk_timeline_value" = "平均风险 %1$d/100，峰值 %2$d，出现在第 %3$@";
+"report.individual_dives" = "单次潜水";
+"report.depth_consistency" = "深度稳定性";
+"report.hr_recovery" = "心率恢复";
+"report.ai_performance" = "AI 分析";
+"report.ai_subtitle" = "AI 驱动的潜水表现洞察";
+"report.score_history" = "评分历史";
+"report.all_reports" = "报告";
+"report.latest" = "最新报告";
+"report.score" = "评分";
+"report.zones_count" = "个区段";
+
+/* AI Report — Risk Levels */
+"report.risk.safe" = "低";
+"report.risk.moderate" = "中等";
+"report.risk.elevated" = "偏高";
+"report.risk.high" = "高";
+
+/* AI Report — Metrics */
+"report.metric.max_depth" = "最大深度";
+"report.metric.duration" = "时长";
+"report.metric.avg_hr" = "平均心率";
+"report.metric.max_hr" = "最高心率";
+
+/* AI Report — Trend Dashboard */
+"report.trend.avg_score" = "平均评分";
+"report.trend.trend" = "趋势";
+"report.trend.avg_risk" = "平均风险";
+"report.trend.top_trigger" = "主要诱因";
+
+/* AI Report — Comparison Tiles */
+"report.comparison.sac" = "SAC";
+"report.comparison.ndl" = "NDL";
+"report.comparison.hr" = "心率";
+"report.comparison.depth" = "深度";
+"report.comparison.time" = "时间";
+
+/* Score Breakdown (XAI) */
+"breakdown.title" = "评分细分";
+"breakdown.base" = "基础分";
+"breakdown.rapid_ascent" = "快速上升";
+"breakdown.ndl_approach" = "接近 NDL";
+"breakdown.deco_obligation" = "产生减压义务";
+"breakdown.high_avg_risk" = "平均风险偏高";
+"breakdown.depth_oscillation" = "深度波动";
+"breakdown.hr_spike" = "心率骤升";
+"breakdown.stable_hr" = "稳定心率";
+"breakdown.good_ascent" = "良好的上升速率";
+"breakdown.total" = "最终评分";
+"breakdown.info_button" = "此评分是如何计算的？";
+"breakdown.count_format" = "%d × %d分";
+"breakdown.minutes_format" = "%d分钟 × %d分/分钟";
+"breakdown.avg_risk_format" = "平均风险 %d（超出部分 × -0.5）";
+
+/* Score Methodology Sheet */
+"methodology.title" = "评分是如何计算的？";
+"methodology.risk_weights" = "风险指数权重";
+"methodology.weight.hr" = "心率压力";
+"methodology.weight.ascent" = "上升速率风险";
+"methodology.weight.depth" = "深度变化";
+"methodology.weight.repetitive" = "重复潜水";
+"methodology.weight.thermal" = "温度压力";
+"methodology.penalty_title" = "扣分规则";
+"methodology.penalty.rapid_ascent" = "快速上升：每次 -5 分";
+"methodology.penalty.ndl" = "NDL < 5分钟 停留：-3 分/分钟";
+"methodology.penalty.deco" = "减压义务：每分钟 -5 分";
+"methodology.penalty.yoyo" = "深度波动：每次 -8 分";
+"methodology.penalty.hr_spike" = "心率骤升：每次 -3 分";
+"methodology.penalty.high_risk" = "平均风险 > 50：超出部分 × -0.5";
+"methodology.bonus_title" = "加分规则";
+"methodology.bonus.stable_hr" = "稳定心率（σ < 10bpm）：+5 分";
+"methodology.bonus.good_ascent" = "良好上升速率（%@）：+5 分";
+"methodology.disclaimer" = "此评分仅供参考，不能替代安全设备。";
+
+/* SAC Disclaimer (enhanced) */
+"report.sac.disclaimer.enhanced" = "这些数值仅为基于心率的估算。实际气体消耗可能存在显著差异。请勿用于潜水规划。";
+
+/* Disclaimer */
+"disclaimer.not_certified" = "本 App 不能替代经认证的潜水电脑。仅用于休闲潜水辅助和记录。";
+
+/* Safety Disclaimer Modal */
+"disclaimer.title" = "重要安全提示";
+"disclaimer.heading" = "潜水前";
+"disclaimer.point1_title" = "并非经认证的潜水电脑";
+"disclaimer.point1_desc" = "DiveCore 是一款休闲潜水助手和记录工具。它不能替代经认证的潜水电脑。请始终携带经认证的主潜水电脑。";
+"disclaimer.point2_title" = "不提供医疗建议";
+"disclaimer.point2_desc" = "减压计算、风险评估及所有分析仅供参考。它们不构成医疗或安全建议。";
+"disclaimer.point3_title" = "潜水风险自负";
+"disclaimer.point3_desc" = "潜水涉及固有风险，包括减压病 (DCI)、气压伤和溺水。适当的训练、装备和潜伴程序是您的责任。";
+"disclaimer.point4_title" = "数据准确性";
+"disclaimer.point4_desc" = "传感器数据、深度读数和计算可能存在误差。在水下切勿仅依赖本 App 做出安全攸关的决定。";
+"disclaimer.point5_desc" = "切勿独自进行自由潜水。上升过程中的浅水昏迷可能毫无预兆地发生，本应用无法侦测。自由潜模式会关闭减压、免减压极限与气体警报。请仅在受过训练者的直接看护下潜水。";
+"disclaimer.point5_title" = "自由潜水有其独有风险";
+"disclaimer.accept" = "我已了解并接受";
+"disclaimer.scroll_hint" = "滑动到底部才能继续";
+"disclaimer.footer" = "继续即表示您确认已阅读并理解这些安全警告。";
+
+/* Privacy Policy */
+"privacy.title" = "隐私政策";
+"privacy.section_data" = "数据收集";
+"privacy.data_desc" = "DiveCore 从 Apple Watch 传感器记录潜水数据（深度、时长、心率）并将其存储在您设备本地。登录 Apple ID 后，潜水日志和报告（不含心率数据）会同步到您的私人 iCloud 数据库。";
+"privacy.section_health" = "HealthKit 数据";
+"privacy.health_desc" = "心率和水下深度数据仅在潜水过程（包括短暂的就绪阶段）中通过 HealthKit 访问。心率测量和心率事件记录（骤升区段、基于心率的评分项、风险时间线）保留在您的设备上 — 绝不会上传到 iCloud、我们的服务器或任何第三方。同步到 iCloud 的复合统计数据，如潜水评分和估算气体消耗 (SAC)，由设备端根据包括心率在内的多个传感器计算得出，但不包含任何心率数值。";
+"privacy.section_location" = "位置数据";
+"privacy.location_desc" = "GPS 坐标在潜水入水和出水点记录。位置数据仅存储在您的潜水日志和 iCloud 私人数据库中。";
+"privacy.section_cloud" = "iCloud 同步";
+"privacy.cloud_desc" = "潜水日志、报告和设置通过您的 iCloud 私人数据库同步，在传输和静态存储时均经过加密（当您的 Apple ID 启用了高级数据保护时为端到端加密）。我们的服务器上不存储任何潜水、健康或位置数据。唯一的服务器端数据是一个不透明的 Sign in with Apple 令牌，仅用于在您删除账户时撤销您的登录。";
+"privacy.section_sharing" = "数据共享";
+"privacy.sharing_desc" = "DiveCore 不会向任何第三方出售、共享或传输您的个人数据。所有数据均保留在您的设备和您的私人 iCloud 账户中。";
+"privacy.section_delete" = "数据删除";
+"privacy.delete_desc" = "您可随时删除单条潜水日志和报告。卸载 App 会移除所有本地数据。iCloud 数据可通过 设置 > Apple ID > iCloud 进行管理。";
+"privacy.contact" = "隐私咨询：support@furyus.dev";
+
+/* App Info Links */
+"settings.app_privacy" = "隐私政策";
+"settings.app_terms" = "使用条款";
+
+/* Tab Bar — Studio */
+"tab.studio" = "Studio";
+
+/* DiveCore Studio */
+"studio.subtitle" = "水下照片校正";
+"studio.import" = "导入";
+/* v1.2 (2026-06 실사용 점검): Studio 파일 백업 미포함 고지 + 복원 후 무음 정리 1회 안내 */
+"studio.local_only_notice" = "Studio 照片和视频仅存储在此设备上，不会从 iCloud 备份或设备转移中恢复。请将您想保留的处理结果导出到照片 App。";
+"studio.pruned_title" = "部分项目已移除";
+"studio.pruned_message" = "无法找到源文件的项目已从库中移除。Studio 文件不包含在 iCloud 备份中，因此在设备转移或恢复后无法找回。";
+"studio.projects_count" = "个项目";
+"studio.empty_title" = "暂无照片";
+"studio.empty_subtitle" = "导入水下照片并还原\n水下丢失的色彩。";
+"studio.import_first" = "导入您的第一张照片";
+"studio.linked" = "已关联到潜水";
+"studio.feature.manual" = "手动校正";
+"studio.feature.manual_desc" = "使用精密滑块微调红色、对比度和饱和度。";
+"studio.feature.auto" = "AI 自动校正";
+"studio.feature.auto_desc" = "自动色彩分析与水下校正。";
+"studio.feature.depth" = "基于深度的校正";
+"studio.feature.depth_desc" = "使用您的潜水日志数据进行基于物理的校正。";
+
+/* Photo Editor */
+"photo.mode.auto" = "自动";
+"photo.mode.manual" = "手动";
+"photo.mode.depth" = "深度";
+"photo.water.tropical" = "热带";
+"photo.water.temperate" = "温带";
+"photo.water.cold_green" = "冷/绿水";
+"photo.water.murky" = "浑浊";
+"photo.water.deep_blue" = "深蓝";
+"photo.water_type" = "水体类型";
+"photo.water_type.auto" = "AI 自动";
+"photo.water_type.manual" = "手动";
+"photo.slider.red" = "红色还原";
+"photo.slider.contrast" = "对比度";
+"photo.slider.saturation" = "饱和度";
+"photo.slider.color_temp" = "色温";
+"photo.slider.dehaze" = "去雾";
+"photo.slider.clarity" = "清晰度";
+"photo.slider.brightness" = "亮度";
+"photo.slider.green" = "绿色";
+"photo.slider.blue" = "蓝色";
+"photo.slider.intensity" = "强度";
+"photo.enhancement_style" = "增强风格";
+"photo.intensity.natural" = "自然";
+"photo.intensity.balanced" = "均衡";
+"photo.intensity.enhanced" = "增强";
+"photo.intensity.natural_desc" = "自然纪实风格 — 如您肉眼所见";
+"photo.intensity.balanced_desc" = "适度色彩增强 — 细微改善";
+"photo.intensity.enhanced_desc" = "明显色彩恢复 — 水下色彩增强";
+"photo.reset" = "全部重置";
+"photo.original" = "原图";
+"photo.corrected" = "已校正";
+"photo.compare" = "对比";
+"photo.export" = "导出";
+"photo.export_success" = "照片导出成功";
+"photo.delete" = "删除";
+"photo.done" = "完成";
+"photo.cancel" = "取消";
+"photo.pro_hint" = "使用 DiveCore Pro 解锁高级滑块";
+"photo.compare.title" = "前后对比";
+"photo.compare.before" = "之前";
+"photo.compare.split" = "分屏";
+"photo.compare.after" = "之后";
+"photo.analysis.title" = "AI 分析";
+"photo.depth.select_log" = "关联潜水日志";
+"photo.depth.no_logs_title" = "还没有潜水日志";
+"photo.depth.no_logs_message" = "基于水深的校正会使用已记录潜水的水深。请先用 Apple Watch 记录一次潜水，再在这里关联。";
+"photo.depth.absorbed" = "已吸收";
+"photo.depth.red_absorbed_fmt" = "红色已吸收：%@";
+"photo.depth.shallow" = "色彩损失极小";
+"photo.depth.red_loss" = "红色开始衰减";
+"photo.depth.orange_loss" = "橙色/红色丢失";
+"photo.depth.yellow_loss" = "黄色/红色丢失";
+"photo.depth.deep_blue" = "蓝色主导";
+"photo.error.load_failed" = "加载图像失败";
+"photo.error.export_failed" = "导出失败";
+"photo.error.save_to_photos_failed" = "保存到照片失败";
+
+/* Watermark */
+"photo.watermark.title" = "DiveCore 水印";
+"photo.watermark.style.minimal" = "极简";
+"photo.watermark.style.detailed" = "详细";
+"photo.watermark.style.logoOnly" = "标志";
+"photo.watermark.style.diveLogCard" = "潜水卡片";
+"photo.watermark.logo_toggle" = "标志";
+
+/* Studio Sections */
+"studio.section.photo" = "照片 AI 编辑";
+"studio.section.video" = "视频 AI 编辑";
+"studio.batch" = "批量";
+"studio.import_photo" = "导入照片";
+"studio.import_video" = "导入视频";
+"studio.video_empty_desc" = "导入水下视频并应用 AI 色彩校正。";
+"studio.title" = "DiveCore Studio";
+"studio.before" = "之前";
+"studio.after" = "之后";
+"studio.delete_confirm_title" = "删除项目？";
+"studio.delete_confirm" = "删除";
+"studio.delete_cancel" = "取消";
+"studio.delete_confirm_message" = "此项目将被永久删除。";
+
+/* Photo Editor — Additional */
+"photo.slider.denoise" = "降噪";
+"photo.upscale" = "放大";
+"photo.ai_auto" = "AI 自动";
+
+/* Video Editor */
+"video.title" = "视频编辑";
+"video.preview_frame" = "预览帧";
+"video.ai_auto" = "AI 自动";
+"video.reset" = "重置";
+"video.output_resolution" = "输出分辨率";
+"video.export" = "导出视频";
+"video.export_success" = "导出完成 — 已保存到照片";
+"video.export_success_local" = "导出完成 — 已保存在 DiveCore Studio";
+"video.play_original" = "原片";
+"video.play_exported" = "播放已校正";
+"video.status.exported" = "已导出";
+"video.status.processing" = "处理中";
+"video.status.failed" = "失败";
+"video.status.preparing" = "正在准备…";
+"video.status.frames" = "正在处理画面…";
+"video.status.audio" = "正在复制音频…";
+"video.status.finalizing" = "正在完成…";
+"video.status.complete" = "完成";
+
+/* Batch Processing */
+"batch.title" = "批量处理";
+"batch.header" = "批量 AI 处理";
+"batch.subtitle" = "选择照片并批量应用校正";
+"batch.upscale" = "放大";
+"batch.watermark" = "水印";
+"batch.processing" = "处理中…";
+"batch.queue" = "队列";
+"batch.clear" = "清除";
+"batch.select_photos" = "选择照片";
+"batch.empty" = "Studio 中没有照片。请先导入照片。";
+"batch.status.queued" = "排队中";
+"batch.status.processing" = "处理中…";
+"batch.status.completed" = "已完成";
+"batch.status.failed" = "失败：%@";
+
+/* iCloud Backup Settings */
+"cloud.nav_label" = "iCloud 潜水日志备份";
+"cloud.nav_subtitle" = "在重新安装和更换设备时备份、同步和恢复潜水日志。";
+"cloud.nav_title" = "iCloud 备份";
+"cloud.status_title" = "Apple 账户备份";
+"cloud.status_on" = "您的潜水日志可通过您的 Apple 账户进行备份和恢复。";
+"cloud.status_off" = "iCloud 备份已关闭。潜水日志仅存储在此 iPhone 本地。";
+"cloud.status_unavailable" = "iCloud 不可用。请检查 Apple ID 和 iCloud 云盘设置。";
+"cloud.label_signed_in" = "已登录";
+"cloud.signed_in_apple_account" = "Apple 账户";
+"cloud.label_backup" = "备份";
+"cloud.label_last_backup" = "上次备份";
+"cloud.label_local_logs" = "本地日志";
+"cloud.value_enabled" = "已启用";
+"cloud.value_off" = "关闭";
+"cloud.value_never" = "从不";
+"cloud.section_controls" = "备份控制";
+"cloud.toggle_use" = "使用 iCloud 备份";
+"cloud.toggle_desc" = "确保潜水日志在重新安装后和在新 iPhone 上可恢复。";
+"cloud.msg_enabled" = "iCloud 备份已启用。";
+"cloud.msg_disabled" = "iCloud 备份已禁用。日志仅保留在本地。";
+"cloud.btn_syncing" = "同步中…";
+"cloud.btn_backup_now" = "立即备份";
+"cloud.btn_backup_desc" = "将当前日志和删除标记上传到 iCloud。";
+"cloud.section_restore" = "恢复";
+"cloud.btn_restore_merge" = "恢复并合并";
+"cloud.btn_restore_merge_desc" = "将本地日志与 iCloud 合并，并按日志 ID 去重。";
+"cloud.btn_restore_replace" = "用 iCloud 替换本地";
+"cloud.btn_restore_replace_desc" = "在此 iPhone 上以 iCloud 副本作为准则。";
+"cloud.alert_merge_title" = "与 iCloud 日志合并？";
+"cloud.alert_merge_msg" = "本地日志将与 iCloud 日志合并。重复的 ID 会被去重，已删除的日志保持删除状态。";
+"cloud.alert_replace_title" = "替换本地日志？";
+"cloud.alert_replace_msg" = "此操作将用 iCloud 副本替换本地日志。在 iCloud 中追踪的已删除条目仍保持删除状态。";
+"cloud.alert_cancel" = "取消";
+"cloud.alert_merge" = "合并";
+"cloud.alert_replace" = "替换";
+"cloud.section_privacy" = "隐私";
+"cloud.privacy_desc" = "潜水日志、报告、删除标记和资料元数据存储在您的私人 iCloud 数据库中。数据范围限定于您的 Apple 账户，不会与其他用户共享。";
+"cloud.msg_initial_sync" = "初始 iCloud 同步已完成。";
+"cloud.msg_backup_done" = "备份已于 %@ 完成。";
+"cloud.msg_unavailable" = "iCloud 备份不可用。";
+"cloud.msg_backup_failed" = "备份失败。请检查您的网络后重试。";
+"cloud.msg_sync_in_progress" = "同步正在进行中，请稍后重试。";
+
+/* v4.0.8 (audit fixes M5/M7/iPhone UX/U8) */
+"settings.mail_not_configured" = "此设备未配置邮件。请将反馈发送至 support@furyus.dev";
+"delete_account.failed_retry" = "重试";
+"home.status.syncing" = "同步中";
+"home.status.synced" = "已同步";
+"home.status.local_only" = "仅本地";
+/* v1.1.2 (2026-06) localonly-chip-actionable: LOCAL ONLY 칩 탭 → iCloud 백업 설정 이동 힌트 */
+"home.status.local_only.hint" = "轻点两下以设置 iCloud 备份";
+"home.status.offline" = "离线";
+"home.status.sync_failed" = "同步失败";
+"home.cloud_error.retry" = "重试";
+/* v1.1.2 (2026-06) classified cloud-error copy — transient(network) shown calmly, never the raw CKError */
+"cloud.error.transient" = "已保存在此 iPhone 上 — 恢复联网后将自动备份。";
+"cloud.error.auth" = "登录 iCloud 以备份您的潜水日志。";
+"cloud.error.quota" = "您的 iCloud 存储空间已满。请释放空间以继续备份。";
+"cloud.error.generic" = "备份遇到问题。您的日志已安全保存在此 iPhone 上；请稍后重试。";
+"cloud.error.account" = "无法连接 iCloud。请确认已登录且 iCloud 有可用空间，然后重试。";
+"cloud.error.empty_cloud" = "iCloud 中还没有已备份的日志，已取消替换。你本机的日志已保留。";
+"general.close" = "关闭";
+"restore.taking_longer" = "耗时比预期更长 — 正在后台继续";
+
+/* DebugLogs view (M3 cleanup) */
+"debuglogs.nav_title" = "调试日志";
+"debuglogs.delete_all_title" = "删除全部日志？";
+"debuglogs.delete_all_button" = "全部删除";
+"debuglogs.delete_all_confirm_format" = "此操作将永久删除全部 %d 个调试日志文件。";
+"debuglogs.section_title" = "潜水传感器日志";
+"debuglogs.files_count_format" = "%d 个文件 · %@";
+"debuglogs.section_explanation" = "每次潜水后会自动从 Apple Watch 发送 CSV 日志。轻点日志即可分享以供分析。";
+"debuglogs.empty_title" = "暂无调试日志";
+"debuglogs.empty_subtitle" = "用您的 Apple Watch 完成一次潜水后，日志将显示在此处。";
+"cloud.msg_restore_unavailable" = "iCloud 恢复不可用。";
+"cloud.msg_restore_failed" = "恢复失败。您的本地数据保持不变。请检查您的网络后重试。";
+"cloud.msg_merge_done" = "本地和 iCloud 日志已成功合并。";
+"cloud.msg_replace_done" = "本地日志已替换为 iCloud 副本。";
+
+/* Dive Log Detail — Photos */
+"log.photos" = "照片";
+
+/* Gas Card */
+"gas.pressure" = "压力";
+
+/* Watch Standalone Settings */
+"settings.watch_standalone_title" = "手表设置";
+"settings.watch_gas_type" = "气体类型";
+"settings.watch_volume" = "容积";
+"settings.watch_start_pressure" = "起始压力";
+"settings.watch_tank" = "气瓶";
+"settings.watch_crown_hint" = "使用数码表冠调整数值";
+"settings.watch_ppo2_max" = "ppO2 最大值";
+"settings.watch_conservatism" = "保守度";
+"settings.watch_conservatism_footer" = "保守设置会缩短免减压极限、延长停留";
+"settings.watch_save_close" = "保存并关闭";
+
+/* Dive Score — Accessibility labels (color-blind friendly) */
+"dive_score.label.excellent" = "优秀";
+"dive_score.label.good" = "良好";
+"dive_score.label.caution" = "注意";
+"dive_score.label.warning" = "警告";
+
+/* v1.2 (2026-06 UX) — Score disclaimer (statistical metric, not a safety rating) */
+"dive_score.disclaimer" = "统计指标 — 并非安全评级";
+
+/* Dive Report — score breakdown hint */
+"dive_report.score_breakdown_hint" = "轻点查看评分细分";
+
+/* Home — Hero CTA when report is nil */
+"home.hero.tap_to_analyze" = "轻点以开始 AI 分析";
+"home.hero.trend_title" = "近期潜水评分";
+
+/* Settings — saved toast */
+"settings.saved_toast" = "设置已保存";
+
+/* v3.3/v3.4 — Common Actions */
+"common.cancel" = "取消";
+"common.i_understand" = "我已了解";
+"common.reset" = "重置";
+
+/* v3.3/v3.4 — Alert Dialogs */
+"alert.reset_defaults.title" = "恢复默认值？";
+"alert.reset_defaults.body" = "此操作将把所有设置恢复为默认值。您的潜水日志和资料数据将被保留。";
+"alert.ppo2_toxicity.title" = "氧中毒风险";
+"alert.ppo2_dive.body" = "ppO2 1.50 以上已超出休闲潜水极限。\n氧中毒可能在水下引发中枢神经系统抽搐 — 仅限有经验的技术潜水员使用。";
+
+/* v3.3/v3.4 — Settings Warnings */
+"settings.ppo2.dive_warning" = "氧中毒风险 — 仅限有经验的潜水员";
+"home.trend_header" = "表现趋势";
+"batch.warn.downscaled" = "为内存安全已缩小输入";
+"batch.warn.upscale_reduced" = "为内存安全已将放大降至 %@";
+"batch.warn.photos_denied" = "仅保存在本地 — 照片权限被拒绝";
+
+/* Cert levels — display labels (v5 r 2026-05-29; stored tag stays English) */
+"cert.open_water" = "开放水域";
+"cert.advanced" = "进阶开放水域";
+"cert.rescue" = "救援潜水员";
+"cert.divemaster" = "潜水长";
+"cert.instructor" = "教练";
+
+/* v2.0 — 프리다이빙 완성(DNF/스타일/랩 거리/길게 누르기/세션 시간) */
+"freedive.discipline.dnf" = "动态无蹼 (DNF)";
+"freedive.style.cwt" = "CWT — 恒定配重";
+"freedive.style.cwtb" = "CWTB — 双蹼";
+"freedive.style.fim" = "FIM — 攀绳下潜";
+"freedive.set.depth_style" = "深度项目类型";
+"freedive.set.pool_length" = "泳池长度";
+"freedive.session.span" = "训练时间";
+"freedive.session.dive_total" = "总潜水时间";
+"freedive.session.rest_total" = "总休息时间";
+"share.freedive_discipline" = "项目";
+"unit.bpm" = "bpm";
+"unit.hour_short" = "小时";
+"paywall.purchase_pending_title" = "等待批准";
+"cert.none" = "无";
+
+// ── Phase 2 (Pressure Slate): 4탭 IA · Today · Me ──
+"tab.today" = "今天";
+"tab.me" = "我的";
+"me.studio_library" = "项目库";
+"me.studio_library_desc" = "Studio 照片和视频项目";
+"today.hero.watch_title" = "Apple Watch 未就绪";
+"today.hero.watch_unpaired" = "手表 App 未连接。请检查配对和 App 安装。";
+"today.hero.watch_healthkit_off" = "HealthKit 已关闭，将不会记录深度。";
+"today.hero.watch_cta" = "打开设置";
+"today.watch_update.title" = "请在 Apple Watch 上打开 DiveCore";
+"today.watch_update.body" = "这部 iPhone 尚未收到手表上 DiveCore 的最新版本信息。请在手表上打开一次 DiveCore。如果手表上的 App Store 提供 DiveCore 更新，请先安装。";
+"today.hero.sync_pending_format" = "%d 个项目等待从手表同步";
+"today.latest_dive" = "最近潜水";
+
+// ── Phase 3 (Pressure Slate): 데이터 출처 표기 ──
+"provenance.full_record" = "完整记录";
+"provenance.partial" = "部分测量";
+"provenance.estimated_summary" = "根据摘要估算";
+"provenance.short.partial" = "部分";
+"provenance.short.summary" = "摘要";
+"provenance.estimated_tag" = "估算";
+"provenance.temp_source_note" = "来源未记录 · 传感器或估算";
+"provenance.synthetic_report" = "根据摘要合成 — 无实测曲线，因此不显示心率、压力和上升风险项目。";
+// v2.1 (오너 결정 2026-09-21): '부분 측정' 뱃지를 탭하면 펼쳐지는 '이 다이빙에 없는 기록'
+"provenance.detail.title" = "本次潜水未记录的项目";
+"provenance.missing.route" = "水下路线";
+"provenance.missing.route.hint" = "未收到来自手表的逐秒路线记录。本次潜水由旧版本记录，或其详细记录未完成传输。";
+"provenance.missing.entry_gps" = "入水点 GPS";
+"provenance.missing.entry_gps.hint" = "入水时未获得定位。如果手表 App 的位置权限已关闭，此项将始终为空。";
+"provenance.missing.water_temp" = "水温";
+"provenance.missing.water_temp.hint" = "本次潜水未收到水温读数。";
+"provenance.missing.gf" = "保守度 (GF) 设置";
+"provenance.missing.gf.hint" = "未收到潜水时使用的 GF 值。本次潜水由旧版本记录，或其详细记录未完成传输。";
+"provenance.detail.footer" = "深度、时间等已记录的数值仍为实测值。本次潜水仅缺少以上项目。";
+"provenance.detail.a11y_hint" = "轻点两下以显示本次潜水未记录的项目";
+
+// ── Phase 5 (Pressure Slate): Dive Brief ──
+"plan.brief.title" = "潜水简报";
+"plan.brief.desc" = "将当前计划（深度、时间、气体、GF 快照）作为简报卡发送到手表 Ready 屏幕。仅显示 — 不会更改手表设置。";
+"plan.brief.send" = "发送简报到手表";
+"plan.brief.sent" = "已发送 — 等待手表确认";
+"plan.brief.queued" = "离线 — 连接后自动送达";
+"plan.brief.acked" = "手表已确认接收";
+
+// ── P1-5: Dive Brief 게이팅 ──
+"plan.brief.failed" = "发送失败 — 检查配对/安装";
+"plan.brief.blocked" = "超出 NDL/MOD 的计划无法发送 — 请调整计划。";
+"plan.brief.gas_confirm" = "此计划存在气量不足警告。仍要发送到手表吗？";
+"plan.brief.gas_confirm_send" = "已确认 — 发送";
+
+// ── v1.1.7 (2026-08): Planner — PADI RDP (metric) ──
+"planner.nitrox_ead_note" = "高氧按等效空气深度（EAD）查空气 RDP 表。请同时核对上方的 MOD。";
+"planner.repetitive_dive" = "重复潜水";
+"planner.repetitive_desc" = "计入上一次潜水的剩余氮（RDP 表 2·3）。假定两次潜水使用相同气体。";
+"planner.previous_depth" = "上一潜深度";
+"planner.previous_time" = "上一潜水底时间";
+"planner.surface_interval" = "水面休息时间";
+"planner.group_after_dive1" = "第一潜结束组别";
+"planner.group_after_si" = "休息后组别";
+"planner.rnt" = "剩余氮时间（RNT）";
+"planner.adjusted_ndl" = "调整后免减压极限";
+"planner.no_residual" = "水面休息超出表格范围，无剩余氮。按新潜水计算。";
+"planner.warn_prev_exceeds_ndl" = "上一潜超出 RDP 免减压极限，无法确定压力组别";
+"planner.pressure_group" = "压力组别";
+"planner.total_bottom_time" = "总水底时间";
+"planner.rdp_basis" = "基于 PADI 休闲潜水计划表（RDP，公制）— 深度与时间按 RDP 规则向上取整。适用于海平面至海拔 300 米。仅供事前计划参考，实际潜水请以潜水电脑为准。 手表使用 Bühlmann ZHL-16C（含保守度设置）计算，同一计划下免减压时间可能更短——此时请以手表为准。";
+"planner.warn_depth_beyond_rdp" = "深度超出 RDP 表范围（最大 42 米）";
+"planner.warn_repetitive_depth_limit" = "RDP：重复潜水最深 40 米";
+"planner.warn_repetitive_not_permitted" = "RDP：此压力组别不允许在该深度重复潜水 — 延长休息或计划更浅";
+"planner.emergency_deco_short" = "RDP 紧急规则（超出 ≤ 5 分钟）：%@ 停留 8 分钟，之后 6 小时内禁止潜水";
+"planner.emergency_deco_long" = "RDP 紧急规则（超出 > 5 分钟）：%@ 停留 15 分钟（气量允许时），之后 24 小时内禁止潜水";
+"planner.warn_min_si_wx" = "RDP：若计划一天进行 3 次或以上潜水，压力组别 W/X 至少需要 1 小时水面休息";
+"planner.warn_min_si_yz" = "RDP：若计划一天进行 3 次或以上潜水，压力组别 Y/Z 至少需要 3 小时水面休息";
+"planner.warn_42m_emergency" = "RDP：42 米仅限紧急情况 — 请计划 40 米或更浅";
+"planner.safety_stop_required" = "必须安全停留 — %1$@ 3 分钟（RDP：距极限 3 个组别以内，或 %2$@ 及更深）";
+"planner.info_rdp_rules" = "RDP 假定方形剖面且上升速度不超过 %1$@。寒冷或费力的潜水请按加深 %2$@ 计划。";
+"planner.ead_format" = "EAD %@ → RDP %@ 列";
+"planner.rdp_depth_format" = "采用 RDP %@ 列";
+"planner.continuous_column_format" = "连续潜水 — 采用较深一次潜水的 RDP %@ 列";
+"planner.continuous_dive" = "水面休息不足 10 分钟 — RDP 将两次潜水视为一次连续潜水计算（水底时间相加，取更深的深度）";
+
+
+// MARK: - 계정 소유권 잠금 화면 (v1.1.7 지역화)
+"account.locked.title" = "潜水数据已受保护";
+"account.locked.other_owner" = "本设备的潜水数据归另一个 Apple 账户所有。使用该账户登录即可打开。";
+"account.locked.unresolved_legacy" = "现有潜水数据无法安全关联到此 Apple 账户，已原样保留。请使用原账户登录，或联系支持。";
+"account.locked.generic" = "当前账户无法打开本设备的潜水数据。";
+"account.locked.sign_out" = "退出登录";
+"account.locked.claim_confirm_body" = "仅当这台 iPhone 上的潜水记录属于你时才执行。不会删除任何内容，数据将在此账户下可读并可同步。";
+"account.locked.claim_confirm_title" = "将这些数据关联到当前账户？";
+"account.locked.claim" = "这是我的数据 — 关联到此账户";
+
+// v2.0 (감사): 3D 경로 재생 컨트롤 VoiceOver 라벨
+"a11y.play" = "播放";
+"a11y.pause" = "暂停";
+"a11y.playback_speed" = "播放速度";
+"a11y.playback_position" = "播放位置";
+"settings.sync_requested" = "已发送到 Apple Watch";
+
+
+/* ── App Intents / Siri / 바로가기 (v2.0 감사) ────────────────────────────
+   LocalizedStringResource·IntentDescription은 **리터럴 자체를 키로** 메인 번들에서 찾는다.
+   그 키가 .strings에 없어서 14개 로케일 전부 영어로 노출됐다. 키는 영어 원문 그대로 둔다. */
+"Start Dive Computer" = "启动潜水电脑";
+"Opens the DiveCore app. Start the actual dive on your watch." = "打开 DiveCore 应用。请在手表上开始实际潜水。";
+"Diving" = "潜水";
+"Start your dive on the Apple Watch — press the Action Button or open DiveCore there." = "请在 Apple Watch 上开始潜水 — 按下操作按钮，或在手表上打开 DiveCore。";
+"How to End a Dive" = "如何结束潜水";
+"Explains how to end a dive. Dives can only be ended on the watch — this cannot end one remotely." = "说明如何结束潜水。只能在手表上结束，无法远程结束。";
+"This can’t end an active dive. End it on your Apple Watch: at the surface, press and hold the Digital Crown to release Water Lock — that ends the dive. While a decompression obligation is still owed, the dive keeps running." = "这无法结束进行中的潜水。请在 Apple Watch 上结束 — 在水面按住数码表冠解除防水锁定，潜水即结束。若仍有减压义务，潜水会继续。";
+"Quick Start Dive" = "快速开始潜水";
+"Opens the app. Start the actual dive on your watch." = "打开应用。请在手表上开始实际潜水。";
+"Dive Mode" = "潜水模式";
+"Start Dive" = "开始潜水";
+"Scuba Diving" = "水肺潜水";
+"Start your dive on the Apple Watch (Action Button or the app)." = "请在 Apple Watch 上开始潜水（操作按钮或应用）。";
+
+/* v2.0 전체 감사: 하드코딩 영어 정정 */
+"cloud.error.foreign_owner" = "iCloud 数据的所有者与已登录的 Apple 账户不一致。为保护双方数据，备份已暂停。";
+
+/* v2.0 전체 감사: 1일권은 비갱신 상품 — '자동 갱신' 문구와 분리 */
+"subscription.status_daypass_desc" = "%@ 到期 · 不自动续订";
+
+/* v2.0 전체 감사: 임포트 실패가 조용히 버려지던 것 — 사용자 피드백 */
+"studio.import_failed_title" = "导入失败";
+"studio.import_failed_photos" = "有 %d 张照片未能保存。请检查设备可用空间后重试。";
+"studio.import_failed_video" = "视频未能保存。请检查设备可用空间后重试。";
+"studio.import_failed_video_load" = "无法从图库载入视频。如果视频存储在 iCloud 中，请检查网络连接后重试。";
+"studio.importing_video" = "正在导入视频…";
+
+/* v2.0 전체 감사: 배치·영상 처리 상태·오류가 하드코딩 영어였다 */
+"batch.summary_fmt" = "完成 %1$d，失败 %2$d";
+"batch.err.load_original" = "无法加载原图";
+"batch.err.correction" = "校正失败";
+"batch.err.save" = "保存失败";
+"batch.warn.photos_export" = "仅保存在应用内 — 导出到「照片」失败";
+"video.err.no_track" = "未找到视频轨道";
+"video.err.reader" = "无法准备视频读取";
+"video.err.writer" = "无法准备视频写入";
+"video.err.dimensions" = "视频尺寸无效";
+"video.err.duration" = "无法读取视频时长";
+"video.err.frame" = "无法处理视频画面";
+"video.err.encode" = "无法写入视频";
+"video.err.processing_fmt" = "处理失败：%@";
+"video.err.cancelled" = "已取消处理";
+"video.err.original_missing" = "未找到原始视频";
+"video.err.photos_save_fmt" = "无法保存到「照片」：%@";
+"video.err.export_cancelled" = "已取消导出";
+"video.err.export_interrupted" = "DiveCore 离开了屏幕，导出已停止。请在导出完成前保持 App 打开，然后重试。";
+"video.err.busy" = "另一个视频仍在导出。请等待完成后重试。";
+
+/* 2.2 lane F */
+"me.diver_card_desc" = "在潜店出示的证书与潜水经历";
+"diver_card.title" = "潜水员卡";
+"diver_card.no_name" = "未设置姓名";
+"diver_card.no_cert" = "未设置证书";
+"diver_card.cert_number" = "证书编号";
+"diver_card.cert_date" = "取证日期";
+"diver_card.present" = "全屏显示";
+"diver_card.share" = "分享潜水员卡";
+"diver_card.edit_title" = "编辑潜水员卡";
+"diver_card.field.cert_number" = "证书编号";
+"diver_card.field.cert_date" = "取证日期";
+"diver_card.fields_local_note" = "姓名和证书会同时更新到个人资料。证书编号和取证日期保存在这台 iPhone 上，不会与 iCloud 同步。";
+"diver_card.photos_section" = "证书照片";
+"diver_card.photo_front" = "正面";
+"diver_card.photo_back" = "背面";
+"diver_card.photo_add" = "添加照片";
+"diver_card.photo_replace" = "更换";
+"diver_card.photo_remove" = "移除照片";
+"diver_card.photo_remove_short" = "移除";
+"diver_card.photo_view" = "全屏查看照片";
+"diver_card.photo_save_failed_title" = "无法添加照片";
+"diver_card.photo_save_failed" = "无法载入或保存照片。请检查 iPhone 的可用存储空间后重试。";
+"diver_card.photo_remove_failed_title" = "无法移除照片";
+"diver_card.photo_remove_failed" = "照片未能删除，仍保存在这台 iPhone 上。请重试。";
+"diver_card.photos_local_note" = "证书照片会缩小后保存在这台 iPhone 上，并包含在 iPhone 备份中，因此用该备份恢复的新 iPhone 上仍会保留。它们不会通过 DiveCore 的 iCloud 同步上传。";
+"diver_card.history_section" = "潜水经历";
+"diver_card.stat.scuba_dives" = "水肺潜水次数";
+"diver_card.stat.bottom_time" = "总潜水时间";
+"diver_card.stat.deepest" = "最大深度";
+"diver_card.stat.last_dive" = "最近一次潜水";
+"diver_card.freedive_section" = "自由潜水";
+"diver_card.stat.freedive_sessions" = "场次";
+"diver_card.pb.depth" = "最佳深度";
+"diver_card.pb.static" = "最佳静态闭气";
+"diver_card.pb.distance" = "最佳动态闭气";
+"diver_card.no_dives" = "尚无潜水记录";
+"diver_card.history_disclaimer" = "潜水经历根据 DiveCore 中记录的潜水计算。此卡并非官方证书，请随身携带培训机构的证书卡或电子证书。";
+"diver_card.share_include_photos" = "包含照片";
+"diver_card.share_include_photos_desc" = "将头像和证书照片加入分享图片。默认关闭。";
+"log.mode_all" = "全部潜水";
+"log.mode_trips" = "旅行";
+"log.mode_picker" = "日志视图";
+"trip.untitled_format" = "%@旅行";
+"trip.stat.dives" = "潜水";
+"trip.stat.bottom_time" = "潜水时间";
+"trip.rename" = "重命名旅行";
+"trip.rename_placeholder" = "旅行名称";
+"trip.rename_reset" = "使用自动名称";
+"trip.rename_message" = "留空则使用自动名称。旅行名称保存在这台 iPhone 上，不会与 iCloud 同步。";
+"trip.dives_section" = "潜水";
+"trip.a11y_hint" = "查看此旅行中的潜水";
+
+/* 2.2 lane A */
+"settings.group_data" = "数据";
+"export.entry" = "导出与导入";
+"export.entry_desc" = "将潜水导出为 CSV、UDDF 或 JSON · 导入 UDDF 文件";
+"export.title" = "导出与导入";
+"export.section.format" = "格式";
+"export.format.csv" = "CSV（电子表格）";
+"export.format.csv_desc" = "每次潜水一行，可在 Excel、Numbers 或 Google 表格中打开。";
+"export.format.uddf" = "UDDF";
+"export.format.uddf_desc" = "适用于 Subsurface 等其他潜水日志，包含深度曲线。";
+"export.format.json" = "完整导出（JSON）";
+"export.format.json_desc" = "每条潜水日志中的所有数值，包括深度曲线。仅供存档，DiveCore 无法重新导入。";
+"export.section.scope" = "潜水";
+"export.scope.all" = "全部潜水";
+"export.scope.range" = "日期范围";
+"export.range.from" = "开始";
+"export.range.to" = "结束";
+"export.include_imported" = "包括导入的潜水";
+"export.action" = "导出";
+"export.note.csv" = "数值采用公制单位（m、°C、bar）。若未输入压力表读数，结束压力和 SAC 为估算值，可在 pressure_source 和 sac_source 列中查看。";
+"export.note.uddf" = "仅当你输入了压力表读数时才会包含气瓶压力。泳池自由潜（STA、DYN、DNF）不包含在内，请使用 CSV 或完整导出。";
+"export.note.json" = "DiveCore 日志中所有数值的副本，包括深度曲线和标记。此文件无法重新导入 DiveCore：在新 iPhone 上使用同一 Apple ID 登录后，日志会从你的 iCloud 备份中恢复。不包含 AI 报告和照片。";
+"export.error_title" = "导出失败";
+"export.error_message" = "无法创建文件。请确认 iPhone 有可用存储空间，然后重试。";
+"export.single_title" = "导出此次潜水";
+"export.paywall_entry" = "导出我的潜水日志";
+"import.section" = "导入";
+"import.action" = "导入 UDDF 文件";
+"import.action_desc" = "来自 Subsurface 或其他潜水电脑";
+"import.footer" = "导入的潜水会带“已导入”标记显示在潜水日志中。它们只保存在这台 iPhone 上，不会同步到 iCloud 或发送到手表，DiveCore 也不会将其用于飞行限制、NDL 或 AI 分析。";
+"import.delete_all_fmt" = "删除全部导入的潜水（%d）";
+"import.delete_all_title" = "要删除全部导入的潜水吗？";
+"import.delete_all_message" = "导入的潜水将从这台 iPhone 中移除。用 DiveCore 记录的潜水不受影响。此操作无法撤销。";
+"import.result_title" = "导入完成";
+"import.result_nothing_title" = "没有可导入的新潜水";
+"import.result.incomplete" = "文件意外中断，之后的潜水未能读取。";
+"import.result.where" = "它们显示在潜水日志末尾，带有“已导入”标记。";
+"import.error_title" = "无法导入此文件";
+"import.error.unreadable_file" = "DiveCore 无法打开此文件。请先将它存储到这台 iPhone 的“文件”App 中，然后重试。";
+"import.error.too_large" = "文件太大，无法导入。请分批导出较少的潜水后重试。";
+"import.error.not_xml" = "无法读取此文件。文件可能已损坏，或不是 UDDF 潜水日志。";
+"import.error.not_uddf" = "这不是 UDDF 潜水日志。请在 Subsurface 中以 UDDF 格式导出潜水，然后导入该文件。";
+"import.error.no_dives" = "此 UDDF 文件不包含任何潜水。";
+"imported.badge" = "已导入";
+"imported.section_title" = "导入的潜水";
+"imported.detail_title" = "导入的潜水";
+"imported.notice" = "此潜水为存档而导入。DiveCore 不会将其用于飞行限制、NDL 或 AI 分析；它只保存在这台 iPhone 上，不会同步到 iCloud 或发送到手表。";
+"imported.delete_title" = "要删除这次导入的潜水吗？";
+"imported.delete_message" = "它将从这台 iPhone 中移除。原始文件不会改变。";
+"imported.source_title" = "来源";
+"imported.source_file_fmt" = "%1$@ · 导入于 %2$@";
+"export.note.uddf_single" = "仅当你输入了压力表读数时才会包含气瓶压力。";
+"export.uddf_skipped_title" = "部分训练未包含在内";
+"export.uddf_skipped_hint" = "UDDF 无法保存静态、动态训练或没有深度曲线的训练。CSV 和完整导出包含所有训练。";
+"import.error.not_ready" = "潜水日志仍在加载，请稍后再试。";
+
+/* 2.2 lane D */
+/* 다이빙 디스플레이 — 테크니컬 히어로 하단 바 3칸 선택 */
+"display.bar.section" = "底部栏";
+"display.bar.desc" = "选择技术界面网格下方三个位置显示的内容。";
+"display.bar.fixed_note" = "深度、NDL、TTS、STOP AT、上升速率和警报无法隐藏或移动。";
+"display.bar.slot_left" = "左";
+"display.bar.slot_center" = "中";
+"display.bar.slot_right" = "右";
+"display.bar.option.gas_mix" = "呼吸气体";
+"display.bar.option.none" = "无";
+"display.bar.time_note" = "潜水时间始终保留在底部栏中，让你在潜水时也能看到潜水时长。要移动它，请在其他位置选择“潜水时间”。";
+"display.bar.applies_after_dive" = "潜水期间发送的更改会在潜水结束后生效。";
+
+/* 2.2 lane C */
+// 프리다이빙 정보 알림 설정(FreediveAlertSettingsView)과 로그 상세의 잠수 분석(FreediveAnalysisCard).
+"freedive.alerts.header" = "自由潜水提醒";
+"freedive.alerts.depth" = "深度提醒";
+"freedive.alerts.time" = "潜水时间提醒";
+"freedive.alerts.rest" = "休息时间提醒";
+"freedive.alerts.interval" = "间隔";
+"freedive.alerts.rest_at" = "提醒时间";
+"freedive.alerts.depth_note" = "下潜时每经过一个新的间隔振动一次。到达目标深度时只响目标提醒。";
+"freedive.alerts.rest_note" = "这是你自己设定的计时器。开启休息过短警告时，提醒会等到建议休息时间也过去后才发出。";
+"freedive.alerts.note" = "仅供参考：手表会振动并短暂显示横幅，无需任何操作。这些提醒无法检测昏厥（blackout）——请务必与潜伴同行。更改从下一次训练开始生效。";
+"freedive.analysis.title" = "潜水分析";
+"freedive.analysis.col_turn" = "转身";
+"freedive.analysis.col_descent" = "下潜";
+"freedive.analysis.col_ascent" = "上升";
+"freedive.analysis.col_bottom" = "底部";
+"freedive.analysis.col_pace" = "配速";
+"freedive.analysis.deepest" = "最深转身";
+"freedive.analysis.avg_turn" = "平均转身深度";
+"freedive.analysis.avg_time" = "平均潜水时间";
+"freedive.analysis.avg_descent" = "平均下潜速度";
+"freedive.analysis.avg_ascent" = "平均上升速度";
+"freedive.analysis.avg_bottom" = "平均底部时间";
+"freedive.analysis.avg_hold" = "平均闭气";
+"freedive.analysis.avg_distance" = "平均距离";
+"freedive.analysis.best_pace" = "最佳配速";
+"freedive.analysis.avg_pace" = "平均配速";
+"freedive.analysis.note_depth" = "转身 = 最深点。底部 = 距最深点 10% 以内的区段。下潜速度从第一个记录点算到底部，上升速度从底部算到水面。";
+"freedive.analysis.note_pace_fmt" = "配速为每 %@ 所用时间，按趟数 × 泳池长度计算。平均配速按各次潜水的距离加权。";
+"freedive.analysis.note_resampled" = "≈ 表示屏幕变暗期间缺少部分每秒记录的潜水；这些潜水的时间已按实测潜水时长平均分配。";
+"freedive.analysis.note_incomplete" = "平均值不含标有 ⚠︎（提前结束）的潜水。";
+"freedive.analysis.note_incomplete_pace" = "平均值和最佳配速不含标有 ⚠︎（提前结束）的潜水。";
+
+/* 2.2 lane B */
+"log.o2.cns_end" = "潜水结束时 CNS 氧暴露";
+"log.o2.otu" = "OTU（本次潜水）";
+"log.o2.calculated_tag" = "计算值";
+"log.o2.calculated_note" = "根据记录的深度曲线和气瓶氧气比例（若未记录则视为空气）计算。不包含之前潜水残留的 CNS。";
+"log.o2.recorded_note" = "包含之前潜水残留的 CNS。按 NOAA 氧暴露限值计算。";
+
+/* 2.2 lane timezone — log detail time-zone line (which clock the dive time is shown in). %@ = zone label like "GMT+8" */
+"log.time_zone.dive_local_fmt" = "潜水地当地时间（%@）";
+"log.time_zone.estimated_fmt" = "时区 %@（估计）";
+"log.time_zone.unknown" = "时区未知 · 按此 iPhone 的时间显示";
+/* 2.2 lane timezone review — imported dive with no zone in the file: the file's own clock time is shown unchanged */
+"log.time_zone.unknown_as_imported" = "时区未知 · 按导入时的时间显示";
+
+/* 2.2 lane io */
+/* 가져온 다이브 CloudKit 동기화(ImportedDiveCloudSync.fieldsDeployed)가 켜진 뒤에만 쓰는 문구. 게이트가 꺼져 있는 동안은 기존 import.footer·imported.notice·import.delete_all_message·imported.delete_message가 사실이다(ImportedDiveSyncCopy). */
+"import.footer_synced" = "导入的潜水会带“已导入”标记显示在潜水日志中，并计入日志统计。开启 iCloud 备份时，它们会与其他潜水一起备份到 iCloud，但不会发送到手表。DiveCore 不会将其用于飞行限制、NDL、减压、CNS 氧暴露或 AI 分析。";
+"imported.notice_synced" = "此潜水为存档而导入。DiveCore 不会将其用于飞行限制、NDL、减压、CNS 氧暴露或 AI 分析。开启 iCloud 备份时，它会与其他潜水一起备份，但不会发送到手表。";
+"import.delete_all_message_synced" = "导入的潜水将从这台 iPhone 和你的 iCloud 备份中移除。用 DiveCore 记录的潜水不受影响。此操作无法撤销。";
+"imported.delete_message_synced" = "它将从这台 iPhone 和你的 iCloud 备份中移除。原始文件不会改变。";
+
+/* 2.2 wave1 tripscard (owner decisions 2026-09-27 §2·§10·§11) — BEGIN */
+"trip.suggestions_section" = "旅行建议";
+"trip.suggestion.question" = "要把这些潜水归为一次旅行吗？";
+"trip.suggestion.extend_format" = "要把这些潜水加入“%@”吗？";
+"trip.suggestion.accept" = "归为旅行";
+"trip.suggestion.accept_extend" = "加入";
+"trip.suggestion.dismiss" = "忽略";
+"trip.suggestion.note" = "建议来自时间（约 2 天内）和地点（约 100 公里内）相近的潜水。只有你接受后才会保存为旅行，已忽略的建议不会再次显示。";
+"trip.suggestion.a11y_hint" = "查看建议的潜水";
+"trip.suggestion.preview_title" = "旅行建议";
+"trip.new" = "新建旅行";
+"trip.add_dives" = "添加潜水";
+"trip.picker.select_dives" = "选择潜水";
+"trip.picker.move_note" = "如果选择属于其他旅行的潜水，它会被移到这次旅行。";
+"trip.picker.in_trip_format" = "属于“%@”";
+"trip.picker.none_available" = "没有可添加的潜水";
+"trip.remove_dive" = "从旅行中移除";
+"trip.split_here" = "从这里开始新旅行";
+"trip.merge_previous" = "与上一次旅行合并";
+"trip.merge_next" = "与下一次旅行合并";
+"trip.ungroup" = "取消旅行分组";
+"trip.ungroup_confirm_title" = "要取消这次旅行的分组吗？";
+"trip.ungroup_confirm_message" = "潜水记录仍保留在潜水日志中。这些潜水不会再被建议为旅行。";
+"trip.empty_title" = "还没有旅行";
+"trip.empty_message" = "DiveCore 会根据时间和地点相近的潜水建议旅行。你也可以自己创建旅行。";
+"trip.more_actions" = "旅行操作";
+"trip.gone" = "这次旅行已不存在";
+"diver_card.share_include_cert_number" = "包含证书编号";
+"diver_card.share_include_cert_number_desc" = "将证书编号加入分享图片。默认关闭，并会记住你上次的选择。";
+"diver_card.photos_cloud_note" = "证书照片会缩小后保存，并包含在 iPhone 备份中，因此换用新 iPhone 后仍会保留。开启 iCloud 备份时，也会存放在你的 iCloud 私有数据库里。";
+"trip.suggestion.question_one" = "要把这次潜水保存为一次旅行吗？";
+"trip.suggestion.extend_one_format" = "要把这次潜水加入“%@”吗？";
+"diver_card.share_photos_show_cert_number" = "证书照片上可能显示证书编号。";
+/* 2.2 wave1 tripscard — END */
+
+/* v2.2 cns 레인 (오너 결정 2026-09-27 §3) — CNS/OTU */
+"alarm.cns_caution_alert" = "CNS 80% 提前预警：振动和声音";
+"alarm.cns_caution_alert_note" = "80% 是 DiveCore 设定的保守提前预警阈值，不是毒性极限。关闭后仅停止振动和声音，手表上仍会显示。CNS 100% 警告无法关闭：它会一直显示到潜水结束，并且始终振动。";
+"log.o2.model_range_exceeded" = "本次潜水中 PPO₂ 超过 1.6 bar，超出了 CNS 模型范围。该时段的 CNS 仅按 1.6 bar 的速率计算，实际值可能更高。";
+
+/* 2.2 wave1 watchui (오너 결정 2026-09-27 §2 — 하단 바 HDG) */
+"display.bar.option.heading" = "航向 (HDG)";
+"display.bar.heading_note" = "HDG 显示指南针航向。航向不可靠时（例如定位权限已关闭或指南针需要校准）显示为 --。";
+
+/* 2.2 wave2 entitlement (오너 결정 §13): 구매 이력 없는 기본 보관함 배너 */
+"entitlement.archive_banner" = "未订阅 — 您仍可查看日志并导出数据";
+"entitlement.archive_banner_cta" = "开通 Pro";
+
+/* ==== 2.2 deviceaudit §15·§17 — begin ==== */
+"dive_mode.scuba_unavailable_watch" = "你的 Apple Watch 无法测量水肺潜水深度，因此无法使用水肺潜水电脑。需要 Apple Watch Ultra。";
+"log.no_fly.other_dive" = "当前的最短等待来自另一次潜水。";
+"settings.safety_emergency_number_invalid" = "请输入 2 到 20 位数字。在此之前将保留已保存的号码。";
+"settings.profile_partly_saved" = "部分更改未保存";
+"settings.profile_not_saved" = "未保存";
+/* ==== 2.2 deviceaudit §15·§17 — end ==== */
+
+/* 2.2 통합 w2 (기본 보관함 실행 안내) — 프로모 종료 정보 알림 */
+"entitlement.promo_ended.title" = "免费期已结束";
+"entitlement.promo_ended.message" = "无需订阅，您仍可查看日志和详情、导出数据并使用 iCloud 备份。新的 AI 报告、新的 Studio 项目以及在 Apple Watch 上开始新的潜水需要 DiveCore Pro。";
+
+/* datum 프로필 레인 (오너 결정 2026-09-27 §1.8 — 수온 띠) — BEGIN */
+"datum.profile.temp_none" = "此潜水曲线没有水温采样。";
+"datum.profile.temp_range_a11y" = "%1$@至%2$@";
+"datum.profile.at_time_a11y" = "潜水开始后 %@";
+"datum.profile.elapsed_axis" = "经过时间";
+"datum.profile.temp_gap_a11y" = "此时无记录";
+/* datum 프로필 레인 — END */
+
+/* 2.3 Datum (datum-watch 레인, 오너 결정 2026-09-27 §1.6) — 워치 클래식 재도안: 칸 값만 고른다(DatumClassicGate → UIRenewal.datumClassic 뒤, 2.2 Release ON). 그 플래그를 끄면 2.2(154)의 테마·색 선택이 돌아온다(오너 추가 결정 5). */
+"display.layout_classic_desc_datum" = "大号深度 · 细线网格";
+"display.section.classic_fields" = "底部字段";
+"display.classic_fields_desc" = "选择第一页底行显示的 3 个数值。这 3 个数值的颜色固定，仅随潜水状态变化。";

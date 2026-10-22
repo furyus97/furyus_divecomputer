@@ -1,0 +1,5 @@
+/* iPhone permission usage descriptions — English override (v5 r 2026-05-29) */
+"NSLocationWhenInUseUsageDescription" = "用于以附近地点名称标记您的潜水地点。";
+"NSPhotoLibraryAddUsageDescription" = "需要访问权限以将增强后的水下照片保存到您的照片图库。";
+/* v1.2 (2026-06 audit fix): was missing → English users saw the Korean base string for the profile-photo picker. */
+"NSPhotoLibraryUsageDescription" = "需要访问权限以从您的照片图库中选择头像照片。";

@@ -1,0 +1,35 @@
+/* No-Fly Live Activity / Dynamic Island labels — v1.1.4 (2026-06) */
+"TIME REMAINING" = "KALAN SÜRE";
+"NO FLY" = "UÇMA";
+"ACTIVE" = "ETKİN";
+"FINAL HOUR" = "SON SAAT";
+"MAX DEPTH" = "MAKS DERİNLİK";
+"DURATION" = "SÜRE";
+"min" = "dk";
+
+/* 2.2 lane E */
+"widget.min_wait.title" = "MİN. BEKLEME";
+"widget.min_wait.ends_fmt" = "Bitiş: %@";
+"widget.min_wait.ended" = "Min. bekleme bitti";
+"widget.min_wait.ended_at_fmt" = "Bitti: %@";
+"widget.min_wait.none" = "Kayıtlı bekleme yok";
+"widget.min_wait.gallery_name" = "Uçuş öncesi min. bekleme";
+"widget.min_wait.gallery_desc" = "Kayıtlı dalışlarınız için uçuş öncesi minimum beklemenin bitmesine kalan süre. Daha uzun beklemek daha tutucudur.";
+"widget.inline.min_wait" = "Min. bekleme";
+"widget.inline.min_wait_ended" = "Min. bekleme bitti";
+"widget.inline.min_wait_none" = "Kayıtlı bekleme yok";
+"widget.si.title" = "YÜZEY ARALIĞI";
+"widget.si.none" = "Kayıtlı dalış yok";
+"widget.si.over_48h" = "48 saatten fazla";
+"widget.si.gallery_name" = "Yüzey Aralığı";
+"widget.si.gallery_desc" = "Son tüplü dalışınızdan bu yana geçen süre ve o dalışın özeti.";
+"widget.inline.si" = "Yüzey";
+"widget.last_dive" = "Son dalış";
+"widget.compact.hours_fmt" = "%d sa";
+"widget.compact.under_hour" = "<1 sa";
+"widget.compact.over_48h" = ">48 sa";
+"widget.duration_min_fmt" = "%d dk";
+"MIN. WAIT ENDS IN" = "MİN. BEKLEME BİTİMİNE";
+"MIN. WAIT ENDED" = "MİN. BEKLEME BİTTİ";
+"MIN. ENDED" = "MİN. BİTTİ";
+"MIN. WAIT ENDS" = "BEKLEME SONU";

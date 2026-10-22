@@ -1,0 +1,1795 @@
+/* App */
+"app.name" = "DiveCore";
+"app.subtitle" = "Computer subacqueo intelligente";
+"app.tagline" = "Immergiti meglio.";
+
+/* v3.8 Paywall — Subscription Gate */
+"paywall.title" = "DiveCore Pro";
+"paywall.subtitle" = "Accesso completo al computer\nsubacqueo professionale.";
+"paywall.features_title" = "COSA È INCLUSO";
+"paywall.feature.depth.title" = "Tracciamento profondità in tempo reale";
+"paywall.feature.depth.desc" = "Risoluzione di %@ dal sensore di profondità Apple (fino a %@)";
+"paywall.feature.deco.title" = "Decompressione Bühlmann ZHL-16C";
+"paywall.feature.deco.desc" = "Simulazione dei tessuti a 16 compartimenti in tempo reale";
+"paywall.feature.ai.title" = "Analisi immersione con IA";
+"paywall.feature.ai.desc" = "Punteggio immersione · zone di stress · profilo SAC";
+"paywall.feature.cloud.title" = "Backup iCloud — gratuito per tutti";
+"paywall.feature.cloud.desc" = "Incluso con o senza Pro: i tuoi log di immersione si sincronizzano con il tuo iCloud.";
+"paywall.feature.studio.title" = "DiveCore Studio";
+"paywall.feature.studio.desc" = "Correzione colore con IA per foto e video subacquei";
+
+"paywall.free_trial_badge" = "PROVA GRATUITA DI 7 GIORNI";
+"paywall.per_year" = "/ anno";
+"paywall.per_month" = "/ mese";
+"paywall.per_day" = "/ giorno";
+"paywall.tier.annual" = "Annuale";
+"paywall.tier.monthly" = "Mensile";
+"paywall.tier.daily" = "Pass giornaliero";
+"paywall.best_value" = "Miglior valore";
+"paywall.buy_pass_button" = "Ottieni il pass giornaliero";
+"paywall.tier.annual_sub_trial" = "Prova gratuita di 7 giorni, poi rinnovo automatico";
+"paywall.tier.annual_sub" = "Rinnovo automatico annuale";
+"paywall.tier.monthly_sub" = "Rinnovo automatico mensile";
+"paywall.tier.daily_sub" = "Accesso di 24 ore · non si rinnova";
+"paywall.monthly_explainer" = "Addebito mensile. Annulla quando vuoi.";
+"paywall.daily_explainer" = "Pass unico di 24 ore. Non si rinnova automaticamente.";
+"paywall.trial_explainer" = "7 giorni gratis, poi rinnovo annuale. Annulla quando vuoi.";
+"paywall.non_trial_explainer" = "Addebito annuale. Annulla quando vuoi.";
+"paywall.start_trial_button" = "Inizia la prova gratuita di 7 giorni";
+"paywall.subscribe_button" = "Abbonati ora";
+"paywall.restore_button" = "Ripristina acquisto";
+"paywall.restore_failed" = "Ripristino non riuscito";
+"paywall.restore_failed_generic" = "Nessun abbonamento attivo trovato. Assicurati di aver effettuato l'accesso all'App Store.";
+"paywall.purchase_failed" = "Abbonamento non riuscito";
+"paywall.products_unavailable" = "I prodotti di abbonamento sono temporaneamente non disponibili. Controlla la connessione internet e riprova.";
+"paywall.verification_failed" = "Impossibile verificare questo acquisto. Tocca «Ripristina acquisto» o riprova più tardi.";
+"paywall.purchase_pending" = "Il tuo acquisto è in attesa di approvazione. Riceverai una notifica al completamento.";
+
+/* Paywall exit confirmation (v4.0.7 — Apple Guideline 5.6) */
+"paywall.exit_title" = "Uscire da DiveCore?";
+"paywall.exit_message" = "Puoi accedere di nuovo quando vuoi per continuare con il tuo abbonamento.";
+"paywall.exit_confirm" = "Esci";
+"paywall.exit_cancel" = "Rimani connesso";
+
+/* v1.2 (2026-06 실사용 잔여): 만료 read-only 티어 — 만료 배너 (기록 열람은 계속 가능) */
+"paywall.expired_banner" = "Pro è scaduto — puoi comunque visualizzare i tuoi log";
+"paywall.expired_banner_cta" = "Rinnova";
+
+/* Profile photo dialog (v4.0.7 — was hardcoded Korean) */
+"profile.photo_dialog_title" = "Foto profilo";
+"profile.photo_choose_library" = "Scegli dalla libreria";
+"profile.photo_delete" = "Rimuovi foto";
+
+/* Sign-in error (v4.0.7) */
+"signin.error_title" = "Accesso non riuscito";
+"signin.error_generic" = "Impossibile accedere con Apple. Controlla la connessione di rete e riprova.";
+
+/* Unsaved logs retry (v4.0.7) */
+"logbook.unsaved.retry_now" = "Riprova ora";
+
+/* Cloud sync background (v4.0.7) */
+"restore.continuing_in_background" = "Continua in background";
+"paywall.try_again" = "Riprova";
+"paywall.cancel" = "Annulla";
+"paywall.loading_products" = "Caricamento dettagli abbonamento…";
+"paywall.terms_link" = "Termini";
+"paywall.privacy_link" = "Privacy";
+"paywall.terms_of_use_link" = "Termini d'uso";
+"paywall.subscription_terms" = "I piani annuale e mensile si rinnovano automaticamente salvo annullamento almeno 24 ore prima della fine del periodo in corso. Il pass di 1 giorno è un acquisto unico e non si rinnova automaticamente. Gestiscilo nelle impostazioni del tuo account Apple ID.";
+"paywall.terms_title" = "Termini di abbonamento";
+"paywall.terms_body" = "Termini di abbonamento DiveCore Pro\n\n• Piano annuale: include una prova gratuita di 7 giorni per i nuovi abbonati. Salvo annullamento almeno 24 ore prima della fine della prova, ti verrà addebitato il prezzo annuale indicato (può applicarsi la valuta locale) e si rinnova automaticamente ogni anno.\n• Piano mensile: si rinnova automaticamente ogni mese al prezzo indicato (nessuna prova gratuita).\n• Pass di 1 giorno: un pass unico di 24 ore. NON si rinnova automaticamente e concede l'accesso per 24 ore dal momento dell'acquisto.\n• I piani con rinnovo automatico si rinnovano salvo annullamento almeno 24 ore prima della fine del periodo in corso; la fatturazione è gestita dal tuo account Apple ID (iTunes).\n• Gestisci o annulla il rinnovo automatico nelle impostazioni del tuo account Apple ID.\n• Se è inclusa una prova gratuita, qualsiasi parte non utilizzata viene persa con l'acquisto dell'abbonamento.\n\nSi applicano i termini di abbonamento standard di Apple.";
+
+"common.ok" = "OK";
+"common.notice" = "Avviso";
+"common.done" = "Fatto";
+"common.edit" = "Modifica";
+"common.error" = "Errore";
+
+/* Tab Bar */
+"tab.home" = "Home";
+"tab.logbook" = "Log";
+"tab.plan" = "Piano";
+"tab.planner" = "Pianificatore";
+"tab.tank" = "Bombola";
+"tab.settings" = "Impostazioni";
+"tab.watch" = "Watch";
+"tab.ai" = "IA";
+"tab.profile" = "Profilo";
+
+/* Home */
+"home.total_dive_time" = "Tempo totale di immersione";
+"home.total_dives" = "Immersioni totali";
+"home.activity_map" = "Mappa attività";
+"home.cumulative_depth" = "Profondità cumulativa";
+"home.view_all_data" = "Mostra tutto";
+"home.subtitle" = "DiveCore";
+"home.watch_connected" = "Watch connesso";
+"home.watch_disconnected" = "Watch disconnesso";
+"home.recent_dives" = "Immersioni recenti";
+"home.no_dives" = "Nessuna immersione";
+"home.start_diving" = "Inizia a immergerti con il tuo Apple Watch";
+"home.empty_title" = "Nessuna immersione registrata";
+"home.empty_subtitle" = "Registra la tua prima immersione per vedere\npunteggi, tendenze e analisi.";
+"home.empty_plan_title" = "Pianifica un'immersione";
+"home.empty_plan_desc" = "Calcola NDL, MOD e pianificazione del gas";
+"home.empty_watch_title" = "Connetti Apple Watch";
+"home.empty_watch_desc" = "Sincronizza le impostazioni e inizia a immergerti";
+"home.dive_locations" = "Luoghi di immersione";
+"home.quick_actions" = "Azioni rapide";
+"home.add_mock_dive" = "Aggiungi immersione di prova";
+"home.sync_watch" = "Sincronizza Watch";
+"home.max_depth" = "Profondità max";
+"home.pending" = "in attesa";
+"home.dive_sites" = "Siti di immersione";
+"home.dive_statistics" = "Statistiche immersioni";
+"home.total_dives_label" = "Immersioni totali";
+"home.total_time_label" = "Tempo totale";
+"home.max_depth_label" = "Profondità max";
+"home.avg_depth_label" = "Profondità media";
+"home.avg_temp_label" = "Temp. media";
+"home.avg_sac_label" = "SAC medio";
+"home.today_summary" = "Riepilogo di oggi";
+"home.last_dive" = "Ultima immersione";
+"home.plan_dive" = "Pianifica un'immersione";
+"home.view_reports" = "Mostra report";
+"home.days_ago" = "%d giorni fa";
+
+/* Profile */
+"profile.header" = "Il mio profilo";
+"profile.subtitle" = "Impostazioni e informazioni subacquee";
+
+/* Settings */
+"settings.title" = "Impostazioni";
+"settings.dive_settings" = "Impostazioni immersione";
+"settings.conservatism" = "Conservatività";
+"settings.gas" = "Gas";
+"settings.alarms" = "Allarmi";
+"settings.watch" = "Apple Watch";
+"settings.general" = "Generali";
+"settings.subtitle" = "Personalizza il tuo computer subacqueo";
+"settings.group_subscription" = "ABBONAMENTO";
+"settings.subscription" = "DiveCore Pro";
+"settings.subscription_loading" = "Verifica stato…";
+"settings.subscription_active_subtitle" = "Attivo · Gestisci abbonamento";
+"settings.subscription_expired_subtitle" = "Scaduto · Rinnova ora";
+"settings.subscription_none_subtitle" = "Inizia la prova gratuita di 7 giorni";
+
+"settings.group_diving" = "IMMERSIONE";
+"settings.dive_settings_desc" = "Modalità, miscela gas, bombola";
+"settings.conservatism_desc" = "GF, limiti PPO₂";
+"settings.alarms_desc" = "Profondità, tempo, temperatura";
+"settings.group_device" = "DISPOSITIVO";
+"settings.watch_desc" = "Display, opzioni di sincronizzazione";
+"settings.group_general" = "GENERALI";
+"settings.general_desc" = "Unità, salute, predefiniti";
+"settings.safety_title" = "Avviso di sicurezza";
+"settings.safety_desc" = "Questa app è solo un dispositivo di backup. Usa sempre un computer subacqueo certificato come strumento principale.";
+
+/* Dive Mode */
+"dive_mode.auto_start" = "Avvio automatico";
+"dive_mode.scuba" = "Scuba";
+"dive_mode.freedive" = "Apnea";
+"freedive.discipline.title" = "Disciplina di apnea";
+"dive_mode.freedive_note" = "In modalità Apnea decompressione, NDL e allarmi gas sono disattivati. Non immergerti mai da solo — la sincope da acque basse può colpire in risalita.";
+"freedive.discipline.depth" = "Profondità";
+"freedive.discipline.static" = "Statica (STA)";
+"freedive.discipline.dynamic" = "Dinamica (DYN)";
+
+// Freedive session detail (DiveLogDetailView)
+"freedive.session.title" = "Sessione di apnea";
+"freedive.session.empty" = "Nessuna immersione registrata.";
+"freedive.stat.dives" = "Immersioni";
+"freedive.incomplete.note" = "Terminata per perdita sensore / forzata — registrazione incompleta";
+"freedive.stat.longest_static" = "Apnea più lunga";
+"freedive.stat.longest_dive" = "Immersione più lunga";
+"freedive.stat.longest_distance" = "Distanza più lunga";
+"freedive.col.depth" = "Profondità";
+"freedive.col.distance" = "Distanza";
+"freedive.col.hold" = "Apnea";
+"freedive.col.time" = "Tempo";
+"freedive.col.rest" = "Riposo";
+"freedive.profile.title" = "Profilo di profondità";
+"freedive.col.target" = "Obiettivo";
+"freedive.stat.target_dist" = "Dist. obiettivo";
+"freedive.subdive.target" = "Obiettivo %d m";
+
+// Freedive targets & alarms (SettingsView)
+"freedive.set.header" = "Obiettivi e allarmi di apnea";
+"freedive.set.target_depth" = "Profondità obiettivo";
+"freedive.set.max_time" = "Tempo max di immersione";
+"freedive.set.si_min" = "Intervallo di superficie min";
+"freedive.set.si_multiplier" = "Moltiplicatore riposo";
+"freedive.set.si_multiplier_note" = "Riposo consigliato = durata ultima immersione × questo valore";
+"freedive.set.sta_target" = "Tempo di apnea obiettivo";
+"freedive.set.dyn_target" = "Distanza obiettivo";
+"freedive.set.alarm_target" = "Avviso obiettivo raggiunto";
+"freedive.set.alarm_blackout" = "Avviso di risalita";
+"freedive.set.alarm_si" = "Avviso intervallo di superficie breve";
+"freedive.set.dyn_note" = "La distanza non è misurata automaticamente: inserisci le vasche sull'orologio dopo l'immersione (lunghezza × vasche).";
+"stats.scuba_max_depth" = "Profondità max scuba";
+"stats.scuba_avg_depth" = "Profondità media scuba";
+
+/* Conservative */
+"conservative.algorithm_factor" = "Fattore algoritmo";
+"conservative.ppo2_dive" = "PPO₂ immersione";
+"conservative.ppo2_deco" = "PPO₂ deco";
+"conservative.aggressive" = "Aggressivo";
+"conservative.moderate" = "Moderato";
+"conservative.safe" = "Conservativo";
+"conservative.conservative" = "Conservativo";
+"conservative.standard" = "Standard";
+"conservative.conservative_desc" = "Impostazione più conservativa. Consigliata per principianti e subacquei prudenti.";
+"conservative.standard_desc" = "Conservatività bilanciata per le tipiche immersioni ricreative.";
+"conservative.aggressive_desc" = "Impostazione meno conservativa. Solo per subacquei esperti.";
+
+/* PPO₂ Info */
+"ppo2.working_info" = "La PPO₂ immersione è il tuo limite di lavoro per l'ossigeno. Quando la pressione parziale di ossigeno del gas raggiunge questo valore, l'orologio ti avvisa, a qualsiasi profondità e in ogni fase dell'immersione. Determina anche la profondità massima operativa (MOD) mostrata per la miscela nitrox. Non modifica il limite di non decompressione (NDL) né la decompressione. Valori più alti consentono una MOD più profonda ma aumentano il rischio di tossicità da ossigeno.";
+"ppo2.deco_info" = "La PPO₂ deco è il tuo limite critico di ossigeno. Quando la pressione parziale di ossigeno del gas raggiunge questo valore, l'orologio attiva l'allarme critico (rosso) per il rischio di tossicità da ossigeno per il CNS, a qualsiasi profondità e in ogni fase dell'immersione, non solo durante le soste di decompressione. Non modifica il piano di decompressione né il limite di non decompressione (NDL). L'avviso precedente usa la PPO₂ immersione; se i due valori sono uguali, non c'è un avviso anticipato separato.";
+
+/* Water Type */
+"water_type.title" = "Tipo di acqua";
+"water_type.saltwater" = "Mare";
+"water_type.freshwater" = "Piscina / Dolce";
+"water_type.description" = "L'acqua salata è più densa del 2,5% rispetto a quella dolce, quindi la stessa pressione corrisponde a un'altra profondità. Scegli l'acqua in cui ti immergi.";
+
+/* Sections */
+"settings.basic" = "Impostazioni di base";
+"settings.advanced" = "Impostazioni avanzate";
+"settings.gf_explainer" = "Gradient Factors (GF): conservatività della decompressione. Più basso = più conservativo, più alto = più aggressivo.";
+
+/* Alarm */
+"alarm.target_dive_time" = "Tempo di immersione obiettivo";
+"alarm.target_depth" = "Profondità obiettivo";
+"alarm.deco_time_remaining" = "Avviso curva di sicurezza";
+"alarm.min_temperature" = "Temperatura min";
+
+/* General */
+"general.depth" = "Unità di profondità";
+"general.weight" = "Unità di peso";
+"general.kg" = "kg";
+"general.pound" = "lb";
+"general.temperature" = "Temperatura";
+"general.pressure" = "Pressione";
+"general.volume" = "Volume";
+"general.enable_live_activity" = "Live Activity";
+"general.live_activity_desc" = "Mostra i dati di immersione sulla schermata di blocco";
+"general.enable_healthkit" = "HealthKit";
+"general.healthkit_desc" = "Necessario per l'allenamento subacqueo (profondità oltre %@). Se disattivato, le immersioni non possono essere avviate; anche il battito è disabilitato.";
+"general.reset_defaults" = "Ripristina predefiniti";
+"general.connection_status" = "Stato connessione";
+"general.connected" = "Connesso";
+"general.disconnected" = "Disconnesso";
+"general.sync_options" = "Opzioni di sincronizzazione";
+"general.sync_to_watch" = "Sincronizza con Watch";
+"general.sync_all" = "Sincronizza tutti i dati";
+"general.sync_desc" = "Invia impostazioni e dati al Watch";
+
+/* Tank */
+"tank.title" = "Impostazioni bombola";
+"tank.type" = "Tipo di gas";
+"tank.configuration" = "Configurazione";
+"tank.volume" = "Volume bombola";
+"tank.start_pressure" = "Pressione iniziale";
+"tank.summary" = "Riepilogo";
+"tank.total_gas" = "Gas totale";
+"tank.air_desc" = "21% O₂, aria standard";
+"tank.nitrox_desc" = "Aria arricchita, più O₂";
+"tank.o2_concentration" = "Concentrazione O₂";
+"tank.oxygen_ratio" = "Percentuale di ossigeno";
+"tank.mod" = "Profondità operativa massima";
+
+/* Gas */
+"gas.air" = "Aria";
+"gas.nitrox" = "Nitrox";
+
+/* Log */
+"log.dive_detail" = "Dettaglio immersione";
+"log.dive_number" = "Immersione #";
+"log.time" = "Durata";
+"log.max_depth" = "Profondità max";
+"log.dive_profile" = "Profilo immersione";
+"log.details" = "Dettagli";
+"log.avg_depth" = "Profondità media";
+"log.dive_time" = "Tempo immersione";
+"log.avg_sac" = "SAC medio (stim.)";
+"log.gas_usage" = "Consumo gas";
+"log.start_pressure" = "Pressione iniziale";
+"log.end_pressure" = "Pressione finale";
+"log.pressure_invalid" = "Inserisci entrambi i valori; la pressione iniziale deve essere maggiore di quella finale.";
+"log.pressure_out_of_range" = "Inserisci le pressioni in bar: la pressione iniziale deve essere compresa tra %1$d e %2$d bar.";
+"log.pressure_hint" = "Inserisci quanto indicava il tuo manometro. Consumo e SAC vengono ricalcolati da questo valore.";
+"log.usage" = "Consumo";
+"log.tank_type" = "Tipo bombola";
+"log.tank_volume" = "Volume bombola";
+"log.delete" = "Elimina";
+"log.delete_confirm" = "Questo log di immersione verrà rimosso da questo iPhone e dal tuo backup iCloud. Questa azione non può essere annullata.";
+"log.delete_title" = "Elimina log";
+"log.cancel" = "Annulla";
+"log.location" = "Posizione";
+"log.no_location" = "Nessuna posizione";
+"log.notes" = "Note";
+"log.buddy" = "Compagno";
+"log.edit_title" = "Modifica log";
+"log.depth_profile" = "Profilo di profondità";
+"log.temperature" = "Temperatura";
+"log.select" = "Seleziona";
+"log.done" = "Fatto";
+"log.delete_selected_format" = "Elimina selezionati (%d)";
+"log.selected_count_format" = "Selezionati: %d";
+"log.delete_selected_title" = "Eliminare i log selezionati?";
+"log.delete_all" = "Elimina tutto";
+"log.delete_all_title" = "Elimina tutti i log";
+"log.delete_all_confirm" = "Tutti i log di immersione e i relativi report IA verranno rimossi da questo iPhone e dal tuo backup iCloud, e le tue medie personali verranno azzerate. Questa azione non può essere annullata.";
+"log.delete_selected_message" = "Il log di immersione selezionato verrà rimosso da questo iPhone e dal tuo backup iCloud. Questa azione non può essere annullata.";
+"log.delete_selected_message_multi" = "%d log di immersione selezionati verranno rimossi da questo iPhone e dal tuo backup iCloud. Questa azione non può essere annullata.";
+"log.total_time_label" = "Tempo totale";
+"home.start_first_dive" = "Inizia la tua prima immersione";
+"home.first_dive_instruction" = "Apri l'app DiveCore sul tuo Apple Watch per iniziare il tracciamento.";
+"settings.saved" = "Salvato";
+"a11y.more_options" = "Altre opzioni";
+"a11y.delete" = "Elimina";
+"a11y.settings" = "Impostazioni";
+"a11y.dive_score" = "Punteggio immersione %d, tocca per vedere il report dettagliato";
+"a11y.total_dives" = "Immersioni totali: %d";
+"a11y.total_dive_time" = "Tempo totale di immersione: %@";
+"a11y.max_depth_value" = "Profondità massima: %@ metri";
+"a11y.dive_row" = "Immersione del %@, profondità massima %@, durata %@";
+"a11y.dive_row_score" = "Punteggio immersione %d";
+"a11y.dive_row_hint" = "Apre i dettagli dell'immersione";
+"a11y.trend_chart" = "Grafico delle tendenze dei punteggi delle immersioni recenti";
+"a11y.trend_chart_value" = "%1$d immersioni mostrate, punteggio medio %2$d, ultimo punteggio %3$d";
+"a11y.chart_point" = "%1$@, punteggio %2$d, profondità max %3$@, %4$d minuti";
+"a11y.depth_profile_chart" = "Grafico del profilo di profondità";
+"a11y.depth_profile_value" = "Profondità massima %1$@, durata %2$@";
+"a11y.planner_profile_chart" = "Grafico del profilo di immersione pianificato";
+"a11y.planner_profile_value" = "Profondità pianificata %1$@, tempo di fondo %2$d minuti";
+
+// Cloud Backup Overlay
+"backup.syncing" = "Backup in corso";
+"backup.syncing_desc" = "Sincronizzazione del log di immersione su iCloud";
+"log.max_depth_label" = "Profondità max";
+"log.avg_depth_label" = "Profondità media";
+
+/* Units */
+"unit.hour" = "h";
+"unit.minute" = "min";
+"unit.second" = "s";
+"unit.min" = "min";
+"unit.meters" = "metri";
+"unit.feet" = "piedi";
+"unit.liters" = "litri";
+"unit.cubic_feet" = "piedi cubi";
+
+/* Watch Customization */
+"watch.preview" = "Anteprima";
+"watch.fields" = "Campi visualizzati";
+"watch.apply" = "Applica al Watch";
+"watch.connected" = "Connesso";
+"watch.disconnected" = "Disconnesso";
+"watch.last_sync" = "Ultima sincronizzazione";
+"watch.no_sync_history" = "Nessuna cronologia di sincronizzazione";
+"watch.save_success" = "Salvato";
+"watch.save_message" = "Impostazioni applicate al Watch";
+"watch.none_selected" = "Nessuno";
+"button.ok" = "OK";
+"button.save" = "Salva";
+"button.done" = "Fatto";
+"button.cancel" = "Annulla";
+"button.delete" = "Elimina";
+"button.edit" = "Modifica";
+"button.apply" = "Applica";
+"button.reset" = "Ripristina";
+
+/* Position */
+"position.top_left" = "In alto a sinistra";
+"position.top_right" = "In alto a destra";
+"position.center" = "Centro";
+"position.bottom_left" = "In basso a sinistra";
+"position.bottom_center" = "In basso al centro";
+"position.bottom_right" = "In basso a destra";
+
+/* Fields */
+"field.none" = "Nessuno";
+"field.depth" = "Profondità";
+"field.temperature" = "Temperatura";
+"field.heart_rate" = "Frequenza cardiaca";
+"field.compass" = "Bussola";
+"field.time" = "Tempo";
+"field.no_deco" = "No deco";
+"field.ascent" = "Risalita";
+"field.air_remaining" = "Aria rimanente";
+"field.air_time" = "Autonomia aria";
+
+/* Labels */
+"display.preview.depth" = "PROFONDITÀ";
+"display.preview.ndl" = "NDL";
+"display.preview.ascent_rate" = "VEL. RISALITA";
+"label.depth" = "PROF.";
+"label.temp" = "TEMP";
+"label.hr" = "FC";
+"label.dir" = "DIR";
+"label.time" = "TEMPO";
+"label.dl" = "DL";
+"label.max" = "MAX";
+"label.air" = "ARIA";
+
+/* Planner */
+"planner.title" = "Pianificatore immersione";
+"planner.plan_dive" = "Piano immersione";
+"planner.description" = "Pianifica in anticipo la tua immersione";
+"planner.target_depth" = "Profondità obiettivo";
+"planner.bottom_time" = "Tempo di fondo";
+"planner.breathing_gas" = "Gas respiratorio";
+"planner.gas_type" = "Tipo di gas";
+"planner.oxygen_ratio" = "Percentuale di ossigeno";
+"planner.mod" = "Profondità operativa massima";
+"planner.results" = "Risultati";
+"planner.ndl" = "Limite di non decompressione";
+"planner.avg_depth" = "Profondità media";
+"planner.required_air" = "Gas necessario";
+"planner.est_sac" = "SAC stim.";
+"planner.dive_profile" = "Profilo immersione";
+"planner.chart_time" = "Tempo";
+"planner.chart_depth" = "Profondità";
+"planner.warnings" = "Avvisi";
+"planner.warn_ndl_exceeded" = "Il tempo pianificato supera il limite di non decompressione";
+"planner.warn_mod_exceeded" = "La profondità pianificata supera la profondità operativa massima";
+"planner.warn_tank_insufficient" = "La capacità della bombola potrebbe essere insufficiente";
+"planner.info_safety_stop" = "Sosta di sicurezza inclusa (%@, 3 min)";
+"planner.info_use_computer" = "Usa un computer subacqueo o le tabelle per le immersioni reali";
+"planner.reference_only" = "Solo riferimento";
+/* v1.2 (2026-06 altitude): 6-compartment planner is sea-level only — altitude disclaimer */
+"planner.sea_level_only" = "NDL e deco mostrati presuppongono il livello del mare (1,01325 bar). In quota i limiti reali sono più brevi — immergiti in modo più conservativo e usa le tabelle d'altitudine.";
+
+/* Dive Sites */
+"sites.title" = "Siti di immersione";
+"sites.search" = "Cerca siti di immersione";
+"sites.max_depth" = "Profondità max";
+"sites.best_season" = "Stagione migliore";
+"sites.location" = "Posizione";
+"sites.features" = "Caratteristiche";
+"sites.open_in_maps" = "Apri in Mappe";
+"sites.add_favorite" = "Aggiungi ai preferiti";
+"sites.beginner" = "Principiante";
+"sites.intermediate" = "Intermedio";
+"sites.advanced" = "Avanzato";
+
+/* Dive Log Header */
+"log.header_title" = "Log immersione";
+"log.search_prompt" = "Cerca luogo, modalità";
+"log.search_no_results" = "Nessun risultato";
+"log.search_no_results_desc" = "Prova un altro termine di ricerca.";
+"log.no_dives_yet" = "Nessuna immersione";
+"log.empty_desc" = "Le immersioni registrate con il tuo Apple Watch compaiono qui automaticamente.";
+"log.subtitle_format" = "%d immersioni • Punteggio medio %d";
+
+/* Profile Settings */
+"settings.profile_edit_hint" = "Tocca per modificare il profilo";
+"settings.profile_diver_info" = "INFO SUBACQUEO";
+"settings.profile_name" = "Nome";
+"settings.profile_name_placeholder" = "Inserisci il tuo nome";
+"settings.profile_certification" = "CERTIFICAZIONE";
+"settings.profile_cert_level" = "Livello cert.";
+"settings.profile_cert_agency" = "Agenzia";
+"settings.profile_emergency" = "EMERGENZA";
+"settings.profile_emergency_contact" = "Contatto di emergenza";
+"settings.profile_emergency_placeholder" = "Numero di telefono";
+"settings.profile_saved" = "Salvato!";
+
+/* Safety Settings */
+"settings.safety_sos_title" = "Informazioni di emergenza";
+"settings.safety_sos_desc" = "Mantieni aggiornate queste informazioni. Potrebbero essere fondamentali durante un'emergenza subacquea.";
+"settings.safety_emergency_contacts" = "CONTATTI DI EMERGENZA";
+"settings.safety_emergency_number" = "Numero di emergenza";
+"settings.safety_local_emergency" = "Emergenze (locale)";
+"settings.safety_local_emergency_number" = "112";
+"settings.safety_medical_info" = "INFO MEDICHE";
+"settings.safety_blood_type" = "Gruppo sanguigno";
+"settings.safety_medical_notes" = "Note mediche";
+"settings.safety_medical_placeholder" = "Allergie, farmaci, patologie...";
+"settings.safety_insurance" = "ASSICURAZIONE SUBACQUEA";
+"settings.safety_insurance_provider" = "Compagnia";
+"settings.safety_insurance_number" = "Numero di polizza";
+"settings.safety_insurance_placeholder" = "Numero di polizza";
+
+/* App Info */
+"settings.app_license" = "Licenza";
+"settings.app_framework" = "Framework";
+"settings.app_algorithm" = "Algoritmo";
+"settings.app_watch_support" = "Supporto Watch";
+"settings.app_links" = "LINK";
+"settings.dev_options" = "Opzioni sviluppatore";
+"settings.dev_options_desc" = "Log diagnostici di Apple Watch e strumenti di test";
+"settings.dev_mode_activated" = "Modalità sviluppatore attivata";
+"settings.dev_tools_subtitle" = "Strumenti di diagnostica e test";
+"settings.dev_mode_off" = "Disattiva modalità sviluppatore";
+"settings.dev_mode_off_desc" = "Interrompe anche la registrazione diagnostica dell'orologio (CSV a 10 Hz)";
+"settings.dev_watch_logs" = "Log di debug dell'orologio";
+"settings.dev_watch_logs_desc" = "Visualizza, esporta ed elimina i log CSV dei sensori di Apple Watch";
+"settings.dev_logs_section" = "LOG DI DEBUG";
+"settings.app_help" = "Aiuto e supporto";
+"settings.app_rate" = "Valuta l'app";
+"settings.app_feedback" = "Invia feedback";
+"settings.app_credits" = "Fatto con ❤️ per i subacquei";
+
+/* AI Analysis - Scuba Summary */
+"analysis.summary.excellent" = "Un'immersione molto stabile e ben gestita.";
+"analysis.summary.good" = "Un'immersione complessivamente buona.";
+"analysis.summary.caution" = "Alcuni tratti hanno richiesto cautela durante questa immersione.";
+"analysis.summary.warning" = "Sono stati rilevati segnali di rischio in più tratti.";
+
+/* AI Analysis - Stress Triggers */
+"analysis.stress.hr_spike" = "È stato osservato un picco della frequenza cardiaca nella zona dei %@.";
+"analysis.stress.rapid_ascent" = "Ci sono stati tratti in cui è stata superata la velocità di risalita consigliata.";
+"analysis.stress.cold_exposure" = "È stato rilevato stress da esposizione all'acqua fredda.";
+"analysis.stress.ndl_approach" = "Ci sono stati tratti in avvicinamento al limite di non decompressione.";
+"analysis.stress.depth_oscillation" = "È stata rilevata un'oscillazione significativa della profondità.";
+
+/* AI Analysis - SAC Comparison */
+"analysis.sac.high" = "Hai consumato il %d%% di aria in più rispetto alla tua media.";
+"analysis.sac.low" = "Hai consumato il %d%% di aria in meno rispetto alla tua media.";
+
+/* AI Analysis - Recommendations (Scuba) */
+"analysis.rec.rapid_ascent" = "Esercitati a mantenere una velocità di risalita inferiore a %@.";
+"analysis.rec.hr_spike" = "Esercitati nella respirazione controllata nei tratti di stress.";
+"analysis.rec.ndl_approach" = "Inizia la risalita con un NDL residuo sufficiente.";
+"analysis.rec.cold_exposure" = "È stata rilevata esposizione all'acqua fredda. Assicurati una protezione termica adeguata.";
+"analysis.rec.depth_oscillation" = "È stata rilevata oscillazione di profondità. Esercitati a mantenere una profondità costante.";
+"analysis.rec.high_sac" = "Il tuo consumo d'aria è stato superiore al solito. Esercitati a muoverti più lentamente sott'acqua.";
+"analysis.rec.excellent" = "Immersione eccellente. Continua con il tuo schema attuale.";
+"analysis.rec.rest_2h" = "Si consiglia un intervallo di superficie di almeno 2 ore prima della prossima immersione.";
+"analysis.rec.rest_1h" = "Si consiglia un intervallo di superficie di almeno 1 ora prima della prossima immersione.";
+
+/* AI Analysis - Empty */
+"analysis.empty.summary" = "Dati insufficienti per l'analisi.";
+"analysis.empty.recommendation" = "L'analisi sarà disponibile una volta raccolti i dati dell'immersione.";
+
+/* Report View */
+"report.sac.disclaimer" = "Questi valori sono stime basate sulla FC e possono differire dal consumo reale.";
+"report.disclaimer" = "Tutte le analisi sono solo a scopo informativo e non sostituiscono i calcoli di decompressione, il giudizio medico o le attrezzature di sicurezza.";
+"report.progression.increasing" = "Aumento graduale della profondità (schema di riscaldamento)";
+"report.progression.stable" = "Profondità costante mantenuta";
+"report.progression.decreasing" = "Tendenza decrescente della profondità (indicatore di affaticamento)";
+"report.progression.mixed" = "Variazione irregolare della profondità";
+"report.trigger.hr_spike" = "Picco FC";
+"report.trigger.rapid_ascent" = "Risalita rapida";
+"report.trigger.cold_exposure" = "Esposizione al freddo";
+"report.trigger.depth_oscillation" = "Oscillazione profondità";
+"report.trigger.ndl_approach" = "Avvicinamento NDL";
+"report.view_all" = "Mostra tutto";
+"report.empty.no_data" = "Nessun dato di analisi IA";
+"report.empty.auto_analyze" = "Immergiti con il tuo Watch per l'analisi automatica";
+"report.empty.scuba_only" = "L'analisi IA riguarda solo le immersioni scuba. Le sessioni di apnea non vengono analizzate.";
+"report.list.empty.title" = "Nessun report di analisi IA";
+"report.list.empty.desc" = "Genera report IA dai log di immersione,\noppure immergiti con il tuo Watch per l'analisi automatica";
+"report.analyzing" = "Analisi in corso...";
+"report.analyze_all" = "Analizza tutti i log";
+"report.analyze_count" = "Analisi di %d log di immersione";
+"report.analyze_missing" = "Analizza %d log aggiuntivi";
+
+/* Dive Log Detail */
+"log.dive_point" = "Punto di immersione";
+"log.entry" = "Entrata";
+"log.exit" = "Uscita";
+"log.water_temp" = "Temperatura dell'acqua";
+"log.water_temp_avg" = "Temperatura media";
+"log.water_temp_min" = "Temperatura min";
+"log.water_temp_max" = "Temperatura max";
+"log.no_fly" = "Divieto di volo";
+"log.no_fly.active" = "Non volare";
+"log.no_fly.clear" = "Attesa min. terminata";
+"log.no_fly.remaining" = "Rimanente: %dh %dmin";
+"log.no_fly.available_at" = "Attesa min. termina alle";
+"log.no_fly.dan_standard" = "DAN/UHMS: 12 h immersione singola senza deco · 18 h ripetitive o più giorni · 24 h con decompressione — attendere di più è più conservativo";
+/* Dive Log Detail — Gas / Safety / Freedive Reps / HR */
+"log.gas" = "Gas";
+"log.tank" = "Bombola";
+"log.gas_used" = "Usato";
+"log.safety" = "Sicurezza";
+"log.decompression" = "Decompressione";
+"log.reps" = "Immersioni";
+"log.depth_short" = "Profondità";
+"log.time_short" = "Tempo";
+"log.total_underwater" = "Totale sott'acqua";
+"log.total_surface" = "Totale in superficie";
+"log.avg_surface_interval" = "Intervallo di superficie medio";
+"log.heart_rate" = "Frequenza cardiaca";
+"log.avg_hr" = "FC media";
+"log.max_hr" = "FC max";
+"log.peak_hr" = "FC di picco";
+"log.recovery_hr" = "FC di recupero";
+"log.no" = "No";
+"log.yes" = "Sì";
+
+/* No-Fly Timer Card */
+"nofly.do_not_fly" = "Non salire a bordo di aerei";
+"nofly.almost_clear" = "Attesa min. quasi finita";
+"nofly.title" = "Non volare";
+"nofly.cleared_at" = "Attesa min. terminata alle";
+/* v1.1.2 (2026-06) nofly-recheck-after-expiry: post-expiry CLEAR state in Home no-fly slot */
+"nofly.clear" = "MIN. FINITO";
+"nofly.cleared_label" = "min. finito %@";
+
+/* No-Fly clear local notification (v1.2 — Live Activity 8h/12h system-cap backup) */
+"nofly.notification.clear_title" = "Attesa minima prima del volo terminata";
+"nofly.notification.clear_body" = "Il tuo minimo di non volo è terminato. DAN/UHMS: 12 h singola, 18 h ripetitive/più giorni, 24 h dopo deco — attendere di più è più conservativo.";
+"log.chart.depth" = "Profondità (%@)";
+"log.chart.simulated_note" = "Profilo di esempio — nessun dato campione reale";
+"log.chart.no_profile" = "Profilo di profondità non disponibile";
+"log.chart.no_profile_note" = "Per questa immersione non sono stati registrati dati campione.";
+"log.chart.temp" = "Temp (%@)";
+"log.dive_mode" = "Modalità immersione";
+"log.ai.generate" = "Genera report IA";
+"log.ai.section_title" = "Analisi IA";
+"log.ai.dive_score" = "Punteggio immersione %d/100";
+"log.ai.stress_zones" = "%d zona/e di stress";
+"log.ai.generate_desc" = "Genera un report di analisi IA basato sui dati dell'immersione";
+"log.ai.outside_window" = "I report IA vengono conservati per le tue %d immersioni con autorespiratore più recenti. Questa immersione è precedente.";
+
+/* Sign In */
+"signin.subtitle" = "Computer subacqueo intelligente per Apple Watch Ultra";
+"signin.feature_sync" = "Sincronizzazione cloud";
+"signin.feature_sync_desc" = "Esegui il backup sicuro dei dati di immersione su iCloud";
+"signin.feature_watch" = "Apple Watch";
+"signin.feature_watch_desc" = "Monitoraggio immersioni in tempo reale e sincronizzazione dati";
+"signin.feature_ai" = "Analisi IA";
+"signin.feature_ai_desc" = "Report personalizzati di prestazione con IA dopo ogni immersione";
+"signin.feature_studio" = "DiveCore Studio";
+"signin.feature_studio_desc" = "Editor foto subacquee con IA per ripristinare i colori perduti";
+"signin.privacy_note" = "Accedi in sicurezza con il tuo Apple ID.\nI tuoi dati sono crittografati e archiviati su iCloud.";
+"signin.privacy_policy" = "Informativa sulla privacy";
+"signin.terms_of_service" = "Termini di servizio";
+
+/* Settings — Other */
+"settings.group_other" = "Altro";
+"settings.profile" = "Profilo";
+"settings.profile_desc" = "Nome, certificazioni, emergenza";
+"settings.safety" = "Sicurezza";
+"settings.safety_setting_desc" = "Contatto di emergenza, assicurazione";
+"settings.subscription_desc" = "Funzioni Pro e abbonamento";
+"settings.app_info" = "Info app";
+"settings.app_info_desc" = "Versione, feedback, licenze";
+
+/* Account Deletion (v4.0.5 — Apple Guideline 5.1.1(v)) */
+"settings.group_account" = "ACCOUNT";
+"settings.danger_zone" = "Zona pericolosa";
+"settings.delete_account" = "Elimina account";
+"settings.delete_account_desc" = "Rimuovi definitivamente tutti i tuoi dati";
+"delete_account.nav_title" = "Elimina account";
+"delete_account.title" = "Elimina il tuo account";
+"delete_account.subtitle" = "Questa azione è permanente e non può essere annullata. Tutti i tuoi dati verranno cancellati da questo dispositivo e da iCloud.";
+"delete_account.data_list_title" = "Cosa verrà eliminato";
+"delete_account.item_logs" = "%d log di immersione";
+"delete_account.item_photos" = "%d progetti foto";
+"delete_account.item_videos" = "%d progetti video";
+"delete_account.item_cloudkit" = "Tutti i dati di backup iCloud";
+"delete_account.item_account" = "Credenziali Accesso con Apple";
+"delete_account.item_settings" = "Tutte le impostazioni e preferenze dell'app";
+"delete_account.subscription_warning_title" = "Abbonamento attivo";
+"delete_account.subscription_warning_message" = "Il tuo abbonamento DiveCore Pro NON verrà annullato automaticamente. Per evitare addebiti futuri, annulla separatamente l'abbonamento nelle impostazioni del tuo Apple ID.";
+"delete_account.manage_subscription_button" = "Gestisci abbonamento →";
+"delete_account.nofly_warning_title" = "Divieto di volo / Azoto residuo attivo";
+"delete_account.nofly_warning_message" = "Divieto di volo fino al %@ — eliminando ora cancellerai anche l'azoto residuo del Watch (N2 a 16 tessuti) e i dati di divieto di volo. La tua prossima immersione verrebbe trattata come una prima immersione, quindi il limite di non decompressione (NDL) mostrato potrebbe essere più lungo di quanto consenta il tuo azoto residuo reale. Se prevedi di immergerti di nuovo oggi, ti consigliamo di eliminare l'account solo dopo aver completato tutte le immersioni e il periodo di divieto di volo.";
+"delete_account.confirm_title" = "Conferma eliminazione";
+"delete_account.confirm_instruction" = "Digita \"%@\" qui sotto per confermare l'eliminazione permanente.";
+"delete_account.delete_button" = "Elimina il mio account";
+"delete_account.final_confirm_title" = "Ultima possibilità";
+"delete_account.final_confirm_message" = "Sei assolutamente sicuro? Tutti i tuoi log di immersione, foto, video e dati dell'account verranno eliminati definitivamente. Questa azione non può essere annullata.";
+"delete_account.final_confirm_button" = "Sì, elimina tutto";
+"delete_account.deleting" = "Eliminazione dell'account in corso…";
+"delete_account.failed_title" = "Eliminazione non riuscita";
+"delete_account.failed_message" = "Non siamo riusciti a eliminare i tuoi dati iCloud. I tuoi dati locali sono stati conservati. Assicurati che questo dispositivo sia connesso a iCloud e alla rete, quindi riprova.";
+"delete_account.failed_local_title" = "Eliminazione incompleta";
+"delete_account.failed_local_message" = "I tuoi dati iCloud sono stati eliminati, ma non siamo riusciti a rimuovere i file di dati su questo dispositivo. L'eliminazione del tuo account non è completa: riprova per completarla.";
+
+/* Feedback (v4.0.4) */
+"settings.feedback" = "Invia feedback";
+"settings.feedback_desc" = "Segnalazioni di bug, richieste di funzioni";
+"feedback.nav_title" = "Invia feedback";
+"feedback.header_title" = "Aiutaci a migliorare DiveCore";
+"feedback.header_subtitle" = "Il tuo feedback plasma la prossima versione. La maggior parte delle segnalazioni riceve una risposta personale.";
+"feedback.type_title" = "Tipo di feedback";
+"feedback.type.bug" = "Segnalazione bug";
+"feedback.type.feature" = "Richiesta funzione";
+"feedback.type.general" = "Feedback generale";
+"feedback.description_title" = "Descrivi il tuo feedback";
+"feedback.description_placeholder" = "Raccontaci cosa è successo, cosa ti aspettavi e gli eventuali passaggi per riprodurlo. (Inglese o coreano — entrambi benvenuti!)";
+"feedback.diagnostics_title" = "Diagnostica";
+"feedback.include_diagnostics" = "Includi log diagnostici";
+/* v1.2 (2026-06 audit V10-diag-disclosure): 첨부 실내용(수심·시간 CSV 최대 3개 + 로캘/시간대)과 일치하도록 정확화 — '개인정보 없음' 단정 제거 */
+"feedback.diagnostics_explainer" = "Per aiutarci a risolvere i problemi alleghiamo: modello del dispositivo, versione di OS e app, stato abbonamento, lingua e fuso orario, un log di attività ed errori, le tue immersioni (profondità, ora, luogo), fino a 3 CSV di sessioni recenti e, del tuo Apple Watch, modello, versione di watchOS e dell'app e diagnostica del sensore di profondità e dell'allenamento. Nome ed e-mail non sono inclusi.";
+"feedback.diag_app_version" = "Versione app";
+"feedback.diag_device" = "Dispositivo";
+"feedback.diag_os" = "OS";
+"feedback.diag_subscription" = "Abbonamento";
+"feedback.diag_sub_active" = "Attivo";
+"feedback.diag_sub_none" = "Nessuno";
+"feedback.diag_sub_expired" = "Scaduto";
+"feedback.diag_dive_count" = "Numero immersioni";
+"feedback.diag_app_log" = "Log attività ed errori (nessun dato personale)";
+"feedback.diag_dive_logs_file" = "File immersioni (profondità, ora, luogo)";
+"feedback.diag_csv_logs" = "Log CSV recenti";
+"feedback.diag_watch" = "Apple Watch";
+"feedback.diag_watch_sensor" = "Diagnostica del sensore di profondità e dell'allenamento (senza posizione né frequenza cardiaca)";
+"feedback.diag_watch_none" = "Nessun dato per ora";
+"watch.app_version.label" = "DiveCore su Apple Watch";
+"watch.app_version.older_fmt" = "Nessuna versione segnalata (precedente a %@ o non aperta dopo l'aggiornamento)";
+"feedback.diagnostics_no_pii" = "Nome, e-mail, frequenza cardiaca, note e nomi dei compagni non sono inclusi. I log possono contenere posizione e profondità.";
+"feedback.send_button" = "Invia via email";
+"feedback.email_signature" = "Inviato dal feedback in-app di DiveCore";
+"feedback.mail_unavailable_title" = "Mail non disponibile";
+"feedback.mail_unavailable_message" = "Nessun account email è configurato su questo dispositivo. Copia il tuo messaggio per inviarlo manualmente a support@furyus.dev.";
+"feedback.copy_to_clipboard" = "Copia negli appunti";
+"feedback.attachments_unavailable_title" = "Impossibile allegare i file";
+"feedback.attachments_unavailable_message" = "Mail non è configurata su questo iPhone, quindi i file diagnostici elencati sopra non possono essere allegati: un link email contiene solo testo. Condividi i file con un'altra app e inviali a support@furyus.dev, oppure invia solo il testo.";
+"feedback.share_diagnostics" = "Condividi file diagnostici";
+"feedback.send_text_only" = "Invia solo il testo";
+"feedback.thanks_title" = "Grazie!";
+"feedback.thanks_message" = "Abbiamo ricevuto il tuo feedback e risponderemo il prima possibile.";
+
+/* iCloud restore overlay (v4.0.6 — device migration) */
+"restore.cloud_syncing_title" = "Sincronizzazione con iCloud";
+"restore.cloud_fetching" = "Recupero dei tuoi dati di immersione da iCloud...";
+
+/* Subscription */
+"subscription.title" = "DiveCore Pro";
+"subscription.subtitle" = "Migliora la tua esperienza subacquea con funzioni premium";
+"subscription.nav_title" = "Abbonamento";
+/* v1.1.4 (2026-06) free-promo banner shown on the subscription screen during the launch period */
+"subscription.promo_free_banner" = "Tutte le funzioni sono gratuite fino alla fine del 2026 — goditi DiveCore, per ora non serve alcun abbonamento.";
+"subscription.features_title" = "Funzioni Pro";
+"subscription.feature_cloud" = "Sincronizzazione cloud illimitata";
+"subscription.feature_analytics" = "Report IA avanzati";
+"subscription.feature_export" = "Esportazione dati di immersione";
+"subscription.feature_buddy" = "Sistema compagno (in arrivo)";
+"subscription.status_pro" = "Abbonato Pro";
+"subscription.status_pro_desc" = "Tutte le funzioni premium sono sbloccate";
+"subscription.status_free" = "Piano gratuito";
+"subscription.status_free_desc" = "Passa a Pro per sbloccare tutte le funzioni";
+"subscription.restore" = "Ripristina acquisti";
+"subscription.manage" = "Gestisci abbonamento Apple ID";
+
+/* Subscription v3.9 — Status / Details / Actions */
+"subscription.status_loading" = "Caricamento…";
+"subscription.status_loading_desc" = "Verifica dello stato del tuo abbonamento";
+"subscription.status_trial" = "Prova gratuita attiva";
+"subscription.status_active" = "DiveCore Pro";
+"subscription.status_active_desc" = "Si rinnova il %@";
+"subscription.status_autorenew_off_desc" = "Rinnovo automatico disattivato · termina il %@";
+"subscription.status_active_generic" = "Il tuo abbonamento Pro è attivo";
+"subscription.status_promo_desc" = "Promozione gratuita — non hai alcun abbonamento";
+"subscription.status_expired_title" = "Abbonamento scaduto";
+"subscription.status_revoked_title" = "Abbonamento rimborsato";
+"subscription.status_revoked_desc" = "Il tuo abbonamento è stato rimborsato o revocato da Apple, quindi l'accesso Pro è terminato. Puoi riabbonarti quando vuoi.";
+"subscription.status_expired_desc" = "Rinnova per ripristinare l'accesso Pro";
+"subscription.status_none" = "Nessun abbonamento attivo";
+"subscription.status_none_desc" = "Inizia la tua prova gratuita di 7 giorni per sbloccare Pro";
+
+"subscription.trial_day_x_of_y" = "Giorno %d di %d";
+"subscription.details_title" = "Dettagli abbonamento";
+"subscription.plan_label" = "Piano";
+"subscription.price_label" = "Prezzo";
+"subscription.started_label" = "Iniziato";
+"subscription.next_renewal_label" = "Prossimo rinnovo";
+"subscription.trial_ends_label" = "Fine prova";
+"subscription.expired_on_label" = "Scaduto il";
+"subscription.expires_label" = "Scade";
+"subscription.expiring_soon" = "In scadenza entro 7 giorni";
+"subscription.per_year" = "/ anno";
+"subscription.per_month" = "/ mese";
+"subscription.day_pass_suffix" = "(pass di 1 giorno)";
+
+"subscription.actions_title" = "Gestisci";
+"subscription.manage_button" = "Gestisci abbonamento";
+"subscription.manage_button_desc" = "Cambia piano, annulla o aggiorna il metodo di pagamento";
+"subscription.restore_button" = "Ripristina acquisti";
+"subscription.restore_button_desc" = "Ripristina l'abbonamento su un nuovo dispositivo";
+"subscription.terms_button" = "Termini di servizio";
+"subscription.terms_button_desc" = "Visualizza i termini di abbonamento";
+"subscription.privacy_button" = "Informativa sulla privacy";
+"subscription.privacy_button_desc" = "Come gestiamo i tuoi dati";
+
+"subscription.restore_success_title" = "Ripristinato con successo";
+"subscription.restore_success_desc" = "Il tuo abbonamento DiveCore Pro è stato ripristinato.";
+
+/* Display Customization — Settings */
+"settings.display_section" = "Display immersione";
+"settings.dive_display" = "Display immersione";
+"settings.dive_display_desc" = "Personalizza il layout della schermata di immersione del Watch";
+/* v1.1.4 (2026-06) prominent Profile entry to the watch dive-screen customizer */
+"settings.dive_display_entry" = "Personalizza schermata immersione";
+
+/* Watch Setup Guide */
+"settings.watch_setup_section" = "Guida alla configurazione";
+"settings.watch_setup_title" = "Inizia con Apple Watch";
+"settings.watch_setup_desc" = "Configurazione permessi + Tasto Azione";
+
+"watch_setup.intro" = "Configura DiveCore su Apple Watch Ultra in due rapidi passaggi prima della tua prima immersione.";
+
+"watch_setup.step1.tag" = "PASSAGGIO 1";
+"watch_setup.step1.title" = "Concedi i permessi";
+"watch_setup.step1.desc" = "Al primo avvio, DiveCore richiede i seguenti permessi su Apple Watch. Tocca \"Consenti\" per tutti.";
+"watch_setup.step1.dialog_title" = "Consenti l'accesso a DiveCore";
+"watch_setup.step1.dialog_allow" = "Consenti";
+"watch_setup.step1.dialog_deny" = "Non consentire";
+"watch_setup.step1.permission.health" = "Salute (HealthKit)";
+"watch_setup.step1.permission.health_desc" = "Allenamento di immersione e frequenza cardiaca";
+"watch_setup.step1.permission.motion" = "Movimento e fitness";
+"watch_setup.step1.permission.motion_desc" = "Sensori di profondità, assetto e direzione";
+"watch_setup.step1.permission.location" = "Posizione";
+"watch_setup.step1.permission.location_desc" = "Coordinate GPS di entrata / uscita";
+"watch_setup.step1.hint" = "Se in precedenza hai negato un permesso: Apple Watch → Impostazioni → Privacy e sicurezza → concedi a DiveCore l'accesso per quella voce.";
+
+"watch_setup.step2.tag" = "PASSAGGIO 2";
+"watch_setup.step2.title" = "Assegna il Tasto Azione";
+"watch_setup.step2.desc" = "Associa il Tasto Azione arancione sul lato sinistro di Apple Watch Ultra a DiveCore, così una singola pressione attiva la modalità Pronto ovunque.";
+"watch_setup.step2.illust_button" = "Tasto Azione";
+"watch_setup.step2.illust_assign" = "Assegna a DiveCore";
+"watch_setup.step2.subtitle" = "Da iPhone";
+"watch_setup.step2.s1" = "Apri l'app \"Watch\" su iPhone";
+"watch_setup.step2.s2" = "Scheda Watch → \"Tasto Azione\"";
+"watch_setup.step2.s3" = "Azione → App → \"DiveCore\"";
+"watch_setup.step2.s4" = "Facoltativamente assegna \"Tieni premuto\" allo stesso modo";
+"watch_setup.step2.alt_title" = "Oppure direttamente su Apple Watch";
+"watch_setup.step2.alt_desc" = "Impostazioni → Tasto Azione → Azione → App → DiveCore";
+"watch_setup.step2.result" = "Dopo questo, premendo il Tasto Azione si avvia DiveCore e si entra in modalità Pronto con il Blocco acqua di sistema attivato automaticamente.";
+
+"watch_setup.callout.title" = "Suggerimento";
+"watch_setup.callout.body" = "Entrando in modalità Pronto si attiva automaticamente il Blocco acqua di sistema. In superficie, tieni premuta la Digital Crown per sbloccare: così esci anche dalla modalità Pronto. Il blocco non si disattiva mai da solo.";
+
+/* Display Customization — Sections */
+"display.section.layout" = "Stile layout";
+"display.section.footer" = "Campi piè di pagina";
+"display.section.stats" = "Campi statistiche";
+"display.section.alerts" = "Stile avvisi";
+"display.fields_count" = "campi";
+"display.footer_desc" = "Seleziona i dati mostrati sotto la profondità. L'NDL è sempre incluso per sicurezza.";
+"display.stats_desc" = "Seleziona 6 campi per la schermata delle statistiche (griglia 2×3).";
+"display.slot" = "Slot";
+"display.safety_locked" = "Sicurezza richiesta";
+"display.preview" = "Anteprima";
+"display.preview_note" = "Valori di esempio: durante l'immersione compaiono le letture reali.";
+"display.reset_defaults" = "Ripristina predefiniti";
+
+/* Display Customization — Layout Styles */
+"display.layout.gauge" = "Indicatore";
+"display.layout.minimal" = "Minimale";
+"display.layout.technical" = "Tecnico";
+
+/* Display Customization — Color Themes (legacy v1 — kept for ocean_blue/garmin/mk3i; v2 keys defined below) */
+"display.theme.ocean_blue" = "Blu oceano";
+"display.theme.garmin" = "Garmin";
+"display.theme.mk3i" = "Shearwater";
+
+/* Display Customization — Data Fields */
+"display.field.depth" = "Profondità";
+"display.field.max_depth" = "Profondità max";
+"display.field.avg_depth" = "Profondità media";
+"display.field.ndl" = "NDL";
+"display.field.dive_time" = "Tempo immersione";
+"display.field.water_temp" = "Temp. acqua";
+"display.field.ascent_rate" = "Velocità di risalita";
+"display.field.heart_rate" = "Frequenza cardiaca";
+"display.field.tissue_load" = "Carico tissutale";
+"display.field.safety_stop" = "Sosta di sicurezza";
+"display.field.gf" = "GF";
+"display.field.dive_count" = "Numero immersioni";
+"display.field.surface_interval" = "Intervallo di superficie";
+
+/* Display Customization — Alert Styles */
+"display.alert.vibration" = "Solo vibrazione";
+"display.alert.color_flash" = "Lampeggio colore";
+"display.alert.text_banner" = "Banner di testo";
+"display.alert.all" = "Tutti (vibrazione + colore + banner)";
+
+/* Display Config v2 */
+"display.section.theme" = "Tema predefinito";
+"display.layout_variant" = "Layout schermata immersione";
+"display.layout_variant_desc" = "Scegli il design della schermata principale che preferisci.";
+"display.layout_v5" = "Tecnico";
+"display.layout_v5_desc" = "Indicatore grande · più informazioni a colpo d'occhio";
+"display.layout_classic" = "Minimale";
+"display.layout_classic_desc" = "Semplice griglia a 4 schede · colore personalizzabile";
+"display.theme_desc" = "Temi di colore curati — leggibilità testata. Modificando un qualsiasi colore sotto si passa a Personalizzato.";
+"display.theme.classic_dark" = "Scuro classico";
+"display.theme.ocean" = "Oceano";
+"display.theme.sunset" = "Tramonto";
+"display.theme.night_dive" = "Immersione notturna";
+"display.theme.tech" = "Tech";
+"display.theme.high_contrast" = "Alto contrasto";
+"display.theme.custom" = "Personalizzato";
+
+/* Estimated Dive Route */
+"route.section.title" = "Percorso di immersione stimato";
+"route.disclaimer" = "Non è un tracciamento GPS reale. Stimato da bussola, sensori di movimento e tempo trascorso, corretto dai rilevamenti GPS in superficie all'entrata/uscita.";
+"route.metric.avg_speed" = "VELOCITÀ MEDIA";
+"route.metric.activity" = "ATTIVITÀ";
+"route.metric.pattern" = "SCHEMA";
+"route.metric.drift" = "DERIVA DA CORRENTE";
+"route.metric.tortuosity" = "tortuosità";
+"route.metric.path_length" = "LUNGHEZZA PERCORSO";
+"route.no_gps" = "Nessun GPS di superficie disponibile — mostrate solo le informazioni";
+"log.no_gps_hint" = "Nessun GPS registrato per questa immersione — se la Posizione è disattivata per DiveCore sul tuo Apple Watch, i punti di entrata/uscita e i nomi dei siti di immersione non possono essere salvati.";
+"route.open_in_maps" = "Apri in Mappe";
+"route.section.3d" = "Percorso subacqueo 3D";
+"route.3d.hint" = "Trascina di lato per ruotare · pizzica per zoomare";
+"route.3d.legend_axis" = "Giù = più profondo · Punto = posizione attuale";
+"route.3d.depth_profile" = "Profilo di profondità";
+
+/* Share Card */
+"share.gas" = "Gas";
+"share.sac" = "SAC (stim.)";
+"share.pressure" = "Pressione";
+"share.pressure_est" = "Pressione (stim.)";
+"share.algorithm" = "Algoritmo";
+"share.dive_no" = "Immersione";
+"share.no_fly" = "Non volare";
+"share.preview.title" = "Anteprima condivisione";
+"share.preview.options" = "Includi nella scheda";
+"share.preview.always_shown" = "Grafico profondità, Profondità max e Temp. acqua sono sempre mostrati";
+"share.preview.always_shown_fmt" = "Sempre nella scheda: %@";
+"share.share" = "Condividi";
+"share.option.mode" = "Modalità immersione";
+"share.option.date" = "Data";
+"share.option.location" = "Posizione";
+"share.option.duration" = "Tempo immersione";
+"share.option.avg_depth" = "Profondità media";
+"route.pattern.straight" = "Rettilineo";
+"route.pattern.loop" = "Anello";
+"route.pattern.exploratory" = "Esplorativo";
+"route.speed_class.relaxed" = "Rilassato";
+"route.speed_class.cruising" = "Di crociera";
+"route.speed_class.active" = "Attivo";
+"route.activity_class.low" = "Bassa";
+"route.activity_class.medium" = "Media";
+"route.activity_class.high" = "Alta";
+"display.section.accent_color" = "Colore in evidenza";
+"display.pick_color" = "Scegli colore";
+"display.color.cyan" = "Ciano";
+"display.color.blue" = "Blu";
+"display.color.green" = "Verde";
+"display.color.orange" = "Arancione";
+"display.color.white" = "Bianco";
+"display.section.bottom_cards" = "Schede inferiori";
+"display.bottom_cards_desc" = "Seleziona i dati da mostrare nei 3 slot delle schede inferiori.";
+"display.fixed_fields_note" = "Profondità, Velocità di risalita e NDL sono sempre mostrati.";
+"display.section.max_ring" = "Anello MAX";
+"display.max_ring_desc" = "Seleziona i dati da mostrare nell'anello MAX.";
+"display.ring_field" = "Dati anello";
+"display.section.individual_colors" = "Colori individuali";
+"display.depth_color" = "Numero profondità";
+"display.max_ring_color" = "Anello MAX";
+"display.section.scuba_cards" = "Schede inferiori scuba";
+"display.scuba_cards_desc" = "Seleziona i dati da mostrare nei 3 slot delle schede inferiori durante l'immersione scuba.";
+
+/* AI Report — Section Headers (XAI Localization) */
+"report.title" = "Report IA";
+"report.list_title" = "Report IA";
+"report.card_title" = "Report immersione IA";
+"report.dive_score" = "PUNTEGGIO IMMERSIONE";
+"report.ai_analysis" = "ANALISI IA";
+"report.depth_risk_profile" = "PROFILO PROFONDITÀ E RISCHIO";
+"report.stress_zones" = "ZONE DI STRESS";
+"report.air_consumption" = "CONSUMO ARIA (STIMATO)";
+"report.vs_average" = "RISPETTO ALLA TUA MEDIA";
+"report.recommendations" = "CONSIGLI";
+"report.risk_timeline" = "CRONOLOGIA RISCHIO";
+"a11y.risk_timeline_chart" = "Grafico della cronologia del rischio";
+"a11y.risk_timeline_value" = "Rischio medio %1$d su 100, picco di %2$d dopo %3$@";
+"report.individual_dives" = "SINGOLE IMMERSIONI";
+"report.depth_consistency" = "COSTANZA PROFONDITÀ";
+"report.hr_recovery" = "RECUPERO FC";
+"report.ai_performance" = "Analisi IA";
+"report.ai_subtitle" = "Approfondimenti sulle prestazioni di immersione con IA";
+"report.score_history" = "Cronologia punteggi";
+"report.all_reports" = "Report";
+"report.latest" = "ULTIMO REPORT";
+"report.score" = "PUNTEGGIO";
+"report.zones_count" = "zone";
+
+/* AI Report — Risk Levels */
+"report.risk.safe" = "BASSO";
+"report.risk.moderate" = "MODERATO";
+"report.risk.elevated" = "ELEVATO";
+"report.risk.high" = "ALTO";
+
+/* AI Report — Metrics */
+"report.metric.max_depth" = "PROFONDITÀ MAX";
+"report.metric.duration" = "DURATA";
+"report.metric.avg_hr" = "FC MEDIA";
+"report.metric.max_hr" = "FC MAX";
+
+/* AI Report — Trend Dashboard */
+"report.trend.avg_score" = "PUNTEGGIO MEDIO";
+"report.trend.trend" = "TENDENZA";
+"report.trend.avg_risk" = "RISCHIO MEDIO";
+"report.trend.top_trigger" = "FATTORE PRINCIPALE";
+
+/* AI Report — Comparison Tiles */
+"report.comparison.sac" = "SAC";
+"report.comparison.ndl" = "NDL";
+"report.comparison.hr" = "FC";
+"report.comparison.depth" = "PROFONDITÀ";
+"report.comparison.time" = "TEMPO";
+
+/* Score Breakdown (XAI) */
+"breakdown.title" = "Dettaglio punteggio";
+"breakdown.base" = "Punteggio base";
+"breakdown.rapid_ascent" = "Risalita rapida";
+"breakdown.ndl_approach" = "Avvicinamento NDL";
+"breakdown.deco_obligation" = "Obbligo di decompressione";
+"breakdown.high_avg_risk" = "Rischio medio alto";
+"breakdown.depth_oscillation" = "Oscillazione profondità";
+"breakdown.hr_spike" = "Picco FC";
+"breakdown.stable_hr" = "Frequenza cardiaca stabile";
+"breakdown.good_ascent" = "Buona velocità di risalita";
+"breakdown.total" = "Punteggio finale";
+"breakdown.info_button" = "Come viene calcolato questo punteggio?";
+"breakdown.count_format" = "%d × %dpunti";
+"breakdown.minutes_format" = "%d min × %dpunti/min";
+"breakdown.avg_risk_format" = "Rischio medio %d (eccesso × -0,5)";
+
+/* Score Methodology Sheet */
+"methodology.title" = "Come viene calcolato il punteggio?";
+"methodology.risk_weights" = "Pesi dell'INDICE DI RISCHIO";
+"methodology.weight.hr" = "Stress frequenza cardiaca";
+"methodology.weight.ascent" = "Rischio velocità di risalita";
+"methodology.weight.depth" = "Variabilità profondità";
+"methodology.weight.repetitive" = "Immersione ripetitiva";
+"methodology.weight.thermal" = "Stress termico";
+"methodology.penalty_title" = "Regole di penalità";
+"methodology.penalty.rapid_ascent" = "Risalita rapida: -5 punti ciascuna";
+"methodology.penalty.ndl" = "Permanenza con NDL < 5 min: -3 punti/min";
+"methodology.penalty.deco" = "Obbligo di decompressione: -5 punti/min";
+"methodology.penalty.yoyo" = "Oscillazione profondità: -8 punti ciascuna";
+"methodology.penalty.hr_spike" = "Picco FC: -3 punti ciascuno";
+"methodology.penalty.high_risk" = "Rischio medio > 50: eccesso × -0,5";
+"methodology.bonus_title" = "Regole di bonus";
+"methodology.bonus.stable_hr" = "FC stabile (σ < 10 bpm): +5 punti";
+"methodology.bonus.good_ascent" = "Buona velocità di risalita (%@): +5 punti";
+"methodology.disclaimer" = "Questo punteggio è solo a titolo di riferimento e non sostituisce le attrezzature di sicurezza.";
+
+/* SAC Disclaimer (enhanced) */
+"report.sac.disclaimer.enhanced" = "Questi valori sono solo stime basate sulla FC. Il consumo d'aria reale può variare in modo significativo. Non usare per la pianificazione delle immersioni.";
+
+/* Disclaimer */
+"disclaimer.not_certified" = "Questa app non sostituisce un computer subacqueo certificato. Usala solo come supporto e registro per immersioni ricreative.";
+
+/* Safety Disclaimer Modal */
+"disclaimer.title" = "Avviso di sicurezza importante";
+"disclaimer.heading" = "Prima di immergerti";
+"disclaimer.point1_title" = "Non è un computer subacqueo certificato";
+"disclaimer.point1_desc" = "DiveCore è un assistente e registro per immersioni ricreative. NON sostituisce un computer subacqueo certificato. Porta sempre con te un computer subacqueo principale certificato.";
+"disclaimer.point2_title" = "Nessun consiglio medico";
+"disclaimer.point2_desc" = "I calcoli di decompressione, le valutazioni del rischio e tutte le analisi sono solo a scopo informativo. Non costituiscono consigli medici o di sicurezza.";
+"disclaimer.point3_title" = "Immergiti a tuo rischio";
+"disclaimer.point3_desc" = "L'immersione comporta rischi intrinseci tra cui malattia da decompressione (MDD), barotrauma e annegamento. Addestramento adeguato, attrezzatura e procedure con il compagno sono di tua responsabilità.";
+"disclaimer.point4_title" = "Accuratezza dei dati";
+"disclaimer.point4_desc" = "I dati dei sensori, le letture di profondità e i calcoli possono contenere errori. Non fare mai affidamento esclusivamente su questa app per decisioni critiche per la sicurezza sott'acqua.";
+"disclaimer.point5_desc" = "Non praticare mai apnea da soli. La sincope da risalita può colpire senza preavviso e questa app non è in grado di rilevarla. La modalità apnea disattiva gli allarmi di decompressione, NDL e gas. Immergiti solo con supervisione diretta e qualificata.";
+"disclaimer.point5_title" = "L'apnea ha rischi propri";
+"disclaimer.accept" = "Ho capito e accetto";
+"disclaimer.scroll_hint" = "Scorri fino in fondo per continuare";
+"disclaimer.footer" = "Continuando, riconosci di aver letto e compreso questi avvisi di sicurezza.";
+
+/* Privacy Policy */
+"privacy.title" = "Informativa sulla privacy";
+"privacy.section_data" = "Raccolta dati";
+"privacy.data_desc" = "DiveCore registra i dati di immersione (profondità, durata, frequenza cardiaca) dai sensori di Apple Watch e li memorizza localmente sul tuo dispositivo. I log e i report di immersione — esclusi i dati di frequenza cardiaca — vengono sincronizzati nel tuo database iCloud privato quando hai effettuato l'accesso con Apple ID.";
+"privacy.section_health" = "Dati HealthKit";
+"privacy.health_desc" = "I dati di frequenza cardiaca e profondità subacquea sono accessibili tramite HealthKit solo durante le sessioni di immersione (compresa la breve fase di pronto). Le misurazioni della frequenza cardiaca e i relativi eventi (zone di picco, voci di punteggio basate sulla FC, cronologia rischio) restano sul tuo dispositivo — non vengono mai caricati su iCloud, sui nostri server o presso terze parti. Le statistiche composite sincronizzate su iCloud, come il punteggio immersione e il consumo d'aria stimato (SAC), sono calcolate sul dispositivo da più sensori inclusa la frequenza cardiaca, ma non contengono valori di frequenza cardiaca.";
+"privacy.section_location" = "Dati di posizione";
+"privacy.location_desc" = "Le coordinate GPS vengono registrate nei punti di entrata e uscita dell'immersione. I dati di posizione sono memorizzati solo nei tuoi log di immersione e nel database privato iCloud.";
+"privacy.section_cloud" = "Sincronizzazione iCloud";
+"privacy.cloud_desc" = "Log di immersione, report e impostazioni vengono sincronizzati tramite il tuo database privato iCloud, crittografati in transito e a riposo (crittografia end-to-end quando la Protezione dei dati avanzata è attiva sul tuo Apple ID). Nessun dato di immersione, salute o posizione è memorizzato sui nostri server. L'unico dato lato server è un token opaco di Accesso con Apple, conservato esclusivamente per revocare il tuo accesso quando elimini l'account.";
+"privacy.section_sharing" = "Condivisione dati";
+"privacy.sharing_desc" = "DiveCore non vende, condivide o trasmette i tuoi dati personali a terze parti. Tutti i dati restano sul tuo dispositivo e nel tuo account iCloud privato.";
+"privacy.section_delete" = "Eliminazione dati";
+"privacy.delete_desc" = "Puoi eliminare singoli log e report di immersione in qualsiasi momento. La disinstallazione dell'app rimuove tutti i dati locali. I dati iCloud possono essere gestiti tramite Impostazioni > Apple ID > iCloud.";
+"privacy.contact" = "Per richieste sulla privacy: support@furyus.dev";
+
+/* App Info Links */
+"settings.app_privacy" = "Informativa sulla privacy";
+"settings.app_terms" = "Termini d'uso";
+
+/* Tab Bar — Studio */
+"tab.studio" = "Studio";
+
+/* DiveCore Studio */
+"studio.subtitle" = "Correzione foto subacquee";
+"studio.import" = "Importa";
+/* v1.2 (2026-06 실사용 점검): Studio 파일 백업 미포함 고지 + 복원 후 무음 정리 1회 안내 */
+"studio.local_only_notice" = "Le foto e i video di Studio sono memorizzati solo su questo dispositivo e non vengono ripristinati dal backup iCloud o dal trasferimento del dispositivo. Esporta i risultati che vuoi conservare nell'app Foto.";
+"studio.pruned_title" = "Alcuni progetti rimossi";
+"studio.pruned_message" = "I progetti i cui file sorgente non sono stati trovati sono stati rimossi dalla libreria. I file di Studio non sono inclusi nel backup iCloud, quindi non possono essere recuperati dopo un trasferimento o ripristino del dispositivo.";
+"studio.projects_count" = "progetti";
+"studio.empty_title" = "Nessuna foto";
+"studio.empty_subtitle" = "Importa foto subacquee e ripristina\ni colori perduti sott'acqua.";
+"studio.import_first" = "Importa la tua prima foto";
+"studio.linked" = "Collegata all'immersione";
+"studio.feature.manual" = "Correzione manuale";
+"studio.feature.manual_desc" = "Regola con precisione Rosso, Contrasto e Saturazione tramite cursori.";
+"studio.feature.auto" = "Correzione automatica IA";
+"studio.feature.auto_desc" = "Analisi automatica del colore e correzione subacquea.";
+"studio.feature.depth" = "Correzione basata sulla profondità";
+"studio.feature.depth_desc" = "Correzione basata sulla fisica usando i dati del tuo log di immersione.";
+
+/* Photo Editor */
+"photo.mode.auto" = "Auto";
+"photo.mode.manual" = "Manuale";
+"photo.mode.depth" = "Profondità";
+"photo.water.tropical" = "Tropicale";
+"photo.water.temperate" = "Temperata";
+"photo.water.cold_green" = "Fredda/Verde";
+"photo.water.murky" = "Torbida";
+"photo.water.deep_blue" = "Blu profondo";
+"photo.water_type" = "Tipo di acqua";
+"photo.water_type.auto" = "IA Auto";
+"photo.water_type.manual" = "Manuale";
+"photo.slider.red" = "Ripristino rosso";
+"photo.slider.contrast" = "Contrasto";
+"photo.slider.saturation" = "Saturazione";
+"photo.slider.color_temp" = "Temp. colore";
+"photo.slider.dehaze" = "Riduzione foschia";
+"photo.slider.clarity" = "Nitidezza";
+"photo.slider.brightness" = "Luminosità";
+"photo.slider.green" = "Verde";
+"photo.slider.blue" = "Blu";
+"photo.slider.intensity" = "Intensità";
+"photo.enhancement_style" = "Stile di miglioramento";
+"photo.intensity.natural" = "Naturale";
+"photo.intensity.balanced" = "Bilanciato";
+"photo.intensity.enhanced" = "Intenso";
+"photo.intensity.natural_desc" = "Stile documentaristico naturale — come lo vedevano i tuoi occhi";
+"photo.intensity.balanced_desc" = "Miglioramento colore moderato — miglioramento sottile";
+"photo.intensity.enhanced_desc" = "Recupero colore visibile — esaltazione del colore subacqueo";
+"photo.reset" = "Ripristina tutto";
+"photo.original" = "Originale";
+"photo.corrected" = "Corretta";
+"photo.compare" = "Confronta";
+"photo.export" = "Esporta";
+"photo.export_success" = "Foto esportata con successo";
+"photo.delete" = "Elimina";
+"photo.done" = "Fatto";
+"photo.cancel" = "Annulla";
+"photo.pro_hint" = "Sblocca i cursori avanzati con DiveCore Pro";
+"photo.compare.title" = "Prima / Dopo";
+"photo.compare.before" = "Prima";
+"photo.compare.split" = "Diviso";
+"photo.compare.after" = "Dopo";
+"photo.analysis.title" = "Analisi IA";
+"photo.depth.select_log" = "Collega log immersione";
+"photo.depth.no_logs_title" = "Nessun registro di immersione";
+"photo.depth.no_logs_message" = "La correzione in base alla profondità usa la profondità di un’immersione registrata. Registra un’immersione con Apple Watch, poi collegala qui.";
+"photo.depth.absorbed" = "assorbito";
+"photo.depth.red_absorbed_fmt" = "Rosso assorbito: %@";
+"photo.depth.shallow" = "Perdita di colore minima";
+"photo.depth.red_loss" = "Inizia la perdita del rosso";
+"photo.depth.orange_loss" = "Arancione/Rosso perduti";
+"photo.depth.yellow_loss" = "Giallo/Rosso perduti";
+"photo.depth.deep_blue" = "Blu dominante";
+"photo.error.load_failed" = "Caricamento dell'immagine non riuscito";
+"photo.error.export_failed" = "Esportazione non riuscita";
+"photo.error.save_to_photos_failed" = "Salvataggio su Foto non riuscito";
+
+/* Watermark */
+"photo.watermark.title" = "Filigrana DiveCore";
+"photo.watermark.style.minimal" = "Minimale";
+"photo.watermark.style.detailed" = "Dettagliata";
+"photo.watermark.style.logoOnly" = "Logo";
+"photo.watermark.style.diveLogCard" = "Scheda immersione";
+"photo.watermark.logo_toggle" = "Logo";
+
+/* Studio Sections */
+"studio.section.photo" = "MODIFICA FOTO IA";
+"studio.section.video" = "MODIFICA VIDEO IA";
+"studio.batch" = "Batch";
+"studio.import_photo" = "Importa foto";
+"studio.import_video" = "Importa video";
+"studio.video_empty_desc" = "Importa video subacquei e applica la correzione colore con IA.";
+"studio.title" = "DiveCore Studio";
+"studio.before" = "PRIMA";
+"studio.after" = "DOPO";
+"studio.delete_confirm_title" = "Eliminare il progetto?";
+"studio.delete_confirm" = "Elimina";
+"studio.delete_cancel" = "Annulla";
+"studio.delete_confirm_message" = "Questo progetto verrà eliminato definitivamente.";
+
+/* Photo Editor — Additional */
+"photo.slider.denoise" = "Riduzione rumore";
+"photo.upscale" = "UPSCALE";
+"photo.ai_auto" = "IA Auto";
+
+/* Video Editor */
+"video.title" = "Modifica video";
+"video.preview_frame" = "FOTOGRAMMA ANTEPRIMA";
+"video.ai_auto" = "IA Auto";
+"video.reset" = "Ripristina";
+"video.output_resolution" = "RISOLUZIONE DI USCITA";
+"video.export" = "Esporta video";
+"video.export_success" = "Esportazione completata — salvato in Foto";
+"video.export_success_local" = "Esportazione completata — salvato in DiveCore Studio";
+"video.play_original" = "Originale";
+"video.play_exported" = "Riproduci corretto";
+"video.status.exported" = "Esportato";
+"video.status.processing" = "Elaborazione";
+"video.status.failed" = "Non riuscito";
+"video.status.preparing" = "Preparazione…";
+"video.status.frames" = "Elaborazione dei fotogrammi…";
+"video.status.audio" = "Copia dell’audio…";
+"video.status.finalizing" = "Finalizzazione…";
+"video.status.complete" = "Completato";
+
+/* Batch Processing */
+"batch.title" = "Elaborazione batch";
+"batch.header" = "Elaborazione IA in batch";
+"batch.subtitle" = "Seleziona foto e applica correzioni in blocco";
+"batch.upscale" = "UPSCALE";
+"batch.watermark" = "Filigrana";
+"batch.processing" = "Elaborazione...";
+"batch.queue" = "Coda";
+"batch.clear" = "Svuota";
+"batch.select_photos" = "SELEZIONA FOTO";
+"batch.empty" = "Nessuna foto in Studio. Importa prima le foto.";
+"batch.status.queued" = "In coda";
+"batch.status.processing" = "Elaborazione...";
+"batch.status.completed" = "Completato";
+"batch.status.failed" = "Non riuscito: %@";
+
+/* iCloud Backup Settings */
+"cloud.nav_label" = "Backup log immersione su iCloud";
+"cloud.nav_subtitle" = "Esegui backup, sincronizza e ripristina i log di immersione dopo reinstallazioni e cambi di dispositivo.";
+"cloud.nav_title" = "Backup iCloud";
+"cloud.status_title" = "Backup account Apple";
+"cloud.status_on" = "I tuoi log di immersione possono essere salvati e ripristinati con il tuo account Apple.";
+"cloud.status_off" = "Il backup iCloud è disattivato. I log di immersione sono memorizzati solo localmente su questo iPhone.";
+"cloud.status_unavailable" = "iCloud non è disponibile. Controlla le impostazioni di Apple ID e iCloud Drive.";
+"cloud.label_signed_in" = "Connesso";
+"cloud.signed_in_apple_account" = "Account Apple";
+"cloud.label_backup" = "Backup";
+"cloud.label_last_backup" = "Ultimo backup";
+"cloud.label_local_logs" = "Log locali";
+"cloud.value_enabled" = "Attivato";
+"cloud.value_off" = "Disattivato";
+"cloud.value_never" = "Mai";
+"cloud.section_controls" = "CONTROLLI DI BACKUP";
+"cloud.toggle_use" = "Usa backup iCloud";
+"cloud.toggle_desc" = "Mantiene i log di immersione recuperabili dopo una reinstallazione e su un nuovo iPhone.";
+"cloud.msg_enabled" = "Backup iCloud attivato.";
+"cloud.msg_disabled" = "Backup iCloud disattivato. I log restano solo locali.";
+"cloud.btn_syncing" = "Sincronizzazione...";
+"cloud.btn_backup_now" = "Esegui backup ora";
+"cloud.btn_backup_desc" = "Carica su iCloud i log attuali e i marcatori di eliminazione.";
+"cloud.section_restore" = "RIPRISTINO";
+"cloud.btn_restore_merge" = "Ripristina e unisci";
+"cloud.btn_restore_merge_desc" = "Combina i log locali con iCloud ed elimina i duplicati per ID log.";
+"cloud.btn_restore_replace" = "Sostituisci i locali con iCloud";
+"cloud.btn_restore_replace_desc" = "Usa la copia iCloud come fonte attendibile su questo iPhone.";
+"cloud.alert_merge_title" = "Unire ai log iCloud?";
+"cloud.alert_merge_msg" = "I log locali verranno uniti ai log iCloud. Gli ID duplicati vengono deduplicati e i log eliminati restano eliminati.";
+"cloud.alert_replace_title" = "Sostituire i log locali?";
+"cloud.alert_replace_msg" = "Questo sostituisce i log locali con la copia iCloud. Le voci eliminate tracciate in iCloud restano eliminate.";
+"cloud.alert_cancel" = "Annulla";
+"cloud.alert_merge" = "Unisci";
+"cloud.alert_replace" = "Sostituisci";
+"cloud.section_privacy" = "PRIVACY";
+"cloud.privacy_desc" = "Log di immersione, report, marcatori di eliminazione e metadati del profilo sono memorizzati nel tuo database privato iCloud. I dati sono limitati al tuo account Apple e non sono condivisi con altri utenti.";
+"cloud.msg_initial_sync" = "Sincronizzazione iCloud iniziale completata.";
+"cloud.msg_backup_done" = "Backup completato alle %@.";
+"cloud.msg_unavailable" = "Il backup iCloud non è disponibile.";
+"cloud.msg_backup_failed" = "Backup non riuscito. Controlla la rete e riprova.";
+"cloud.msg_sync_in_progress" = "Una sincronizzazione è già in corso. Riprova tra un momento.";
+
+/* v4.0.8 (audit fixes M5/M7/iPhone UX/U8) */
+"settings.mail_not_configured" = "Mail non è configurata su questo dispositivo. Invia il feedback a support@furyus.dev";
+"delete_account.failed_retry" = "Riprova";
+"home.status.syncing" = "SINCRONIZZAZIONE";
+"home.status.synced" = "SINCRONIZZATO";
+"home.status.local_only" = "SOLO LOCALE";
+/* v1.1.2 (2026-06) localonly-chip-actionable: LOCAL ONLY 칩 탭 → iCloud 백업 설정 이동 힌트 */
+"home.status.local_only.hint" = "Tocca due volte per configurare il backup iCloud";
+"home.status.offline" = "OFFLINE";
+"home.status.sync_failed" = "SINCRONIZZAZIONE NON RIUSCITA";
+"home.cloud_error.retry" = "Riprova";
+/* v1.1.2 (2026-06) classified cloud-error copy — transient(network) shown calmly, never the raw CKError */
+"cloud.error.transient" = "Salvato su questo iPhone — il backup verrà eseguito automaticamente quando tornerai online.";
+"cloud.error.auth" = "Accedi a iCloud per eseguire il backup dei tuoi log di immersione.";
+"cloud.error.quota" = "Lo spazio di archiviazione iCloud è pieno. Libera spazio per continuare a eseguire il backup.";
+"cloud.error.generic" = "Il backup ha riscontrato un problema. I tuoi log sono al sicuro su questo iPhone; riprova più tardi.";
+"cloud.error.account" = "Impossibile raggiungere iCloud. Verifica di aver eseguito l'accesso e di avere spazio su iCloud, poi riprova.";
+"cloud.error.empty_cloud" = "iCloud non ha ancora immersioni salvate, quindi la sostituzione è stata annullata. I tuoi dati locali sono al sicuro.";
+"general.close" = "Chiudi";
+"restore.taking_longer" = "Sta richiedendo più tempo del previsto — continua in background";
+
+/* DebugLogs view (M3 cleanup) */
+"debuglogs.nav_title" = "Log di debug";
+"debuglogs.delete_all_title" = "Eliminare tutti i log?";
+"debuglogs.delete_all_button" = "Elimina tutto";
+"debuglogs.delete_all_confirm_format" = "Questo eliminerà definitivamente tutti i %d file di log di debug.";
+"debuglogs.section_title" = "Log sensori di immersione";
+"debuglogs.files_count_format" = "%d file · %@";
+"debuglogs.section_explanation" = "I log CSV vengono inviati automaticamente da Apple Watch dopo ogni immersione. Tocca un log per condividerlo per l'analisi.";
+"debuglogs.empty_title" = "Nessun log di debug";
+"debuglogs.empty_subtitle" = "I log appariranno qui dopo aver completato un'immersione con il tuo Apple Watch.";
+"cloud.msg_restore_unavailable" = "Il ripristino da iCloud non è disponibile.";
+"cloud.msg_restore_failed" = "Ripristino non riuscito. I tuoi dati locali sono rimasti invariati. Controlla la rete e riprova.";
+"cloud.msg_merge_done" = "Log locali e iCloud uniti con successo.";
+"cloud.msg_replace_done" = "Log locali sostituiti con la copia iCloud.";
+
+/* Dive Log Detail — Photos */
+"log.photos" = "Foto";
+
+/* Gas Card */
+"gas.pressure" = "Pressione";
+
+/* Watch Standalone Settings */
+"settings.watch_standalone_title" = "Impostazioni Watch";
+"settings.watch_gas_type" = "Tipo di gas";
+"settings.watch_volume" = "Volume";
+"settings.watch_start_pressure" = "Pressione iniziale";
+"settings.watch_tank" = "Bombola";
+"settings.watch_crown_hint" = "Usa la Digital Crown per regolare i valori";
+"settings.watch_ppo2_max" = "ppO2 max";
+"settings.watch_conservatism" = "Conservatività";
+"settings.watch_conservatism_footer" = "Le impostazioni conservative accorciano il limite di non decompressione e allungano le soste";
+"settings.watch_save_close" = "Salva e chiudi";
+
+/* Dive Score — Accessibility labels (color-blind friendly) */
+"dive_score.label.excellent" = "Eccellente";
+"dive_score.label.good" = "Buono";
+"dive_score.label.caution" = "Cautela";
+"dive_score.label.warning" = "Attenzione";
+
+/* v1.2 (2026-06 UX) — Score disclaimer (statistical metric, not a safety rating) */
+"dive_score.disclaimer" = "Metrica statistica — non una valutazione di sicurezza";
+
+/* Dive Report — score breakdown hint */
+"dive_report.score_breakdown_hint" = "Tocca per vedere il dettaglio del punteggio";
+
+/* Home — Hero CTA when report is nil */
+"home.hero.tap_to_analyze" = "Tocca per avviare l'analisi IA";
+"home.hero.trend_title" = "Punteggi immersioni recenti";
+
+/* Settings — saved toast */
+"settings.saved_toast" = "Impostazioni salvate";
+
+/* v3.3/v3.4 — Common Actions */
+"common.cancel" = "Annulla";
+"common.i_understand" = "Ho capito";
+"common.reset" = "Ripristina";
+
+/* v3.3/v3.4 — Alert Dialogs */
+"alert.reset_defaults.title" = "Ripristinare i predefiniti?";
+"alert.reset_defaults.body" = "Questo ripristinerà tutte le impostazioni ai valori predefiniti. I tuoi log di immersione e i dati del profilo verranno conservati.";
+"alert.ppo2_toxicity.title" = "Rischio di tossicità da ossigeno";
+"alert.ppo2_dive.body" = "Una PPO₂ di 1,50+ è oltre i limiti ricreativi.\nLa tossicità da ossigeno può causare convulsioni del CNS sott'acqua — solo per subacquei tecnici esperti.";
+
+/* v3.3/v3.4 — Settings Warnings */
+"settings.ppo2.dive_warning" = "Rischio di tossicità da ossigeno — solo subacquei esperti";
+"home.trend_header" = "TENDENZA PRESTAZIONI";
+"batch.warn.downscaled" = "Input ridotto per sicurezza della memoria";
+"batch.warn.upscale_reduced" = "Upscale ridotto a %@ per sicurezza della memoria";
+"batch.warn.photos_denied" = "Salvato solo localmente — permesso Foto negato";
+
+/* Cert levels — display labels (v5 r 2026-05-29; stored tag stays English) */
+"cert.open_water" = "Open Water";
+"cert.advanced" = "Advanced Open Water";
+"cert.rescue" = "Rescue Diver";
+"cert.divemaster" = "Divemaster";
+"cert.instructor" = "Instructor";
+
+/* v2.0 — 프리다이빙 완성(DNF/스타일/랩 거리/길게 누르기/세션 시간) */
+"freedive.discipline.dnf" = "Dinamica senza pinne (DNF)";
+"freedive.style.cwt" = "CWT — Constant Weight";
+"freedive.style.cwtb" = "CWTB — Bi-Fins";
+"freedive.style.fim" = "FIM — Free Immersion";
+"freedive.set.depth_style" = "Stile profondità";
+"freedive.set.pool_length" = "Lunghezza vasca";
+"freedive.session.span" = "Sessione";
+"freedive.session.dive_total" = "Tempo immersioni";
+"freedive.session.rest_total" = "Riposo totale";
+"share.freedive_discipline" = "Disciplina";
+"unit.bpm" = "bpm";
+"unit.hour_short" = "h";
+"paywall.purchase_pending_title" = "In attesa di approvazione";
+"cert.none" = "Nessuna";
+
+// ── Phase 2 (Pressure Slate): 4탭 IA · Today · Me ──
+"tab.today" = "Oggi";
+"tab.me" = "Io";
+"me.studio_library" = "Libreria progetti";
+"me.studio_library_desc" = "Progetti foto e video di Studio";
+"today.hero.watch_title" = "Apple Watch non pronta";
+"today.hero.watch_unpaired" = "L'app Watch non è collegata. Controlla l'abbinamento e l'installazione dell'app.";
+"today.hero.watch_healthkit_off" = "HealthKit è disattivato: la profondità non verrà registrata.";
+"today.hero.watch_cta" = "Apri impostazioni";
+"today.watch_update.title" = "Apri DiveCore su Apple Watch";
+"today.watch_update.body" = "Questo iPhone non ha ricevuto informazioni di versione aggiornate da DiveCore su Apple Watch. Apri DiveCore una volta sul Watch. Se l'App Store sul Watch offre un aggiornamento di DiveCore, installalo prima.";
+"today.hero.sync_pending_format" = "%d elementi in attesa di sincronizzazione dal Watch";
+"today.latest_dive" = "Ultima immersione";
+
+// ── Phase 3 (Pressure Slate): 데이터 출처 표기 ──
+"provenance.full_record" = "Registrazione completa";
+"provenance.partial" = "Parzialmente misurato";
+"provenance.estimated_summary" = "Stimato dal riepilogo";
+"provenance.short.partial" = "Parziale";
+"provenance.short.summary" = "Riepilogo";
+"provenance.estimated_tag" = "Stimato";
+"provenance.temp_source_note" = "Origine non registrata · sensore o stima";
+"provenance.synthetic_report" = "Sintetizzato dal riepilogo — senza profilo misurato, frequenza cardiaca, stress e rischio di risalita non vengono mostrati.";
+// v2.1 (오너 결정 2026-09-21): '부분 측정' 뱃지를 탭하면 펼쳐지는 '이 다이빙에 없는 기록'
+"provenance.detail.title" = "Dati non registrati per questa immersione";
+"provenance.missing.route" = "Percorso subacqueo";
+"provenance.missing.route.hint" = "La traccia del percorso secondo per secondo non è arrivata da Apple Watch. L'immersione è stata registrata con una versione precedente dell'app, oppure il trasferimento della registrazione dettagliata non è stato completato.";
+"provenance.missing.entry_gps" = "GPS del punto di entrata";
+"provenance.missing.entry_gps.hint" = "Nessun rilevamento GPS all'entrata. Se la Posizione è disattivata per DiveCore sul tuo Apple Watch, questo dato resta sempre vuoto.";
+"provenance.missing.water_temp" = "Temperatura dell'acqua";
+"provenance.missing.water_temp.hint" = "Per questa immersione non sono arrivate letture della temperatura dell'acqua.";
+"provenance.missing.gf" = "Impostazione di conservatività (GF)";
+"provenance.missing.gf.hint" = "I valori GF usati in questa immersione non sono arrivati. L'immersione è stata registrata con una versione precedente dell'app, oppure il trasferimento della registrazione dettagliata non è stato completato.";
+"provenance.detail.footer" = "I valori registrati, come profondità e tempo, restano misurazioni reali. Per questa immersione mancano solo le voci qui sopra.";
+"provenance.detail.a11y_hint" = "Tocca due volte per mostrare ciò che non è stato registrato per questa immersione";
+
+// ── Phase 5 (Pressure Slate): Dive Brief ──
+"plan.brief.title" = "Brief d'immersione";
+"plan.brief.desc" = "Invia il piano attuale (profondità, tempo, gas, snapshot GF) alla schermata Ready del Watch come scheda briefing. Solo visualizzazione — le impostazioni del Watch non cambiano.";
+"plan.brief.send" = "Invia brief al Watch";
+"plan.brief.sent" = "Inviato — in attesa del Watch";
+"plan.brief.queued" = "Offline — consegna alla connessione";
+"plan.brief.acked" = "Confermato sul Watch";
+
+// ── P1-5: Dive Brief 게이팅 ──
+"plan.brief.failed" = "Invio non riuscito — verifica abbinamento/installazione";
+"plan.brief.blocked" = "I piani oltre NDL/MOD non possono essere inviati — modifica il piano.";
+"plan.brief.gas_confirm" = "Questo piano ha un avviso di gas insufficiente. Inviare comunque?";
+"plan.brief.gas_confirm_send" = "Confermato — Invia";
+
+// ── v1.1.7 (2026-08): Planner — PADI RDP (metric) ──
+"planner.nitrox_ead_note" = "Il nitrox è pianificato con la RDP aria tramite la profondità equivalente in aria (EAD). Controlla anche la MOD sopra.";
+"planner.repetitive_dive" = "Immersione ripetitiva";
+"planner.repetitive_desc" = "Considera l’azoto residuo di un’immersione precedente (tabelle 2·3 della RDP). Si assume lo stesso gas per entrambe.";
+"planner.previous_depth" = "Profondità immersione precedente";
+"planner.previous_time" = "Tempo di fondo precedente";
+"planner.surface_interval" = "Intervallo di superficie";
+"planner.group_after_dive1" = "Gruppo dopo la 1ª immersione";
+"planner.group_after_si" = "Gruppo dopo l’intervallo";
+"planner.rnt" = "Tempo di azoto residuo (RNT)";
+"planner.adjusted_ndl" = "Limite di non decompressione corretto";
+"planner.no_residual" = "L’intervallo di superficie supera la tabella — nessun azoto residuo. Pianificata come nuova immersione.";
+"planner.warn_prev_exceeds_ndl" = "L’immersione precedente supera il limite di non decompressione RDP — gruppo di pressione non determinabile";
+"planner.pressure_group" = "Gruppo di pressione";
+"planner.total_bottom_time" = "Tempo di fondo totale";
+"planner.rdp_basis" = "Basato sul PADI Recreational Dive Planner (metrico) — profondità e tempo arrotondati per eccesso secondo le regole RDP. Valido dal livello del mare fino a 300 m di altitudine. Solo riferimento di pianificazione; segui il tuo computer subacqueo. Il tuo orologio calcola con Bühlmann ZHL-16C (con il tuo livello di conservatività) e può mostrare una curva di sicurezza più breve per lo stesso piano: segui l'orologio.";
+"planner.warn_depth_beyond_rdp" = "Profondità oltre la tabella RDP (max 42 m)";
+"planner.warn_repetitive_depth_limit" = "RDP: le immersioni ripetitive sono limitate a 40 m";
+"planner.warn_repetitive_not_permitted" = "RDP: nessuna immersione ripetitiva a questa profondità in questo gruppo di pressione — attendi di più o pianifica meno profondo";
+"planner.emergency_deco_short" = "Regola di emergenza RDP (sforamento ≤ 5 min): sosta di 8 min a %@, poi nessuna immersione per 6 h";
+"planner.emergency_deco_long" = "Regola di emergenza RDP (sforamento > 5 min): sosta di 15 min a %@ (aria permettendo), poi nessuna immersione per 24 h";
+"planner.warn_min_si_wx" = "RDP: se pianifichi 3 o più immersioni in un giorno, il gruppo di pressione W/X richiede almeno 1 h di intervallo di superficie";
+"planner.warn_min_si_yz" = "RDP: se pianifichi 3 o più immersioni in un giorno, il gruppo di pressione Y/Z richiede almeno 3 h di intervallo di superficie";
+"planner.warn_42m_emergency" = "RDP: 42 m è solo per emergenze — pianifica a 40 m o meno";
+"planner.safety_stop_required" = "Sosta di sicurezza obbligatoria — 3 min a %1$@ (RDP: entro 3 gruppi dal limite, o da %2$@ in poi)";
+"planner.info_rdp_rules" = "La RDP presuppone un profilo quadro e risalite non oltre %1$@. Immersione fredda o faticosa: pianifica %2$@ più profondo.";
+"planner.ead_format" = "EAD %@ → colonna RDP %@";
+"planner.rdp_depth_format" = "Colonna RDP %@";
+"planner.continuous_column_format" = "Immersione continua — colonna RDP %@ (immersione più profonda)";
+"planner.continuous_dive" = "Intervallo di superficie inferiore a 10 min — la RDP considera entrambe un’unica immersione continua (tempi di fondo sommati, profondità maggiore)";
+
+
+// MARK: - 계정 소유권 잠금 화면 (v1.1.7 지역화)
+"account.locked.title" = "I dati di immersione sono protetti";
+"account.locked.other_owner" = "Questo dispositivo contiene dati di immersione di un altro account Apple. Accedi con quell'account per aprirli.";
+"account.locked.unresolved_legacy" = "I dati di immersione esistenti non sono stati collegati in sicurezza a questo account Apple e sono rimasti intatti. Accedi con l'account originale o contatta l'assistenza.";
+"account.locked.generic" = "L'account attuale non può aprire i dati di immersione di questo dispositivo.";
+"account.locked.sign_out" = "Esci";
+"account.locked.claim_confirm_body" = "Fallo solo se le immersioni su questo iPhone sono tue. Non viene eliminato nulla e i dati diventano leggibili e sincronizzabili con questo account.";
+"account.locked.claim_confirm_title" = "Collegare questi dati al tuo account?";
+"account.locked.claim" = "Questi dati sono miei — collegali";
+
+// v2.0 (감사): 3D 경로 재생 컨트롤 VoiceOver 라벨
+"a11y.play" = "Riproduci";
+"a11y.pause" = "Pausa";
+"a11y.playback_speed" = "Velocità di riproduzione";
+"a11y.playback_position" = "Posizione di riproduzione";
+"settings.sync_requested" = "Inviato ad Apple Watch";
+
+
+/* ── App Intents / Siri / 바로가기 (v2.0 감사) ────────────────────────────
+   LocalizedStringResource·IntentDescription은 **리터럴 자체를 키로** 메인 번들에서 찾는다.
+   그 키가 .strings에 없어서 14개 로케일 전부 영어로 노출됐다. 키는 영어 원문 그대로 둔다. */
+"Start Dive Computer" = "Avvia computer subacqueo";
+"Opens the DiveCore app. Start the actual dive on your watch." = "Apre l’app DiveCore. Avvia l’immersione sull’orologio.";
+"Diving" = "Immersione";
+"Start your dive on the Apple Watch — press the Action Button or open DiveCore there." = "Avvia l’immersione su Apple Watch: premi il tasto Azione o apri DiveCore lì.";
+"How to End a Dive" = "Come terminare un’immersione";
+"Explains how to end a dive. Dives can only be ended on the watch — this cannot end one remotely." = "Spiega come terminare un’immersione. È possibile solo sull’orologio, non da remoto.";
+"This can’t end an active dive. End it on your Apple Watch: at the surface, press and hold the Digital Crown to release Water Lock — that ends the dive. While a decompression obligation is still owed, the dive keeps running." = "Non può terminare un’immersione in corso. Terminala su Apple Watch: in superficie, tieni premuta la Digital Crown per sbloccare il Blocco acqua; così l’immersione termina. Finché resta un obbligo di decompressione, l’immersione continua.";
+"Quick Start Dive" = "Avvio rapido immersione";
+"Opens the app. Start the actual dive on your watch." = "Apre l’app. Avvia l’immersione sull’orologio.";
+"Dive Mode" = "Modalità immersione";
+"Start Dive" = "Avvia immersione";
+"Scuba Diving" = "Immersione con autorespiratore";
+"Start your dive on the Apple Watch (Action Button or the app)." = "Avvia l’immersione su Apple Watch (tasto Azione o l’app).";
+
+/* v2.0 전체 감사: 하드코딩 영어 정정 */
+"cloud.error.foreign_owner" = "Il proprietario dei dati iCloud non corrisponde all’account Apple con cui hai eseguito l’accesso. Il backup è in pausa per proteggere i dati di entrambi gli account.";
+
+/* v2.0 전체 감사: 1일권은 비갱신 상품 — '자동 갱신' 문구와 분리 */
+"subscription.status_daypass_desc" = "Scade il %@ · nessun rinnovo automatico";
+
+/* v2.0 전체 감사: 임포트 실패가 조용히 버려지던 것 — 사용자 피드백 */
+"studio.import_failed_title" = "Importazione non riuscita";
+"studio.import_failed_photos" = "Impossibile salvare %d foto. Controlla lo spazio libero e riprova.";
+"studio.import_failed_video" = "Impossibile salvare il video. Controlla lo spazio libero e riprova.";
+"studio.import_failed_video_load" = "Impossibile caricare il video dalla libreria. Se è salvato su iCloud, controlla la connessione e riprova.";
+"studio.importing_video" = "Importazione del video…";
+
+/* v2.0 전체 감사: 배치·영상 처리 상태·오류가 하드코딩 영어였다 */
+"batch.summary_fmt" = "%1$d completate, %2$d non riuscite";
+"batch.err.load_original" = "Impossibile caricare l’originale";
+"batch.err.correction" = "Correzione non riuscita";
+"batch.err.save" = "Salvataggio non riuscito";
+"batch.warn.photos_export" = "Salvato solo localmente — esportazione in Foto non riuscita";
+"video.err.no_track" = "Nessuna traccia video trovata";
+"video.err.reader" = "Impossibile configurare il lettore video";
+"video.err.writer" = "Impossibile configurare la scrittura video";
+"video.err.dimensions" = "Dimensioni video non valide";
+"video.err.duration" = "Impossibile leggere la durata del video";
+"video.err.frame" = "Impossibile elaborare un fotogramma del video";
+"video.err.encode" = "Impossibile scrivere il video";
+"video.err.processing_fmt" = "Elaborazione non riuscita: %@";
+"video.err.cancelled" = "Elaborazione annullata";
+"video.err.original_missing" = "Video originale non trovato";
+"video.err.photos_save_fmt" = "Impossibile salvare in Foto: %@";
+"video.err.export_cancelled" = "Esportazione annullata";
+"video.err.export_interrupted" = "L’esportazione si è interrotta perché DiveCore è uscita dallo schermo. Tieni l’app aperta finché l’esportazione non termina, poi riprova.";
+"video.err.busy" = "È in corso l’esportazione di un altro video. Attendi il termine e riprova.";
+
+/* 2.2 lane F */
+"me.diver_card_desc" = "Brevetto e storico immersioni da mostrare al diving";
+"diver_card.title" = "Tessera sub";
+"diver_card.no_name" = "Nome non impostato";
+"diver_card.no_cert" = "Brevetto non impostato";
+"diver_card.cert_number" = "N. brevetto";
+"diver_card.cert_date" = "Rilasciato il";
+"diver_card.present" = "Mostra a schermo intero";
+"diver_card.share" = "Condividi tessera sub";
+"diver_card.edit_title" = "Modifica tessera sub";
+"diver_card.field.cert_number" = "Numero di brevetto";
+"diver_card.field.cert_date" = "Data del brevetto";
+"diver_card.fields_local_note" = "Nome e brevetto vengono aggiornati anche nel profilo. Numero e data del brevetto sono salvati su questo iPhone e non vengono sincronizzati con iCloud.";
+"diver_card.photos_section" = "Foto del brevetto";
+"diver_card.photo_front" = "Fronte";
+"diver_card.photo_back" = "Retro";
+"diver_card.photo_add" = "Aggiungi foto";
+"diver_card.photo_replace" = "Sostituisci";
+"diver_card.photo_remove" = "Rimuovi foto";
+"diver_card.photo_remove_short" = "Rimuovi";
+"diver_card.photo_view" = "Mostra la foto a schermo intero";
+"diver_card.photo_save_failed_title" = "Impossibile aggiungere la foto";
+"diver_card.photo_save_failed" = "Non è stato possibile caricare o salvare la foto. Controlla lo spazio libero sull’iPhone e riprova.";
+"diver_card.photo_remove_failed_title" = "Impossibile rimuovere la foto";
+"diver_card.photo_remove_failed" = "Non è stato possibile eliminare la foto, che resta salvata su questo iPhone. Riprova.";
+"diver_card.photos_local_note" = "Le foto del brevetto vengono salvate su questo iPhone in dimensioni ridotte e incluse nel backup dell’iPhone, quindi restano su un nuovo iPhone ripristinato da quel backup. Non vengono caricate con la sincronizzazione iCloud di DiveCore.";
+"diver_card.history_section" = "Storico immersioni";
+"diver_card.stat.scuba_dives" = "Immersioni con ARA";
+"diver_card.stat.bottom_time" = "Tempo di fondo totale";
+"diver_card.stat.deepest" = "Immersione più profonda";
+"diver_card.stat.last_dive" = "Ultima immersione";
+"diver_card.freedive_section" = "Apnea";
+"diver_card.stat.freedive_sessions" = "Sessioni";
+"diver_card.pb.depth" = "Record di profondità";
+"diver_card.pb.static" = "Record in statica";
+"diver_card.pb.distance" = "Record in dinamica";
+"diver_card.no_dives" = "Nessuna immersione registrata";
+"diver_card.history_disclaimer" = "Lo storico è calcolato dalle immersioni registrate in DiveCore. Questa tessera non è un attestato ufficiale di brevetto: porta con te la tessera o l’e-card della tua didattica.";
+"diver_card.share_include_photos" = "Includi foto";
+"diver_card.share_include_photos_desc" = "Aggiunge la foto del profilo e le foto del brevetto all’immagine condivisa. Disattivato per impostazione predefinita.";
+"log.mode_all" = "Tutte le immersioni";
+"log.mode_trips" = "Viaggi";
+"log.mode_picker" = "Vista del logbook";
+"trip.untitled_format" = "Viaggio · %@";
+"trip.stat.dives" = "Immersioni";
+"trip.stat.bottom_time" = "Tempo di fondo";
+"trip.rename" = "Rinomina viaggio";
+"trip.rename_placeholder" = "Nome del viaggio";
+"trip.rename_reset" = "Usa nome automatico";
+"trip.rename_message" = "Lascia vuoto per usare il nome automatico. I nomi dei viaggi sono salvati su questo iPhone e non vengono sincronizzati con iCloud.";
+"trip.dives_section" = "Immersioni";
+"trip.a11y_hint" = "Mostra le immersioni di questo viaggio";
+
+/* 2.2 lane A */
+"settings.group_data" = "Dati";
+"export.entry" = "Esporta e importa";
+"export.entry_desc" = "Esporta le immersioni in CSV, UDDF o JSON · Importa file UDDF";
+"export.title" = "Esporta e importa";
+"export.section.format" = "Formato";
+"export.format.csv" = "CSV (foglio di calcolo)";
+"export.format.csv_desc" = "Una riga per immersione. Si apre in Excel, Numbers o Fogli Google.";
+"export.format.uddf" = "UDDF";
+"export.format.uddf_desc" = "Per Subsurface e altri logbook di immersione. Include il profilo di profondità.";
+"export.format.json" = "Esportazione completa (JSON)";
+"export.format.json_desc" = "Tutti i valori di ogni log di immersione, profili di profondità inclusi. Per il tuo archivio: DiveCore non può reimportarlo.";
+"export.section.scope" = "Immersioni";
+"export.scope.all" = "Tutte";
+"export.scope.range" = "Intervallo di date";
+"export.range.from" = "Dal";
+"export.range.to" = "Al";
+"export.include_imported" = "Includi immersioni importate";
+"export.action" = "Esporta";
+"export.note.csv" = "I valori sono in unità metriche (m, °C, bar). Pressione finale e SAC sono stime, a meno che tu non abbia inserito la lettura del manometro: le colonne pressure_source e sac_source lo indicano.";
+"export.note.uddf" = "Le pressioni della bombola sono incluse solo se le hai inserite dal manometro. Le sessioni di apnea in piscina (STA, DYN, DNF) non sono incluse: per quelle usa il CSV o l’esportazione completa.";
+"export.note.json" = "Una copia di tutti i valori dei tuoi log DiveCore, con profili e marcatori. DiveCore non può reimportare questo file: su un nuovo iPhone i log vengono ripristinati dal backup iCloud quando accedi con lo stesso Apple ID. Report IA e foto non sono inclusi.";
+"export.error_title" = "Esportazione non riuscita";
+"export.error_message" = "Impossibile creare il file. Verifica che l’iPhone abbia spazio libero e riprova.";
+"export.single_title" = "Esporta questa immersione";
+"export.paywall_entry" = "Esporta i miei log di immersione";
+"import.section" = "Importa";
+"import.action" = "Importa file UDDF";
+"import.action_desc" = "Da Subsurface o da un altro computer subacqueo";
+"import.footer" = "Le immersioni importate compaiono nel logbook con l’etichetta Importata. Restano su questo iPhone (non vengono sincronizzate con iCloud né inviate all’orologio) e DiveCore non le usa per il divieto di volo, l’NDL o l’analisi IA.";
+"import.delete_all_fmt" = "Elimina tutte le importate (%d)";
+"import.delete_all_title" = "Eliminare tutte le immersioni importate?";
+"import.delete_all_message" = "Le immersioni importate verranno rimosse da questo iPhone. Le immersioni registrate con DiveCore non vengono toccate. L’azione non può essere annullata.";
+"import.result_title" = "Importazione completata";
+"import.result_nothing_title" = "Niente di nuovo da importare";
+"import.result.incomplete" = "Il file è terminato in modo imprevisto: le immersioni successive non sono state lette.";
+"import.result.where" = "Le trovi in fondo al logbook, con l’etichetta Importata.";
+"import.error_title" = "Impossibile importare il file";
+"import.error.unreadable_file" = "DiveCore non riesce ad aprire questo file. Salvalo nell’app File di questo iPhone e riprova.";
+"import.error.too_large" = "Il file è troppo grande per essere importato. Esporta meno immersioni alla volta e riprova.";
+"import.error.not_xml" = "Impossibile leggere il file. Potrebbe essere danneggiato o non essere un log di immersione UDDF.";
+"import.error.not_uddf" = "Questo non è un log di immersione UDDF. In Subsurface esporta le immersioni in formato UDDF, poi importa quel file.";
+"import.error.no_dives" = "Questo file UDDF non contiene immersioni.";
+"imported.badge" = "Importata";
+"imported.section_title" = "Immersioni importate";
+"imported.detail_title" = "Immersione importata";
+"imported.notice" = "Importata per il tuo archivio. DiveCore non usa questa immersione per il divieto di volo, l’NDL o l’analisi IA, e resta su questo iPhone: non viene sincronizzata con iCloud né inviata all’orologio.";
+"imported.delete_title" = "Eliminare questa immersione importata?";
+"imported.delete_message" = "Verrà rimossa da questo iPhone. Il file originale non viene modificato.";
+"imported.source_title" = "Origine";
+"imported.source_file_fmt" = "%1$@ · importata il %2$@";
+"export.note.uddf_single" = "Le pressioni della bombola sono incluse solo se le hai inserite dal manometro.";
+"export.uddf_skipped_title" = "Alcune sessioni non sono incluse";
+"export.uddf_skipped_hint" = "UDDF non prevede sessioni di statica o dinamica, né sessioni senza profilo di profondità. Il CSV e l’esportazione completa includono tutte le sessioni.";
+"import.error.not_ready" = "Il logbook si sta ancora caricando. Attendi un momento e riprova.";
+
+/* 2.2 lane D */
+/* 다이빙 디스플레이 — 테크니컬 히어로 하단 바 3칸 선택 */
+"display.bar.section" = "Barra inferiore";
+"display.bar.desc" = "Scegli cosa mostrano i tre spazi sotto la griglia nella schermata Tecnico.";
+"display.bar.fixed_note" = "Profondità, NDL, TTS, STOP AT, velocità di risalita e allarmi non si possono nascondere né spostare.";
+"display.bar.slot_left" = "Sinistra";
+"display.bar.slot_center" = "Centro";
+"display.bar.slot_right" = "Destra";
+"display.bar.option.gas_mix" = "Miscela";
+"display.bar.option.none" = "Nessuno";
+"display.bar.time_note" = "Il tempo di immersione resta sempre nella barra, così vedi il tempo di fondo durante l'immersione. Per spostarlo, scegli \"Tempo immersione\" in un altro spazio.";
+"display.bar.applies_after_dive" = "Le modifiche inviate durante un'immersione si applicano al suo termine.";
+
+/* 2.2 lane C */
+// 프리다이빙 정보 알림 설정(FreediveAlertSettingsView)과 로그 상세의 잠수 분석(FreediveAnalysisCard).
+"freedive.alerts.header" = "Avvisi di apnea";
+"freedive.alerts.depth" = "Avvisi di profondità";
+"freedive.alerts.time" = "Avvisi tempo di immersione";
+"freedive.alerts.rest" = "Avviso tempo di riposo";
+"freedive.alerts.interval" = "Ogni";
+"freedive.alerts.rest_at" = "Avviso a";
+"freedive.alerts.depth_note" = "Vibra una volta per ogni nuovo riferimento superato in discesa. Alla profondità obiettivo suona solo l'avviso dell'obiettivo.";
+"freedive.alerts.rest_note" = "Un timer che scegli tu. Con l'avviso di riposo breve attivo, questo avviso aspetta anche che sia trascorso il riposo consigliato.";
+"freedive.alerts.note" = "Solo informativo: l'orologio vibra e mostra un breve banner, senza nulla da toccare. Questi avvisi non possono rilevare il blackout: immergiti sempre con un compagno. Le modifiche valgono dalla prossima sessione.";
+"freedive.analysis.title" = "Analisi delle immersioni";
+"freedive.analysis.col_turn" = "Virata";
+"freedive.analysis.col_descent" = "Discesa";
+"freedive.analysis.col_ascent" = "Risalita";
+"freedive.analysis.col_bottom" = "Fondo";
+"freedive.analysis.col_pace" = "Passo";
+"freedive.analysis.deepest" = "Virata più profonda";
+"freedive.analysis.avg_turn" = "Prof. media di virata";
+"freedive.analysis.avg_time" = "Tempo medio";
+"freedive.analysis.avg_descent" = "Vel. media di discesa";
+"freedive.analysis.avg_ascent" = "Vel. media di risalita";
+"freedive.analysis.avg_bottom" = "Tempo medio sul fondo";
+"freedive.analysis.avg_hold" = "Apnea media";
+"freedive.analysis.avg_distance" = "Distanza media";
+"freedive.analysis.best_pace" = "Passo migliore";
+"freedive.analysis.avg_pace" = "Passo medio";
+"freedive.analysis.note_depth" = "Virata = punto più profondo. Fondo = entro il 10% dal punto più profondo. La velocità di discesa va dal primo campione al fondo, quella di risalita dal fondo alla superficie.";
+"freedive.analysis.note_pace_fmt" = "Il passo è il tempo per %@, da vasche × lunghezza della piscina. Il passo medio pesa ogni immersione in base alla distanza.";
+"freedive.analysis.note_resampled" = "≈ indica le immersioni in cui mancano alcuni campioni al secondo mentre lo schermo era attenuato; i loro tempi sono distribuiti in modo uniforme sulla durata misurata.";
+"freedive.analysis.note_incomplete" = "Le medie escludono le immersioni segnate con ⚠︎ (terminate in anticipo).";
+"freedive.analysis.note_incomplete_pace" = "Le medie e il passo migliore escludono le immersioni segnate con ⚠︎ (terminate in anticipo).";
+
+/* 2.2 lane B */
+"log.o2.cns_end" = "CNS O₂ a fine immersione";
+"log.o2.otu" = "OTU (questa immersione)";
+"log.o2.calculated_tag" = "Calcolato";
+"log.o2.calculated_note" = "Calcolato dal profilo di profondità registrato e dalla miscela di ossigeno della bombola (aria, se non è stata registrata alcuna miscela). Il CNS residuo delle immersioni precedenti non è incluso.";
+"log.o2.recorded_note" = "Include il CNS residuo delle immersioni precedenti. Calcolato con i limiti di esposizione all'ossigeno NOAA.";
+
+/* 2.2 lane timezone — log detail time-zone line (which clock the dive time is shown in). %@ = zone label like "GMT+8" */
+"log.time_zone.dive_local_fmt" = "Ora locale del sito d’immersione (%@)";
+"log.time_zone.estimated_fmt" = "Fuso orario %@ (stimato)";
+"log.time_zone.unknown" = "Fuso orario sconosciuto · mostrato con l’ora di questo iPhone";
+/* 2.2 lane timezone review — imported dive with no zone in the file: the file's own clock time is shown unchanged */
+"log.time_zone.unknown_as_imported" = "Fuso orario sconosciuto · ora mostrata come importata";
+
+/* 2.2 lane io */
+/* 가져온 다이브 CloudKit 동기화(ImportedDiveCloudSync.fieldsDeployed)가 켜진 뒤에만 쓰는 문구. 게이트가 꺼져 있는 동안은 기존 import.footer·imported.notice·import.delete_all_message·imported.delete_message가 사실이다(ImportedDiveSyncCopy). */
+"import.footer_synced" = "Le immersioni importate compaiono nel logbook con l’etichetta Importata e contano nelle statistiche del logbook. Se il backup iCloud è attivo, vengono salvate su iCloud insieme alle altre immersioni; non vengono inviate all’orologio. DiveCore non le usa per il divieto di volo, l’NDL, la decompressione, l’esposizione all’ossigeno (CNS) o l’analisi IA.";
+"imported.notice_synced" = "Importata per il tuo archivio. DiveCore non usa questa immersione per il divieto di volo, l’NDL, la decompressione, l’esposizione all’ossigeno (CNS) o l’analisi IA. Se il backup iCloud è attivo, viene salvata insieme alle altre immersioni; non viene inviata all’orologio.";
+"import.delete_all_message_synced" = "Le immersioni importate verranno rimosse da questo iPhone e dal backup iCloud. Le immersioni registrate con DiveCore non vengono toccate. L’azione non può essere annullata.";
+"imported.delete_message_synced" = "Verrà rimossa da questo iPhone e dal backup iCloud. Il file originale non viene modificato.";
+
+/* 2.2 wave1 tripscard (owner decisions 2026-09-27 §2·§10·§11) — BEGIN */
+"trip.suggestions_section" = "Viaggi suggeriti";
+"trip.suggestion.question" = "Raggruppare queste immersioni in un unico viaggio?";
+"trip.suggestion.extend_format" = "Aggiungere queste immersioni a «%@»?";
+"trip.suggestion.accept" = "Raggruppa";
+"trip.suggestion.accept_extend" = "Aggiungi";
+"trip.suggestion.dismiss" = "Ignora";
+"trip.suggestion.note" = "I suggerimenti nascono da immersioni vicine nel tempo (circa 2 giorni) e nel luogo (circa 100 km). Un viaggio viene salvato solo se lo accetti, e i suggerimenti ignorati non vengono più mostrati.";
+"trip.suggestion.a11y_hint" = "Mostra le immersioni suggerite";
+"trip.suggestion.preview_title" = "Viaggio suggerito";
+"trip.new" = "Nuovo viaggio";
+"trip.add_dives" = "Aggiungi immersioni";
+"trip.picker.select_dives" = "Seleziona immersioni";
+"trip.picker.move_note" = "Se scegli un’immersione di un altro viaggio, viene spostata in questo viaggio.";
+"trip.picker.in_trip_format" = "In «%@»";
+"trip.picker.none_available" = "Nessuna immersione da aggiungere";
+"trip.remove_dive" = "Rimuovi dal viaggio";
+"trip.split_here" = "Inizia un nuovo viaggio da qui";
+"trip.merge_previous" = "Unisci al viaggio precedente";
+"trip.merge_next" = "Unisci al viaggio successivo";
+"trip.ungroup" = "Separa il viaggio";
+"trip.ungroup_confirm_title" = "Separare questo viaggio?";
+"trip.ungroup_confirm_message" = "Le tue immersioni restano nel log. Non verranno più suggerite come viaggio.";
+"trip.empty_title" = "Ancora nessun viaggio";
+"trip.empty_message" = "DiveCore suggerisce viaggi a partire da immersioni vicine nel tempo e nel luogo. Puoi anche creare un viaggio tu stesso.";
+"trip.more_actions" = "Azioni del viaggio";
+"trip.gone" = "Questo viaggio non esiste più";
+"diver_card.share_include_cert_number" = "Includi n. brevetto";
+"diver_card.share_include_cert_number_desc" = "Aggiunge il numero del brevetto all’immagine condivisa. Disattivato per impostazione predefinita; l’ultima scelta viene ricordata.";
+"diver_card.photos_cloud_note" = "Le foto del brevetto vengono salvate in dimensioni ridotte e incluse nel backup dell’iPhone, quindi restano anche su un nuovo iPhone. Se il backup iCloud è attivo, vengono conservate anche nel tuo database iCloud privato.";
+"trip.suggestion.question_one" = "Salvare questa immersione come viaggio?";
+"trip.suggestion.extend_one_format" = "Aggiungere questa immersione a «%@»?";
+"diver_card.share_photos_show_cert_number" = "Nelle foto del brevetto il numero può essere visibile.";
+/* 2.2 wave1 tripscard — END */
+
+/* v2.2 cns 레인 (오너 결정 2026-09-27 §3) — CNS/OTU */
+"alarm.cns_caution_alert" = "Preavviso CNS all'80%: vibrazione e suono";
+"alarm.cns_caution_alert_note" = "L'80% è la soglia di preavviso prudenziale di DiveCore, non un limite di tossicità. Disattivandolo si spengono solo vibrazione e suono: l'orologio continua a mostrarlo. L'avviso CNS al 100% non si può disattivare: resta sullo schermo fino alla fine dell'immersione e vibra sempre.";
+"log.o2.model_range_exceeded" = "In questa immersione la PPO₂ ha superato 1,6 bar, fuori dall'intervallo del modello CNS. Il CNS di quel tempo è stato calcolato al tasso di 1,6 bar, quindi il valore reale può essere più alto.";
+
+/* 2.2 wave1 watchui (오너 결정 2026-09-27 §2 — 하단 바 HDG) */
+"display.bar.option.heading" = "Rotta (HDG)";
+"display.bar.heading_note" = "HDG mostra la rotta della bussola. Mostra -- quando la rotta non è affidabile, ad esempio se l'accesso alla posizione è disattivato o la bussola va calibrata.";
+
+/* 2.2 wave2 entitlement (오너 결정 §13): 구매 이력 없는 기본 보관함 배너 */
+"entitlement.archive_banner" = "Nessun abbonamento — i tuoi log e l’esportazione dei dati restano disponibili";
+"entitlement.archive_banner_cta" = "Passa a Pro";
+
+/* ==== 2.2 deviceaudit §15·§17 — begin ==== */
+"dive_mode.scuba_unavailable_watch" = "Il tuo Apple Watch non può misurare le profondità dell'immersione con bombole, quindi il computer subacqueo scuba non è disponibile. Serve un Apple Watch Ultra.";
+"log.no_fly.other_dive" = "L'attesa minima attuale deriva da un'altra immersione.";
+"settings.safety_emergency_number_invalid" = "Inserisci da 2 a 20 cifre. Fino ad allora resta il numero salvato.";
+"settings.profile_partly_saved" = "Alcune modifiche non sono state salvate";
+"settings.profile_not_saved" = "Non salvato";
+/* ==== 2.2 deviceaudit §15·§17 — end ==== */
+
+/* 2.2 통합 w2 (기본 보관함 실행 안내) — 프로모 종료 정보 알림 */
+"entitlement.promo_ended.title" = "Il periodo gratuito è terminato";
+"entitlement.promo_ended.message" = "I tuoi log, i dettagli, l’esportazione dei dati e il backup iCloud restano disponibili senza abbonamento. Nuovi report IA, nuovi progetti Studio e nuove immersioni su Apple Watch richiedono DiveCore Pro.";
+
+/* datum 프로필 레인 (오너 결정 2026-09-27 §1.8 — 수온 띠) — BEGIN */
+"datum.profile.temp_none" = "Nessun campione di temperatura dell’acqua in questo profilo.";
+"datum.profile.temp_range_a11y" = "da %1$@ a %2$@";
+"datum.profile.at_time_a11y" = "%@ dall'inizio dell'immersione";
+"datum.profile.elapsed_axis" = "Tempo trascorso";
+"datum.profile.temp_gap_a11y" = "non registrata in questo momento";
+/* datum 프로필 레인 — END */
+
+/* 2.3 Datum (datum-watch 레인, 오너 결정 2026-09-27 §1.6) — 워치 클래식 재도안: 칸 값만 고른다(DatumClassicGate → UIRenewal.datumClassic 뒤, 2.2 Release ON). 그 플래그를 끄면 2.2(154)의 테마·색 선택이 돌아온다(오너 추가 결정 5). */
+"display.layout_classic_desc_datum" = "Profondità grande · griglia a linee sottili";
+"display.section.classic_fields" = "Campi inferiori";
+"display.classic_fields_desc" = "Scegli i 3 valori della riga inferiore della prima pagina. I loro colori sono fissi e seguono solo lo stato dell’immersione.";

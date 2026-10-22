@@ -1,0 +1,62 @@
+# Xcode / Swift build artifacts
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Logs / temp
+*.log
+*.tmp
+
+# Local config (keep secrets out of VCS)
+*.local.xcconfig
+
+# Generated App Store promo images — render output of screenshots/_promo.mjs
+# (only the generation script is tracked; rendered PNGs are regenerable, ~42MB)
+프로모션이미지/
+# 같은 이유로 제외 — 로케일별 스토어 스크린샷 렌더 출력(171MB). 재생성 가능하므로 이력에 넣지 않는다.
+홍보 이미지/
+
+# Wrangler local state/cache (website/deploy-cloudflare.sh 실행 부산물)
+.wrangler/
+website-dist/
+website-server/.dev.vars
+website-server/.dev.vars.*
+
+# Dev tooling / agent config (not release artifacts)
+.claude/
+.agents/
+AGENTS.md
+
+# Screenshot & promo 스크래치/렌더 출력 (underscore-prefixed 디렉터리)
+#   _capture(앱 캡처 캐시) · _dd(빌드 산출물) · _*_out · _frame* · _choice* · _vidbg 등 — 전부 재생성 가능.
+screenshots/_*
+# 생성 **스크립트**는 추적한다. 종전 규칙이 도구와 출력을 한 줄로 묶는 바람에,
+#   _promo.mjs 등 옛 스크립트는 규칙 도입 전에 추가돼 추적되는데 이후에 만든 것들
+#   (_promo_v2.mjs, _slot6_capture.sh, _slot6_seed.py, _watch_appstore.sh …)만 빠져 있었다.
+#   스토어 자산을 어떻게 만들었는지가 이력에 남지 않으면 재생성이 재현되지 않는다.
+!screenshots/_*.mjs
+!screenshots/_*.sh
+!screenshots/_*.py
+
+# 서명 자재 — 절대 커밋하지 않는다. 배포 인증서 개인 키가 이력에 들어가면
+#   되돌릴 수 없고(이력에서 지워도 이미 배포된 클론에 남는다) 인증서를 폐기·재발급해야 한다.
+*.p12
+*.mobileprovision
+*.cer
+*.certSigningRequest
+AuthKey_*.p8

@@ -1,0 +1,1171 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EE2200022F50000000000002 /* DiveCoreComplications.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = EE2200012F50000000000001 /* DiveCoreComplications.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AABA189D2F3537FC00ECF232 /* watch Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = AABA18932F3537FC00ECF232 /* watch Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BB10AA012F40B10000AABB01 /* NoFlyWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BB10AA002F40B10000AABB00 /* NoFlyWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EE2200032F50000000000003 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AADF83EB2F31F8BC00A487B1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EE2200102F50000000000010;
+			remoteInfo = DiveCoreComplications;
+		};
+		AAE0CD442F3A721D00F25CA7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AADF83EB2F31F8BC00A487B1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AABA18922F3537FC00ECF232;
+			remoteInfo = "watch Watch App";
+		};
+		BB10AA022F40B10000AABB02 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AADF83EB2F31F8BC00A487B1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BB10AA102F40B10000AABB10;
+			remoteInfo = NoFlyWidgetExtension;
+		};
+		CC0000032F00000000000003 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AADF83EB2F31F8BC00A487B1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AABA18922F3537FC00ECF232;
+			remoteInfo = "watch Watch App";
+		};
+		DD0000032F00000000000003 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AADF83EB2F31F8BC00A487B1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AADF83F22F31F8BC00A487B1;
+			remoteInfo = DiveComputer;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		EE2200042F50000000000004 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				EE2200022F50000000000002 /* DiveCoreComplications.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AABA18A12F3537FC00ECF232 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				AABA189D2F3537FC00ECF232 /* watch Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB10AA032F40B10000AABB03 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BB10AA012F40B10000AABB01 /* NoFlyWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		EE2200012F50000000000001 /* DiveCoreComplications.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DiveCoreComplications.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		AABA18932F3537FC00ECF232 /* watch Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "watch Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AADF83F32F31F8BC00A487B1 /* DiveComputer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DiveComputer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB10AA002F40B10000AABB00 /* NoFlyWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NoFlyWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC0000012F00000000000001 /* watch Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "watch Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DD0000012F00000000000001 /* DiveComputerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DiveComputerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		AABA18AC2F35510B00ECF232 /* Exceptions for "DiveComputer" folder in "watch Watch App" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				AccountDeletionView.swift,
+				AuthManager.swift,
+				CloudKitManager.swift,
+				ContentView.swift,
+				iPhoneDiveViewModel.swift,
+				"Models+CloudKit.swift",
+				SignInView.swift,
+				SubscriptionManager.swift,
+				SubscriptionView.swift,
+			);
+			target = AABA18922F3537FC00ECF232 /* watch Watch App */;
+		};
+		FADE00012F00000000000001 /* Exceptions for "DiveComputer" folder in "DiveComputer" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				AppIcon.svg,
+				DiveComputer.storekit,
+				Info.plist.example,
+			);
+			target = AADF83F22F31F8BC00A487B1 /* DiveComputer */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		EE2200052F50000000000005 /* DiveCoreComplications */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DiveCoreComplications;
+			sourceTree = "<group>";
+		};
+		EE2200062F50000000000006 /* SurfaceWidgetKit */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SurfaceWidgetKit;
+			sourceTree = "<group>";
+		};
+		AABA18942F3537FC00ECF232 /* watch Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "watch Watch App";
+			sourceTree = "<group>";
+		};
+		AADF83F52F31F8BC00A487B1 /* DiveComputer */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				FADE00012F00000000000001 /* Exceptions for "DiveComputer" folder in "DiveComputer" target */,
+				AABA18AC2F35510B00ECF232 /* Exceptions for "DiveComputer" folder in "watch Watch App" target */,
+			);
+			path = DiveComputer;
+			sourceTree = "<group>";
+		};
+		BB10AA0F2F40B10000AABB0F /* NoFlyWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = NoFlyWidget;
+			sourceTree = "<group>";
+		};
+		CC0000022F00000000000002 /* watch Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "watch Watch AppTests";
+			sourceTree = "<group>";
+		};
+		DD0000022F00000000000002 /* DiveComputerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = DiveComputerTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EE2200072F50000000000007 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AABA18902F3537FC00ECF232 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AADF83F02F31F8BC00A487B1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB10AA042F40B10000AABB04 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC0000042F00000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD0000042F00000000000004 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA9F53AF2FE141C3006E7BE3 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				CC0000022F00000000000002 /* watch Watch AppTests */,
+				DD0000022F00000000000002 /* DiveComputerTests */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		AADF83EA2F31F8BC00A487B1 = {
+			isa = PBXGroup;
+			children = (
+				AADF83F52F31F8BC00A487B1 /* DiveComputer */,
+				AABA18942F3537FC00ECF232 /* watch Watch App */,
+				BB10AA0F2F40B10000AABB0F /* NoFlyWidget */,
+				EE2200052F50000000000005 /* DiveCoreComplications */,
+				EE2200062F50000000000006 /* SurfaceWidgetKit */,
+				AADF83F42F31F8BC00A487B1 /* Products */,
+				AA9F53AF2FE141C3006E7BE3 /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		AADF83F42F31F8BC00A487B1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AADF83F32F31F8BC00A487B1 /* DiveComputer.app */,
+				AABA18932F3537FC00ECF232 /* watch Watch App.app */,
+				BB10AA002F40B10000AABB00 /* NoFlyWidgetExtension.appex */,
+				EE2200012F50000000000001 /* DiveCoreComplications.appex */,
+				CC0000012F00000000000001 /* watch Watch AppTests.xctest */,
+				DD0000012F00000000000001 /* DiveComputerTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		EE2200102F50000000000010 /* DiveCoreComplications */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EE22000A2F5000000000000A /* Build configuration list for PBXNativeTarget "DiveCoreComplications" */;
+			buildPhases = (
+				EE2200092F50000000000009 /* Sources */,
+				EE2200072F50000000000007 /* Frameworks */,
+				EE2200082F50000000000008 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				EE2200052F50000000000005 /* DiveCoreComplications */,
+				EE2200062F50000000000006 /* SurfaceWidgetKit */,
+			);
+			name = DiveCoreComplications;
+			packageProductDependencies = (
+			);
+			productName = DiveCoreComplications;
+			productReference = EE2200012F50000000000001 /* DiveCoreComplications.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		AABA18922F3537FC00ECF232 /* watch Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AABA189E2F3537FC00ECF232 /* Build configuration list for PBXNativeTarget "watch Watch App" */;
+			buildPhases = (
+				AABA188F2F3537FC00ECF232 /* Sources */,
+				AABA18902F3537FC00ECF232 /* Frameworks */,
+				AABA18912F3537FC00ECF232 /* Resources */,
+				EE2200042F50000000000004 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EE22000B2F5000000000000B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AABA18942F3537FC00ECF232 /* watch Watch App */,
+				EE2200062F50000000000006 /* SurfaceWidgetKit */,
+			);
+			name = "watch Watch App";
+			packageProductDependencies = (
+			);
+			productName = "watch Watch App";
+			productReference = AABA18932F3537FC00ECF232 /* watch Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AADF83F22F31F8BC00A487B1 /* DiveComputer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AADF83FE2F31F8BD00A487B1 /* Build configuration list for PBXNativeTarget "DiveComputer" */;
+			buildPhases = (
+				AADF83EF2F31F8BC00A487B1 /* Sources */,
+				AADF83F02F31F8BC00A487B1 /* Frameworks */,
+				AADF83F12F31F8BC00A487B1 /* Resources */,
+				AABA18A12F3537FC00ECF232 /* Embed Watch Content */,
+				BB10AA032F40B10000AABB03 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AAE0CD452F3A721D00F25CA7 /* PBXTargetDependency */,
+				BB10AA092F40B10000AABB09 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AADF83F52F31F8BC00A487B1 /* DiveComputer */,
+				EE2200062F50000000000006 /* SurfaceWidgetKit */,
+			);
+			name = DiveComputer;
+			packageProductDependencies = (
+			);
+			productName = DiveComputer;
+			productReference = AADF83F32F31F8BC00A487B1 /* DiveComputer.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BB10AA102F40B10000AABB10 /* NoFlyWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BB10AA0A2F40B10000AABB0A /* Build configuration list for PBXNativeTarget "NoFlyWidgetExtension" */;
+			buildPhases = (
+				BB10AA052F40B10000AABB05 /* Sources */,
+				BB10AA042F40B10000AABB04 /* Frameworks */,
+				BB10AA062F40B10000AABB06 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				BB10AA0F2F40B10000AABB0F /* NoFlyWidget */,
+				EE2200062F50000000000006 /* SurfaceWidgetKit */,
+			);
+			name = NoFlyWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = NoFlyWidgetExtension;
+			productReference = BB10AA002F40B10000AABB00 /* NoFlyWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		CC0000072F00000000000007 /* watch Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CC00000C2F0000000000000C /* Build configuration list for PBXNativeTarget "watch Watch AppTests" */;
+			buildPhases = (
+				CC0000052F00000000000005 /* Sources */,
+				CC0000042F00000000000004 /* Frameworks */,
+				CC0000062F00000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CC0000082F00000000000008 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				CC0000022F00000000000002 /* watch Watch AppTests */,
+			);
+			name = "watch Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "watch Watch AppTests";
+			productReference = CC0000012F00000000000001 /* watch Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DD0000072F00000000000007 /* DiveComputerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DD00000C2F0000000000000C /* Build configuration list for PBXNativeTarget "DiveComputerTests" */;
+			buildPhases = (
+				DD0000052F00000000000005 /* Sources */,
+				DD0000042F00000000000004 /* Frameworks */,
+				DD0000062F00000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DD0000082F00000000000008 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DD0000022F00000000000002 /* DiveComputerTests */,
+			);
+			name = DiveComputerTests;
+			packageProductDependencies = (
+			);
+			productName = DiveComputerTests;
+			productReference = DD0000012F00000000000001 /* DiveComputerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AADF83EB2F31F8BC00A487B1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					AABA18922F3537FC00ECF232 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					AADF83F22F31F8BC00A487B1 = {
+						CreatedOnToolsVersion = 26.2;
+						LastSwiftMigration = 2620;
+					};
+					BB10AA102F40B10000AABB10 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					EE2200102F50000000000010 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					CC0000072F00000000000007 = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = AABA18922F3537FC00ECF232;
+					};
+					DD0000072F00000000000007 = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = AADF83F22F31F8BC00A487B1;
+					};
+				};
+			};
+			buildConfigurationList = AADF83EE2F31F8BC00A487B1 /* Build configuration list for PBXProject "DiveComputer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ko,
+				ja,
+				"zh-Hans",
+				"zh-Hant",
+				de,
+				fr,
+				es,
+				it,
+				"pt-BR",
+				nl,
+				ru,
+				pl,
+				tr,
+			);
+			mainGroup = AADF83EA2F31F8BC00A487B1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AADF83F42F31F8BC00A487B1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AADF83F22F31F8BC00A487B1 /* DiveComputer */,
+				AABA18922F3537FC00ECF232 /* watch Watch App */,
+				BB10AA102F40B10000AABB10 /* NoFlyWidgetExtension */,
+				EE2200102F50000000000010 /* DiveCoreComplications */,
+				CC0000072F00000000000007 /* watch Watch AppTests */,
+				DD0000072F00000000000007 /* DiveComputerTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		EE2200082F50000000000008 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AABA18912F3537FC00ECF232 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AADF83F12F31F8BC00A487B1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB10AA062F40B10000AABB06 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC0000062F00000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD0000062F00000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		EE2200092F50000000000009 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AABA188F2F3537FC00ECF232 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AADF83EF2F31F8BC00A487B1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BB10AA052F40B10000AABB05 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC0000052F00000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD0000052F00000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EE22000B2F5000000000000B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EE2200102F50000000000010 /* DiveCoreComplications */;
+			targetProxy = EE2200032F50000000000003 /* PBXContainerItemProxy */;
+		};
+		AAE0CD452F3A721D00F25CA7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AABA18922F3537FC00ECF232 /* watch Watch App */;
+			targetProxy = AAE0CD442F3A721D00F25CA7 /* PBXContainerItemProxy */;
+		};
+		BB10AA092F40B10000AABB09 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BB10AA102F40B10000AABB10 /* NoFlyWidgetExtension */;
+			targetProxy = BB10AA022F40B10000AABB02 /* PBXContainerItemProxy */;
+		};
+		CC0000082F00000000000008 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AABA18922F3537FC00ECF232 /* watch Watch App */;
+			targetProxy = CC0000032F00000000000003 /* PBXContainerItemProxy */;
+		};
+		DD0000082F00000000000008 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AADF83F22F31F8BC00A487B1 /* DiveComputer */;
+			targetProxy = DD0000032F00000000000003 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		EE22000C2F5000000000000C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = DiveCoreComplications/DiveCoreComplications.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 160;
+				DEVELOPMENT_TEAM = 4MWJ25ZUYY;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DiveCoreComplicationsInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DiveCore;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.2.2;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = furyus.dev.DiveComputer1.watchkitapp.complications;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		EE22000D2F5000000000000D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = DiveCoreComplications/DiveCoreComplications.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 160;
+				DEVELOPMENT_TEAM = 4MWJ25ZUYY;
+				ENABLE_CODE_COVERAGE = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DiveCoreComplicationsInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DiveCore;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.2.2;
+				PRODUCT_BUNDLE_IDENTIFIER = furyus.dev.DiveComputer1.watchkitapp.complications;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		AABA189F2F3537FC00ECF232 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "watch Watch App/watch Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 160;
+				DEVELOPMENT_TEAM = 4MWJ25ZUYY;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "watch-Watch-App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = DiveCore;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "다이빙 중 심박수와 수심 데이터를 기록하기 위해 건강 데이터 접근이 필요합니다.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "다이빙 운동 데이터를 건강 앱에 저장하기 위해 필요합니다.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "다이빙 입수/출수 위치를 다이빙 로그에 기록하고 나침반(방위)을 표시하기 위해 위치 접근이 필요합니다.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "수중 경로 추정(추정 다이빙 경로)을 위해 가속도계와 자이로스코프 접근이 필요합니다.";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = furyus.dev.DiveComputer1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.2.2;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = furyus.dev.DiveComputer1.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		AABA18A02F3537FC00ECF232 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "watch Watch App/watch Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 160;
+				DEVELOPMENT_TEAM = 4MWJ25ZUYY;
+				ENABLE_CODE_COVERAGE = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "watch-Watch-App-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = DiveCore;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "다이빙 중 심박수와 수심 데이터를 기록하기 위해 건강 데이터 접근이 필요합니다.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "다이빙 운동 데이터를 건강 앱에 저장하기 위해 필요합니다.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "다이빙 입수/출수 위치를 다이빙 로그에 기록하고 나침반(방위)을 표시하기 위해 위치 접근이 필요합니다.";
+				INFOPLIST_KEY_NSMotionUsageDescription = "수중 경로 추정(추정 다이빙 경로)을 위해 가속도계와 자이로스코프 접근이 필요합니다.";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = furyus.dev.DiveComputer1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.2.2;
+				PRODUCT_BUNDLE_IDENTIFIER = furyus.dev.DiveComputer1.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		AADF83FC2F31F8BD00A487B1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4MWJ25ZUYY;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = NO;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AADF83FD2F31F8BD00A487B1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 4MWJ25ZUYY;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = NO;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AADF83FF2F31F8BD00A487B1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = DiveComputer/DiveComputer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 160;
+				DEVELOPMENT_TEAM = 4MWJ25ZUYY;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DiveComputerInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DiveCore;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				INFOPLIST_KEY_LSRequiresIPhoneOS = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "다이빙 사이트에 주변 지명을 표시하기 위해 위치 접근이 필요합니다.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "보정된 수중 사진을 사진 앱에 저장하기 위해 접근 권한이 필요합니다.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "프로필 사진을 사진 라이브러리에서 선택하기 위해 접근 권한이 필요합니다.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.2.2;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = furyus.dev.DiveComputer1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "DiveComputer/DiveComputer-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		AADF84002F31F8BD00A487B1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = DiveComputer/DiveComputer.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 160;
+				DEVELOPMENT_TEAM = 4MWJ25ZUYY;
+				ENABLE_CODE_COVERAGE = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DiveComputerInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = DiveCore;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.sports";
+				INFOPLIST_KEY_LSRequiresIPhoneOS = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "다이빙 사이트에 주변 지명을 표시하기 위해 위치 접근이 필요합니다.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "보정된 수중 사진을 사진 앱에 저장하기 위해 접근 권한이 필요합니다.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "프로필 사진을 사진 라이브러리에서 선택하기 위해 접근 권한이 필요합니다.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 2.2.2;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = furyus.dev.DiveComputer1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "DiveComputer/DiveComputer-Bridging-Header.h";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		BB10AA0B2F40B10000AABB0B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NoFlyWidget/NoFlyWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 160;
+				DEVELOPMENT_TEAM = 4MWJ25ZUYY;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NoFlyWidgetInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NoFlyWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.2.2;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = furyus.dev.DiveComputer1.NoFlyWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		BB10AA0C2F40B10000AABB0C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = NoFlyWidget/NoFlyWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 160;
+				DEVELOPMENT_TEAM = 4MWJ25ZUYY;
+				ENABLE_CODE_COVERAGE = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = NoFlyWidgetInfo.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = NoFlyWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2.2.2;
+				PRODUCT_BUNDLE_IDENTIFIER = furyus.dev.DiveComputer1.NoFlyWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		CC0000092F00000000000009 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 160;
+				DEVELOPMENT_TEAM = 4MWJ25ZUYY;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 2.2.2;
+				PRODUCT_BUNDLE_IDENTIFIER = furyus.dev.DiveComputer1.watchkitapp.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/watch Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/watch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		CC00000A2F0000000000000A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 160;
+				DEVELOPMENT_TEAM = 4MWJ25ZUYY;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 2.2.2;
+				PRODUCT_BUNDLE_IDENTIFIER = furyus.dev.DiveComputer1.watchkitapp.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/watch Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/watch Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		DD0000092F00000000000009 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 160;
+				DEVELOPMENT_TEAM = 4MWJ25ZUYY;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 2.2.2;
+				PRODUCT_BUNDLE_IDENTIFIER = furyus.dev.DiveComputer1.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DiveComputer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DiveComputer";
+			};
+			name = Debug;
+		};
+		DD00000A2F0000000000000A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 160;
+				DEVELOPMENT_TEAM = 4MWJ25ZUYY;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 2.2.2;
+				PRODUCT_BUNDLE_IDENTIFIER = furyus.dev.DiveComputer1.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/DiveComputer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/DiveComputer";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		EE22000A2F5000000000000A /* Build configuration list for PBXNativeTarget "DiveCoreComplications" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EE22000C2F5000000000000C /* Debug */,
+				EE22000D2F5000000000000D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AABA189E2F3537FC00ECF232 /* Build configuration list for PBXNativeTarget "watch Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AABA189F2F3537FC00ECF232 /* Debug */,
+				AABA18A02F3537FC00ECF232 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AADF83EE2F31F8BC00A487B1 /* Build configuration list for PBXProject "DiveComputer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AADF83FC2F31F8BD00A487B1 /* Debug */,
+				AADF83FD2F31F8BD00A487B1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AADF83FE2F31F8BD00A487B1 /* Build configuration list for PBXNativeTarget "DiveComputer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AADF83FF2F31F8BD00A487B1 /* Debug */,
+				AADF84002F31F8BD00A487B1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BB10AA0A2F40B10000AABB0A /* Build configuration list for PBXNativeTarget "NoFlyWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB10AA0B2F40B10000AABB0B /* Debug */,
+				BB10AA0C2F40B10000AABB0C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CC00000C2F0000000000000C /* Build configuration list for PBXNativeTarget "watch Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				CC0000092F00000000000009 /* Debug */,
+				CC00000A2F0000000000000A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DD00000C2F0000000000000C /* Build configuration list for PBXNativeTarget "DiveComputerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD0000092F00000000000009 /* Debug */,
+				DD00000A2F0000000000000A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AADF83EB2F31F8BC00A487B1 /* Project object */;
+}

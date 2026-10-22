@@ -1,0 +1,6 @@
+/* Watch permission usage descriptions — Japanese */
+"NSHealthShareUsageDescription" = "ダイビング中の心拍数と水深を記録するためにヘルスケアデータへのアクセスが必要です。";
+"NSHealthUpdateUsageDescription" = "ダイビングのワークアウトデータをヘルスケアアプリに保存するために必要です。";
+"NSLocationWhenInUseUsageDescription" = "ダイビングのエントリー／エキジット地点を記録し、コンパスの方位を表示するために位置情報とセンサーへのアクセスが必要です。";
+"NSMotionUsageDescription" = "水中の移動ルートを推定するために加速度センサーとジャイロスコープへのアクセスが必要です。";
+"CMWaterSubmersionUsageDescription" = "自動潜水検知および水深・水温データのために水中センサーへのアクセスが必要です。";

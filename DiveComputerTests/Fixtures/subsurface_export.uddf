@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Subsurface-style UDDF 3.2 export (hand-built fixture for DiveComputerTests/UDDFImportTests).
+     Mirrors what Subsurface's uddf-export writes: tankvolume in litres, datetime without an offset,
+     temperatures in Kelvin, pressures in Pascal, gas fractions 0–1. Dive 2 carries the usual deviations
+     (no averagedepth, no diveduration, Celsius temperature, date with a space and no seconds);
+     dive 3 has no date (unreadable); dive 4 is a manual entry with no samples. -->
+<uddf xmlns="http://www.streit.cc/uddf/3.2/" version="3.2.0">
+  <generator>
+    <name>Subsurface Divelog</name>
+    <manufacturer id="subsurface">
+      <name>Subsurface Team</name>
+      <contact>
+        <homepage>https://subsurface-divelog.org/</homepage>
+      </contact>
+    </manufacturer>
+    <version>5.0.10</version>
+    <datetime>2024-06-01T12:00:00</datetime>
+  </generator>
+  <diver>
+    <owner id="owner1">
+      <personal>
+        <firstname>Sample</firstname>
+        <lastname>Diver</lastname>
+      </personal>
+      <equipment>
+        <divecomputer id="dc_suunto">
+          <name>Suunto D5</name>
+          <model>Suunto D5</model>
+        </divecomputer>
+      </equipment>
+    </owner>
+    <buddy id="Jane Doe">
+      <personal>
+        <firstname>Jane</firstname>
+        <lastname>Doe</lastname>
+      </personal>
+    </buddy>
+  </diver>
+  <divesite>
+    <site id="site_bluehole">
+      <name>Blue Hole, Dahab</name>
+      <geography>
+        <location>Dahab, Egypt</location>
+        <latitude>28.572000</latitude>
+        <longitude>34.537000</longitude>
+      </geography>
+    </site>
+    <site id="site_quarry">
+      <name>Capernwray &amp; Quarry</name>
+    </site>
+  </divesite>
+  <gasdefinitions>
+    <mix id="mix_air">
+      <name>air</name>
+      <o2>0.210</o2>
+      <he>0.000</he>
+    </mix>
+    <mix id="mix_ean32">
+      <name>EAN32</name>
+      <o2>0.320</o2>
+      <he>0.000</he>
+    </mix>
+  </gasdefinitions>
+  <profiledata>
+    <repetitiongroup id="rg_1">
+      <dive id="dive_101">
+        <informationbeforedive>
+          <link ref="site_bluehole"/>
+          <link ref="Jane Doe"/>
+          <divenumber>101</divenumber>
+          <datetime>2024-05-10T09:12:00</datetime>
+          <airtemperature>303.15</airtemperature>
+        </informationbeforedive>
+        <tankdata>
+          <link ref="mix_ean32"/>
+          <tankvolume>12.0</tankvolume>
+          <tankpressurebegin>20000000.0</tankpressurebegin>
+          <tankpressureend>6500000.0</tankpressureend>
+        </tankdata>
+        <samples>
+          <waypoint>
+            <depth>0.0</depth>
+            <divetime>0</divetime>
+            <switchmix ref="mix_ean32"/>
+            <temperature>299.15</temperature>
+          </waypoint>
+          <waypoint>
+            <depth>8.4</depth>
+            <divetime>30</divetime>
+          </waypoint>
+          <waypoint>
+            <depth>18.2</depth>
+            <divetime>90</divetime>
+            <temperature>297.65</temperature>
+          </waypoint>
+          <waypoint>
+            <depth>24.3</depth>
+            <divetime>600</divetime>
+            <temperature>297.15</temperature>
+          </waypoint>
+          <waypoint>
+            <depth>12.0</depth>
+            <divetime>1800</divetime>
+          </waypoint>
+          <waypoint>
+            <depth>5.0</depth>
+            <divetime>2400</divetime>
+            <temperature>298.15</temperature>
+          </waypoint>
+          <waypoint>
+            <depth>0.0</depth>
+            <divetime>2820</divetime>
+          </waypoint>
+        </samples>
+        <informationafterdive>
+          <greatestdepth>24.3</greatestdepth>
+          <averagedepth>14.1</averagedepth>
+          <diveduration>2820</diveduration>
+          <lowesttemperature>297.15</lowesttemperature>
+          <notes>
+            <para>Turtle at the arch.</para>
+            <para>Mild current &lt; 0.5 kn</para>
+          </notes>
+          <rating>
+            <ratingvalue>4</ratingvalue>
+          </rating>
+          <visibility>20</visibility>
+        </informationafterdive>
+      </dive>
+      <dive id="dive_102">
+        <informationbeforedive>
+          <datetime>2024-05-10 13:40</datetime>
+        </informationbeforedive>
+        <samples>
+          <waypoint>
+            <depth>0.0</depth>
+            <divetime>0</divetime>
+            <switchmix ref="mix_air"/>
+          </waypoint>
+          <waypoint>
+            <depth>10.0</depth>
+            <divetime>60</divetime>
+            <temperature>22.5</temperature>
+          </waypoint>
+          <waypoint>
+            <depth>10.0</depth>
+            <divetime>1260</divetime>
+            <temperature>22.0</temperature>
+          </waypoint>
+          <waypoint>
+            <depth>0.0</depth>
+            <divetime>1320</divetime>
+          </waypoint>
+        </samples>
+        <informationafterdive>
+          <greatestdepth>10.0</greatestdepth>
+        </informationafterdive>
+      </dive>
+    </repetitiongroup>
+    <repetitiongroup id="rg_2">
+      <dive id="dive_103_broken">
+        <informationbeforedive>
+          <divenumber>103</divenumber>
+        </informationbeforedive>
+        <informationafterdive>
+          <greatestdepth>12.0</greatestdepth>
+          <diveduration>1500</diveduration>
+        </informationafterdive>
+      </dive>
+      <dive id="dive_104_manual">
+        <informationbeforedive>
+          <link ref="site_quarry"/>
+          <divenumber>104</divenumber>
+          <datetime>2024-05-12T10:05:30</datetime>
+        </informationbeforedive>
+        <informationafterdive>
+          <greatestdepth>15.0</greatestdepth>
+          <diveduration>1800</diveduration>
+        </informationafterdive>
+      </dive>
+    </repetitiongroup>
+  </profiledata>
+</uddf>

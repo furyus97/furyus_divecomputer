@@ -1,0 +1,368 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>batch.process_count</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>Przetwórz %d zdjęcia</string>
+			<key>many</key>
+			<string>Przetwórz %d zdjęć</string>
+			<key>one</key>
+			<string>Przetwórz %d zdjęcie</string>
+			<key>other</key>
+			<string>Przetwórz %d zdjęcia</string>
+		</dict>
+	</dict>
+	<key>freedive.session.count</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d nurkowania</string>
+			<key>many</key>
+			<string>%d nurkowań</string>
+			<key>one</key>
+			<string>%d nurkowanie</string>
+			<key>other</key>
+			<string>%d nurkowania</string>
+		</dict>
+	</dict>
+	<key>freedive.subdive.laps_fmt</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@laps@ × %2$d%3$@</string>
+		<key>laps</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%1$d długości</string>
+			<key>many</key>
+			<string>%1$d długości</string>
+			<key>one</key>
+			<string>%1$d długość</string>
+			<key>other</key>
+			<string>%1$d długości</string>
+		</dict>
+	</dict>
+	<key>log.delete_selected_title_multi</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>Usunąć %d wpisy nurkowań?</string>
+			<key>many</key>
+			<string>Usunąć %d wpisów nurkowań?</string>
+			<key>one</key>
+			<string>Usunąć %d wpis nurkowania?</string>
+			<key>other</key>
+			<string>Usunąć %d wpisu nurkowań?</string>
+		</dict>
+	</dict>
+	<key>log.month_count_format</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d nurkowania</string>
+			<key>many</key>
+			<string>%d nurkowań</string>
+			<key>one</key>
+			<string>%d nurkowanie</string>
+			<key>other</key>
+			<string>%d nurkowania</string>
+		</dict>
+	</dict>
+	<key>log.subtitle_count_format</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d nurkowania</string>
+			<key>many</key>
+			<string>%d nurkowań</string>
+			<key>one</key>
+			<string>%d nurkowanie</string>
+			<key>other</key>
+			<string>%d nurkowania</string>
+		</dict>
+	</dict>
+	<key>restore.cloud_complete_format</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>Przywrócono %d nurkowania</string>
+			<key>many</key>
+			<string>Przywrócono %d nurkowań</string>
+			<key>one</key>
+			<string>Przywrócono %d nurkowanie</string>
+			<key>other</key>
+			<string>Przywrócono %d nurkowania</string>
+		</dict>
+	</dict>
+	<key>settings.subscription_trial_subtitle</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>Okres próbny · pozostały %d dni</string>
+			<key>many</key>
+			<string>Okres próbny · pozostało %d dni</string>
+			<key>one</key>
+			<string>Okres próbny · pozostał %d dzień</string>
+			<key>other</key>
+			<string>Okres próbny · pozostało %d dnia</string>
+		</dict>
+	</dict>
+	<key>studio.projects_count_fmt</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d projekty</string>
+			<key>many</key>
+			<string>%d projektów</string>
+			<key>one</key>
+			<string>%d projekt</string>
+			<key>other</key>
+			<string>%d projektu</string>
+		</dict>
+	</dict>
+	<key>subscription.status_trial_desc</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@days@</string>
+		<key>days</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>Zostały %d dni okresu próbnego</string>
+			<key>many</key>
+			<string>Zostało %d dni okresu próbnego</string>
+			<key>one</key>
+			<string>Został %d dzień okresu próbnego</string>
+			<key>other</key>
+			<string>Zostało %d dnia okresu próbnego</string>
+		</dict>
+	</dict>
+	<key>subscription.trial_days_left</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@days@</string>
+		<key>days</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>Zostały %d dni</string>
+			<key>many</key>
+			<string>Zostało %d dni</string>
+			<key>one</key>
+			<string>Został %d dzień</string>
+			<key>other</key>
+			<string>Zostało %d dnia</string>
+		</dict>
+	</dict>
+	<!-- 2.2 lane F -->
+	<key>trip.dive_count_format</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d nurkowanie</string>
+			<key>few</key>
+			<string>%d nurkowania</string>
+			<key>many</key>
+			<string>%d nurkowań</string>
+			<key>other</key>
+			<string>%d nurkowania</string>
+		</dict>
+	</dict>
+	<!-- 2.2 lane F -->
+	<key>trip.count_format</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d wyjazd</string>
+			<key>few</key>
+			<string>%d wyjazdy</string>
+			<key>many</key>
+			<string>%d wyjazdów</string>
+			<key>other</key>
+			<string>%d wyjazdu</string>
+		</dict>
+	</dict>
+	<key>export.count_fmt</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>Zostanie wyeksportowane %d nurkowanie</string>
+			<key>few</key>
+			<string>Zostaną wyeksportowane %d nurkowania</string>
+			<key>many</key>
+			<string>Zostanie wyeksportowanych %d nurkowań</string>
+			<key>other</key>
+			<string>Zostanie wyeksportowane %d nurkowania</string>
+		</dict>
+	</dict>
+	<key>import.result.added</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>Dodano %d nurkowanie.</string>
+			<key>few</key>
+			<string>Dodano %d nurkowania.</string>
+			<key>many</key>
+			<string>Dodano %d nurkowań.</string>
+			<key>other</key>
+			<string>Dodano %d nurkowania.</string>
+		</dict>
+	</dict>
+	<key>import.result.duplicates</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d nurkowanie było już w dzienniku i zostało pominięte.</string>
+			<key>few</key>
+			<string>%d nurkowania były już w dzienniku i zostały pominięte.</string>
+			<key>many</key>
+			<string>%d nurkowań było już w dzienniku i zostało pominiętych.</string>
+			<key>other</key>
+			<string>%d nurkowania było już w dzienniku i zostało pominięte.</string>
+		</dict>
+	</dict>
+	<key>import.result.unreadable</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>Nie udało się odczytać %d nurkowania — pominięto je.</string>
+			<key>few</key>
+			<string>Nie udało się odczytać %d nurkowań — pominięto je.</string>
+			<key>many</key>
+			<string>Nie udało się odczytać %d nurkowań — pominięto je.</string>
+			<key>other</key>
+			<string>Nie udało się odczytać %d nurkowania — pominięto je.</string>
+		</dict>
+	</dict>
+	<key>export.uddf_skipped_fmt</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d sesja freedivingu nie trafi do pliku UDDF.</string>
+			<key>few</key>
+			<string>%d sesje freedivingu nie trafią do pliku UDDF.</string>
+			<key>many</key>
+			<string>%d sesji freedivingu nie trafi do pliku UDDF.</string>
+			<key>other</key>
+			<string>%d sesji freedivingu nie trafi do pliku UDDF.</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

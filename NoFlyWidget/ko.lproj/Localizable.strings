@@ -1,0 +1,35 @@
+/* No-Fly Live Activity / Dynamic Island labels — v1.1.4 (2026-06) */
+"TIME REMAINING" = "남은 시간";
+"NO FLY" = "비행 금지";
+"ACTIVE" = "활성";
+"FINAL HOUR" = "마지막 1시간";
+"MAX DEPTH" = "최대 수심";
+"DURATION" = "다이브 시간";
+"min" = "분";
+
+/* 2.2 lane E */
+"widget.min_wait.title" = "최소 대기";
+"widget.min_wait.ends_fmt" = "%@ 종료";
+"widget.min_wait.ended" = "최소 대기 종료";
+"widget.min_wait.ended_at_fmt" = "%@에 종료됨";
+"widget.min_wait.none" = "기록된 대기 없음";
+"widget.min_wait.gallery_name" = "비행금지 최소 대기";
+"widget.min_wait.gallery_desc" = "기록된 다이브의 비행금지 최소 대기가 끝날 때까지 남은 시간을 보여 줍니다. 더 오래 기다릴수록 보수적입니다.";
+"widget.inline.min_wait" = "최소 대기";
+"widget.inline.min_wait_ended" = "최소 대기 종료";
+"widget.inline.min_wait_none" = "기록된 최소 대기 없음";
+"widget.si.title" = "수면 휴식";
+"widget.si.none" = "기록된 다이브 없음";
+"widget.si.over_48h" = "48시간 이상";
+"widget.si.gallery_name" = "수면 휴식";
+"widget.si.gallery_desc" = "마지막 스쿠버 다이브 이후 흐른 시간과 그 다이브의 요약을 보여 줍니다.";
+"widget.inline.si" = "수면 휴식";
+"widget.last_dive" = "마지막 다이브";
+"widget.compact.hours_fmt" = "%d시간";
+"widget.compact.under_hour" = "<1시간";
+"widget.compact.over_48h" = ">48시간";
+"widget.duration_min_fmt" = "%d분";
+"MIN. WAIT ENDS IN" = "최소 대기 종료까지";
+"MIN. WAIT ENDED" = "최소 대기 종료";
+"MIN. ENDED" = "최소 종료";
+"MIN. WAIT ENDS" = "최소 대기 종료 시각";

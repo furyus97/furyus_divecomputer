@@ -1,0 +1,7 @@
+/* AppShortcuts.strings — Siri 호출 구문 (v2.0 전체 감사)
+   키는 코드(DiveComputerAppIntent.swift)의 phrases 리터럴과 정확히 일치해야 한다.
+   모든 구문에 ${applicationName} 토큰이 포함돼야 한다 — Apple 요구사항. */
+
+"Start diving with ${applicationName}" = "${applicationName}でダイビングを開始";
+"Begin dive with ${applicationName}" = "${applicationName}でダイブ開始";
+"Open ${applicationName} dive computer" = "${applicationName}のダイブコンピュータを開く";

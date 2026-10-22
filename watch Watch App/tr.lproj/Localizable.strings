@@ -1,0 +1,820 @@
+/*
+  Localizable.strings (English)
+  Watch App — DiveComputer
+*/
+
+// App
+"app.name" = "DiveCore";
+
+// Home
+"home.no_dive_history" = "Dalış geçmişi yok";
+
+// Tab Bar
+"tab.home" = "Ana Ekran";
+"tab.logbook" = "Kayıt Defteri";
+"tab.plan" = "Plan";
+"tab.settings" = "Ayarlar";
+
+// Settings
+"settings.title" = "Ayarlar";
+"settings.dive_mode" = "Dalış Modu";
+"settings.algorithm" = "Algoritma";
+"settings.gas" = "Gaz";
+"settings.water_type" = "Su Türü";
+"water_type.saltwater" = "Deniz";
+"water_type.freshwater" = "Havuz / Tatlı Su";
+"settings.units" = "Birimler";
+"settings.alarms" = "Alarmlar";
+"settings.depth_unit" = "Derinlik";
+"settings.temp_unit" = "Sıcaklık";
+"settings.pressure_unit" = "Basınç";
+"settings.target_time" = "Hedef Süre";
+"settings.target_depth" = "Hedef Derinlik";
+"settings.min_temp" = "Min. Sıcaklık";
+"settings.restart_onboarding" = "Kurulumu Yeniden Başlat";
+"settings.reset_defaults" = "Varsayılanlara Sıfırla";
+"settings.alarm_settings" = "Alarm Ayarları";
+"settings.target_dive_time" = "Hedef Dalış Süresi";
+"settings.min_temp_alert" = "Min. Sıcaklık Uyarısı";
+
+// Dive Modes
+"dive_mode.scuba" = "Scuba";
+"dive_mode.freedive" = "Serbest Dalış";
+"freedive.discipline.depth" = "Derinlik";
+"freedive.profile.pending" = "Kaydediliyor…";
+"freedive.metric.session" = "Seans";
+"freedive.metric.lowest_hr" = "En düşük nabız";
+"freedive.metric.hold" = "Tutma süresi";
+"freedive.metric.pace" = "Tempo";
+"freedive.metric.distance" = "Mesafe";
+"freedive.discipline.static" = "Statik (STA)";
+"freedive.discipline.dynamic" = "Dinamik (DYN)";
+
+// Freedive in-dive screen (FreediveMainScreen)
+"freedive.status.diving" = "Dalış %d";
+"freedive.status.surface" = "Yüzey";
+"freedive.status.static" = "Statik STA";
+"freedive.status.dynamic" = "Dinamik DYN";
+"freedive.ready.hint" = "Dalışı başlatmak için inin";
+"freedive.rest.enough" = "Dinlenme OK";
+"freedive.rest.surface" = "Yüzey dinlenmesi";
+"freedive.rest.elapsed" = "Geçen dinlenme";
+"freedive.rest.recommend" = "%@ kaldı / öneri %@";
+"freedive.control.resting" = "Dinlenme";
+"freedive.control.rest_ok" = "Dinlenme OK";
+"freedive.control.rest_left" = "Kalan dinlenme";
+"freedive.control.rest_time" = "Dinlenme süresi";
+"freedive.control.last_dive" = "Son dalış";
+"freedive.control.water_lock" = "KİLİTLİ";
+"freedive.stat.last_dive" = "Son dalış";
+"freedive.stat.dives" = "Tamamlanan";
+"freedive.stat.max" = "Maks";
+"freedive.stat.last" = "Son";
+"freedive.stat.reps" = "Tekrar";
+"freedive.stat.best" = "En İyi";
+"freedive.stat.longest" = "En Uzun";
+"freedive.col.depth" = "Derinlik";
+"freedive.col.distance" = "Mesafe";
+"freedive.col.target" = "Hedef";
+"freedive.strip.limit" = "Limit";
+"freedive.ascent.label" = "Çıkış";
+"a11y.freedive_ascent_rate" = "Çıkış hızı";
+"freedive.alert.target" = "Hedefe ulaşıldı";
+"freedive.alert.timelimit" = "Dalış süresi sınırı";
+"freedive.alert.blackout" = "Hızlı çıkış algılandı";
+"freedive.alert.si_short" = "Yüzey aralığı kısa";
+"disclaimer.point5_title" = "Serbest dalışın kendine özgü riskleri var";
+"disclaimer.point5_desc" = "Asla tek başınıza serbest dalış yapmayın. Sığ su bayılması çıkış sırasında uyarısız gelebilir ve bu uygulama bunu algılayamaz. Serbest dalış modunda dekompresyon, NDL ve gaz alarmları kapalıdır. Yalnızca doğrudan ve eğitimli gözetim altında dalın.";
+"disclaimer.accept" = "Anladım ve Kabul Ediyorum";
+"freedive.waterlock.crown" = "TAÇ";
+"freedive.waterlock.end_hint" = "Bitirmek için tacı basılı tutun";
+"freedive.alert.still_in_water" = "Hâlâ suda — oturum sürüyor";
+"freedive.alert.residual_n2" = "Kalıntı N₂ — yakın tarihli dalış";
+"freedive.alert.end_surface" = "Oturumu bitirmek için yüzeye çıkın";
+"freedive.discipline.title" = "Serbest Dalış Disiplini";
+"freedive.set.header" = "Hedefler ve Alarmlar";
+"freedive.set.target_depth" = "Hedef derinlik";
+"freedive.set.max_time" = "Maks. dalış süresi";
+"freedive.set.si_min" = "Min. yüzey arası";
+"freedive.set.si_multiplier" = "Dinlenme çarpanı";
+"freedive.set.edit_on_phone" = "Değerler iPhone'da düzenlenir";
+"freedive.set.sta_target" = "Hedef tutuş süresi";
+"freedive.set.dyn_target" = "Hedef mesafe";
+"freedive.set.alarm_target" = "Hedefe ulaşıldı uyarısı";
+"freedive.set.alarm_blackout" = "Çıkış uyarısı";
+"freedive.set.alarm_si" = "Kısa dinlenme uyarısı";
+"freedive.sta.label" = "Nefes tutma süresi";
+"freedive.dyn.label" = "Yatay dalış süresi";
+"freedive.tap.start" = "Başlatmak için dokunun";
+"freedive.tap.stop" = "Durdurmak için dokunun";
+"freedive.tap.restart" = "Yeniden başlatmak için dokunun";
+"freedive.end_session" = "Oturumu Bitir";
+"freedive.end_prompt.continue" = "Devam et";
+"freedive.end_prompt.press_again" = "Bitirmek için tekrar basın";
+"freedive.end_prompt.title" = "Oturum bitsin mi?";
+
+// Freedive Sub-Modes
+
+// Static Apnea (STA)
+"sta.header" = "STATİK";
+"sta.ready" = "HAZIR";
+"sta.hold_number" = "TUTUŞ #%d";
+"sta.breathe" = "NEFES AL";
+"sta.recovery" = "TOPARLANMA";
+"sta.best" = "EN İYİ";
+"sta.total" = "TOPLAM";
+"sta.reps" = "TEKRAR";
+"sta.last" = "SON";
+"sta.stop" = "DUR";
+"sta.start" = "BAŞLAT";
+"sta.next_rep" = "SONRAKİ TEKRAR";
+"sta.end_session" = "OTURUMU BİTİR";
+"sta.tap_to_start" = "Başlamak için BAŞLAT'a dokunun";
+
+// Dynamic Apnea (DYN)
+"dyn.header" = "DİNAMİK";
+"dyn.distance" = "MESAFE";
+"dyn.total_format" = "TOPLAM %dm";
+"dyn.recovery" = "TOPARLANMA";
+"dyn.time" = "SÜRE";
+"dyn.pool" = "HAVUZ";
+"dyn.best" = "EN İYİ";
+"dyn.start" = "BAŞLAT";
+"dyn.lap" = "TUR";
+"dyn.lap_count" = "TUR %d";
+"dyn.rep_count" = "TEKRAR %d";
+"dyn.stop" = "DUR";
+"dyn.last" = "SON";
+"dyn.last_time" = "SON SÜRE";
+"dyn.next_rep" = "SONRAKİ TEKRAR";
+"dyn.end" = "BİTİR";
+
+// Onboarding — Welcome
+"onboarding.welcome" = "Hoş Geldiniz";
+"onboarding.tap_to_start" = "Başlat";
+"onboarding.tap_screen" = "Başlamak için ekrana dokunun";
+
+// Onboarding — Mode Selection
+"onboarding.dive_mode" = "Dalış Modu";
+"onboarding.scuba_diving" = "Scuba Dalışı";
+"onboarding.scuba_desc" = "Dekompresyon · Gaz tahmini";
+"onboarding.freedive_desc" = "Derinlik · STA · DYN";
+"onboarding.select_mode" = "Bir mod seçin";
+"onboarding.select_or_swipe" = "Seçin veya Kaydırın";
+
+// Onboarding — Gas Settings
+"onboarding.gas_settings" = "Gaz Ayarları";
+"onboarding.gas_type" = "Gaz Türü";
+"onboarding.normal_air" = "Normal Hava";
+"onboarding.air_desc" = "Standart hava karışımı.\nAmatör dalış için uygundur.";
+"onboarding.nitrox_desc" = "Oksijence zengin hava.\nAşağıdaki MOD'u aşmayın.";
+"onboarding.confirm_settings" = "Ayarları Onayla";
+// v1.2 (2026-06 UX): 가스(TankSetup) 페이지는 탭 진행 제거 — 스와이프 전용 문구로 정정
+"onboarding.tap_or_swipe" = "Yukarı kaydırın";
+"onboarding.no_gas_needed" = "Gaz ayarları gerekli değil";
+
+// Onboarding — Ready
+"onboarding.ready" = "Hazır!";
+"onboarding.ready_desc" = "Dalış bilgisayarınız hazır.\nBaşlamak için başlata basın.";
+"onboarding.start" = "Başlat";
+
+// Gas Selection
+"gas.type" = "Gaz Türü";
+"gas.title" = "Gaz";
+"gas.air" = "Hava";
+"gas.nitrox" = "Nitrox";
+"gas.normal_air" = "Normal Hava";
+"gas.current_gas" = "Mevcut Gaz";
+"gas.selection_title" = "Gaz Seçimi";
+
+// Logbook
+"logbook.title" = "Kayıt Defteri";
+"logbook.no_records" = "Dalış kaydı yok";
+"logbook.start_first" = "İlk dalışınızı başlatın!";
+"logbook.dive_number" = "Dalış #%d";
+"logbook.max_depth" = "Maks. Derinlik";
+"logbook.avg_depth" = "Ort. Derinlik";
+"logbook.dive_time" = "Dalış Süresi";
+"logbook.water_temp" = "Su Sıcaklığı";
+"logbook.note" = "Notlar";
+"logbook.min_format" = "%ddk";
+"label.ready" = "HAZIR";
+"common.start" = "Başlat";
+"waterlock.title" = "Su Kilidi";
+"waterlock.unlock" = "Kilidi açmak için\nDigital Crown'u basılı tutun";
+"alarm.chip.target_depth" = "Hedef derinlik";
+"alarm.chip.target_time" = "Hedef süre";
+"alarm.chip.low_temp" = "Düşük sıcaklık";
+"alarm.chip.depth_limit" = "Derinlik sınırı";
+
+// Temperature Settings
+"temp.current" = "Mevcut Sıcaklık";
+"temp.source" = "Kaynak";
+"temp.info" = "Sıcaklık Bilgisi";
+"temp.manual_toggle" = "Manuel Giriş Kullan";
+"temp.manual_value" = "Sıcaklık: %d°C";
+"temp.manual_settings" = "Manuel Ayarlar";
+"temp.manual_desc" = "Manuel giriş sabit bir sıcaklık kullanır.";
+"temp.surface_value" = "Yüzey Sıcaklığı: %d°C";
+"temp.auto_calibration" = "Otomatik Tahmin Kalibrasyonu";
+"temp.calibration_desc" = "Yüzey sıcaklığını kalibre etmek derinlik tabanlı otomatik tahmini iyileştirir.";
+"temp.settings_title" = "Sıcaklık Ayarları";
+"temp.done" = "Bitti";
+
+// Home View
+"home.total_dive_time" = "Toplam Dalış Süresi (Scuba)";
+"home.total_dives" = "Toplam\nDalış";
+"home.activity_map" = "Etkinlik Haritası";
+"home.cumulative_depth" = "Kümülatif Derinlik";
+"home.view_all_data" = "Tüm Verileri Gör";
+"home.start_dive" = "Dalışı Başlat";
+"home.sync_watch" = "Watch ile Senkronize Et";
+
+// Units
+"unit.min" = "dk";
+"unit.min_suffix" = "dk";
+"unit.meter" = "m";
+"unit.meters" = "m";
+"unit.feet" = "fit";
+"unit.celsius" = "°C";
+"unit.fahrenheit" = "°F";
+"unit.bar" = "bar";
+"unit.psi" = "psi";
+"unit.liter" = "L";
+"unit.liters" = "L";
+"unit.cubic_feet" = "kübik fit";
+"unit.hour" = "sa";
+"unit.minute" = "dk";
+"unit.second" = "sn";
+
+// Dive Log
+"log.dive_detail" = "Dalış Ayrıntısı";
+"log.dive_profile" = "Dalış Profili";
+"log.details" = "Ayrıntılar";
+"log.max_depth" = "Maks. Derinlik";
+"log.avg_depth" = "Ort. Derinlik";
+"log.duration" = "Süre";
+"log.temp" = "Sıcaklık";
+"log.no_depth_data" = "Derinlik verisi yok";
+"log.depth_on_iphone" = "Profil iPhone'da saklanıyor";
+"log.avg_hr" = "Ort. KAH";
+"log.max_hr" = "Maks. KAH";
+"log.max_ascent" = "Maks. Çıkış";
+"log.dive_time" = "Dalış Süresi";
+"log.avg_sac" = "Ort. SAC";
+"log.gas_usage" = "Gaz Kullanımı";
+"log.start_pressure" = "Başlangıç Basıncı";
+"log.end_pressure" = "Bitiş Basıncı";
+"log.usage" = "Kullanım";
+"log.tank_type" = "Tüp Türü";
+"log.tank_volume" = "Tüp Hacmi";
+"log.dive_number" = "Dalış #";
+"log.time" = "Süre";
+"log.start_time" = "Başlangıç saati";
+
+// Conservative Settings
+"conservative.algorithm_factor" = "Algoritma Faktörü";
+"conservative.ppo2_dive" = "PPO₂ Dalış";
+"conservative.aggressive" = "Agresif";
+"conservative.moderate" = "Orta";
+"conservative.safe" = "Tutucu";
+"conservative.conservative" = "Tutucu";
+"conservative.standard" = "Standart";
+"conservative.conservative_desc" = "En tutucu. Yeni başlayanlar için önerilir.";
+"conservative.standard_desc" = "Amatör dalış için dengeli tutuculuk.";
+"conservative.aggressive_desc" = "En az tutucu. Yalnızca deneyimli dalgıçlar için.";
+
+// Alarm Settings
+"alarm.target_dive_time" = "Hedef Dalış Süresi";
+"alarm.target_depth" = "Hedef Derinlik";
+"alarm.deco_time_remaining" = "Kalan Deko Süresi";
+"alarm.min_temperature" = "Min. Sıcaklık";
+
+// General Settings
+"general.depth" = "Derinlik";
+"general.weight" = "Ağırlık";
+"general.temperature" = "Sıcaklık";
+"general.pressure" = "Basınç";
+"general.volume" = "Hacim";
+"general.reset_defaults" = "Varsayılanlara Sıfırla";
+
+// Buttons
+"button.ok" = "Tamam";
+"button.cancel" = "İptal";
+"button.save" = "Kaydet";
+"button.delete" = "Sil";
+"button.done" = "Bitti";
+"button.apply" = "Uygula";
+"button.reset" = "Sıfırla";
+
+// AI Analysis — Scuba Summary
+"analysis.summary.excellent" = "Çok dengeli ve iyi yönetilmiş bir dalış.";
+"analysis.summary.good" = "Genel olarak iyi bir dalış.";
+"analysis.summary.caution" = "Bu dalış sırasında bazı bölümler dikkat gerektirdi.";
+"analysis.summary.warning" = "Birden fazla bölümde risk sinyalleri tespit edildi.";
+
+// AI Analysis — Stress Triggers
+"analysis.stress.hr_spike" = "%dm bölgesinde bir kalp atış hızı yükselmesi gözlemlendi.";
+"analysis.stress.rapid_ascent" = "Önerilen çıkış hızının aşıldığı bölümler vardı.";
+"analysis.stress.cold_exposure" = "Soğuk suya maruz kalmadan kaynaklanan stres tespit edildi.";
+"analysis.stress.ndl_approach" = "Dekompresyonsuz limite yaklaşan bölümler vardı.";
+"analysis.stress.depth_oscillation" = "Belirgin derinlik dalgalanması tespit edildi.";
+
+// AI Analysis — SAC Comparison
+"analysis.sac.high" = "Ortalamanızdan %d%% daha fazla hava tükettiniz.";
+"analysis.sac.low" = "Ortalamanızdan %d%% daha az hava tükettiniz.";
+
+// AI Analysis — Scuba Recommendations
+"analysis.rec.rapid_ascent" = "Çıkış hızını 9 m/dk altında tutmaya çalışın.";
+"analysis.rec.hr_spike" = "Stresli bölümlerde kontrollü nefes almaya çalışın.";
+"analysis.rec.ndl_approach" = "Yeterli NDL kalmışken çıkışa başlayın.";
+"analysis.rec.cold_exposure" = "Soğuk suya maruz kalma tespit edildi. Uygun termal korumayı sağlayın.";
+"analysis.rec.depth_oscillation" = "Derinlik dalgalanması tespit edildi. Sabit bir derinlikte kalmayı çalışın.";
+"analysis.rec.high_sac" = "Hava tüketiminiz normalden yüksekti. Su altında daha yavaş hareketler yapmaya çalışın.";
+"analysis.rec.excellent" = "Mükemmel dalış. Mevcut düzeninizi sürdürün.";
+"analysis.rec.rest_2h" = "Sonraki dalıştan önce en az 2 saatlik bir yüzey aralığı önerilir.";
+"analysis.rec.rest_1h" = "Sonraki dalıştan önce en az 1 saatlik bir yüzey aralığı önerilir.";
+
+// AI Analysis — Empty Reports
+"analysis.empty.summary" = "Analiz için yeterli veri yok.";
+"analysis.empty.recommendation" = "Dalış verileri toplandığında analiz kullanılabilir olacak.";
+
+// AI Analysis — Freedive Summary
+
+// AI Analysis — Freedive Recommendations
+
+// AI Analysis — Freedive Empty Reports
+
+// Watch Auth Gate
+"watch.auth_gate.title" = "iPhone Kurulumu Gerekli";
+"watch.auth_gate.signin" = "Apple ile Oturum Aç";
+"watch.auth_gate.subscription" = "Pro Abonelik";
+"watch.auth_gate.done" = "Bitti";
+"watch.auth_gate.required" = "iPhone'da oturum açın";
+"watch.auth_gate.active" = "Etkin";
+"watch.auth_gate.needed" = "Abonelik gerekli";
+"watch.auth_gate.instruction" = "Lütfen iPhone'daki DiveCore\nuygulamasında oturum açıp abone olun.";
+"watch.auth_gate.signin_instruction" = "Lütfen iPhone'daki DiveCore\nuygulamasında Apple ile oturum açın.\nZaten yaptınız mı? Senkronize etmek için\niPhone'da DiveCore'u bir kez açın.";
+"watch.auth_gate.phone_connected" = "iPhone bağlı";
+"watch.auth_gate.phone_disconnected" = "iPhone bağlı değil";
+
+// Display Customization — Layout Styles
+"display.layout.gauge" = "Gösterge";
+"display.layout.minimal" = "Minimal";
+"display.layout.technical" = "Teknik";
+
+// Display Customization — Color Themes
+"display.theme.classic_dark" = "Klasik Koyu";
+"display.theme.ocean_blue" = "Okyanus Mavisi";
+"display.theme.garmin" = "Garmin";
+"display.theme.mk3i" = "Shearwater";
+"display.theme.high_contrast" = "Yüksek Kontrast";
+
+// Display Customization — Data Fields
+"display.field.depth" = "Derinlik";
+"display.field.max_depth" = "Maks. Derinlik";
+"display.field.avg_depth" = "Ort. Derinlik";
+"display.field.ndl" = "NDL";
+"display.field.dive_time" = "Dalış Süresi";
+"display.field.water_temp" = "Su Sıcaklığı";
+"display.field.ascent_rate" = "Çıkış Hızı";
+"display.field.heart_rate" = "Kalp Atış Hızı";
+"display.field.tissue_load" = "Doku Yükü";
+"display.field.safety_stop" = "Güvenlik Durağı";
+"display.field.gf" = "GF";
+"display.field.dive_count" = "Dalış Sayısı";
+"display.field.surface_interval" = "Yüzey Aralığı";
+
+// Disclaimer
+"disclaimer.not_certified" = "Bu uygulama sertifikalı bir dalış bilgisayarının yerini tutmaz. Yalnızca amatör dalış desteği ve kayıt tutma için kullanın.";
+
+// Display Customization — Alert Styles
+"display.alert.vibration" = "Yalnızca Titreşim";
+"display.alert.color_flash" = "Renkli Yanıp Sönme";
+"display.alert.text_banner" = "Metin Afişi";
+"display.alert.all" = "Tümü";
+
+// v3.3/v3.4 — Common Actions
+"common.ok" = "Tamam";
+"common.cancel" = "İptal";
+"common.close" = "Kapat";
+"common.i_understand" = "Anladım";
+"common.reset" = "Sıfırla";
+
+// v3.3/v3.4 — Dive Flow
+"dive.end_confirmation" = "DALIŞ BİTSİN Mİ?";
+"dive.end_button" = "DALIŞI BİTİR";
+"dive.continue_button" = "DALIŞA DEVAM ET";
+
+// v3.3/v3.4 — Deco Violation
+"deco.violation.body" = "Dekompresyon durakları tamamlanmadan\nyüzeye ulaşıldı";
+"deco.violation.lockout" = "24 sa Dalış Kilidi";
+"deco.violation.advisory" = "Sonraki dalıştan önce yeterince dinlenin";
+
+// v3.3/v3.4 — Alarm Banner
+"alarm.tap_to_ack" = "DOKUN";
+"alarm.ppo2_high" = "PPO₂ YÜKSEK";
+"alarm.ppo2_danger" = "PPO₂ YÜKSEK · GÜVENLİ OLUNCA PPO₂ DÜŞÜR";
+"alarm.safety_stop_fmt" = "GÜVENLİK DURAĞI %d:%02d";
+"alarm.safety_stop_return_fmt" = "%@ DERİNLİĞİNE DÖNÜN %d:%02d";
+"alarm.safety_stop_complete" = "GÜVENLİK DURAĞI TAMAM";
+
+// v3.3/v3.4 — Battery Warnings
+"battery.critical_warning" = "DALIŞI BİTİR — PİL %d%%";
+"battery.low_warning" = "DÜŞÜK PİL %d%%";
+"battery.caution_warning" = "PİL %d%%";
+
+// v3.3/v3.4 — Alert Dialogs
+"alert.ppo2_toxicity.title" = "⚠️ Oksijen Toksisitesi Riski";
+"alert.ppo2_dive.body" = "PPO₂ 1,50+ amatör limitlerin üzerindedir.\nOksijen toksisitesi su altında CNS nöbetine neden olabilir.\nYalnızca deneyimli teknik dalgıçlar için.";
+"alert.ppo2_deco.title" = "⚠️ Yüksek Deko PPO₂";
+"alert.ppo2_deco.body" = "Deko duraklarında PPO₂ 1,60 agresiftir.\nArtmış CNS oksijen toksisitesi riski.\nDeko eğitiminiz olduğundan emin olun.";
+"alert.reset_defaults.title" = "Varsayılanlara Sıfırlansın mı?";
+"alert.reset_defaults.body" = "Tüm ayarlar varsayılanlara geri yüklenecek:\n• Tüp: Hava 21%, 12L, 200bar\n• GF 40/80\n• PPO₂ 1,40 / 1,60\n\nBu işlem geri alınamaz.";
+"common.restart" = "Yeniden Başlat";
+"alert.restart_onboarding.title" = "Kurulum Yeniden Başlatılsın mı?";
+"alert.restart_onboarding.body" = "Kurulum ekranları tekrar gösterilecek. Tamamlandıktan sonra ana ekrana döneceksiniz.";
+
+/* v1.2 (2026-06 실사용 잔여) — Retention cleanup (synced detail data) */
+"settings.storage" = "Depolama";
+"settings.cleanup_synced" = "Senkronize Edilen Ayrıntı Verilerini Temizle";
+"settings.cleanup_synced.desc" = "iPhone'a zaten teslim edilmiş ve 6 aydan eski dalışlardan rota/derinlik ayrıntı verilerini kaldırır. Kalp atış hızı verileri ve dalış özetleri her zaman saklanır.";
+"common.clean_up" = "Temizle";
+"alert.cleanup_synced.title" = "Ayrıntı Verileri Temizlensin mi?";
+"alert.cleanup_synced.body" = "6 aydan eski ve iPhone'a zaten teslim edilmiş %d dalışın ayrıntı verileri (rota/derinlik) saatten kaldırılacak — yaklaşık %.1f MB boşaltılır.\nÖzetler, kalp atış hızı verileri ve kayıtların kendisi saklanır. Ayrıntı verileri iPhone uygulamasında kalır.";
+"alert.cleanup_synced.done.title" = "Temizleme Tamamlandı";
+"alert.cleanup_synced.done.body" = "%d dalış temizlendi — yaklaşık %.1f MB boşaltıldı.";
+"alert.cleanup_synced.failed.body" = "Temizleme kaydedilemedi. Hiçbir veri değiştirilmedi. Lütfen tekrar deneyin.";
+"alert.cleanup_synced.none.title" = "Temizlenecek Bir Şey Yok";
+"alert.cleanup_synced.none.body" = "Henüz uygun dalış yok. Yalnızca iPhone'a teslim edilmiş ve 6 aydan eski dalışların rota/derinlik ayrıntı verileri temizlenebilir.";
+
+// v3.3/v3.4 — Settings Warnings
+"settings.ppo2.dive_warning" = "⚠️ Oksijen toksisitesi riski — yalnızca deneyimli dalgıçlar için";
+
+// Accessibility — VoiceOver labels
+"a11y.current_depth" = "Mevcut derinlik";
+"a11y.max_depth" = "Maksimum derinlik";
+"a11y.dive_time" = "Dalış süresi";
+"a11y.ndl" = "Dekompresyonsuz limit";
+"a11y.ascent_rate" = "Çıkış hızı";
+"a11y.ascending" = "çıkıyor";
+"a11y.descending" = "iniyor";
+"a11y.water_temp" = "Su sıcaklığı";
+"a11y.heart_rate" = "Kalp atış hızı";
+"a11y.open_circuit_mode" = "Açık Devre dalış modu";
+"a11y.start_dive" = "Dalışı başlat";
+"a11y.start_dive_hint" = "Dalış bilgisayarını açar";
+"a11y.logbook" = "Dalış kaydı";
+"a11y.logbook_hint" = "Geçmiş dalışları görüntüle";
+"a11y.settings" = "Ayarlar";
+"a11y.alarm_banner" = "Alarm: %@. Onaylamak için çift dokunun.";
+"a11y.battery_warning" = "Pil uyarısı: yüzde %d";
+"a11y.unlimited" = "Sınırsız";
+"a11y.meters_per_minute" = "%@ metre/dakika";
+"a11y.minutes_value" = "%d dakika";
+"a11y.signin_required" = "Oturum açma gerekli. iPhone'da Apple ile oturum açmayı tamamlayın.";
+"a11y.phone_connected" = "iPhone bağlı";
+"a11y.phone_disconnected" = "iPhone bağlantısı kesildi";
+"a11y.freedive_timer" = "Serbest dalış kronometresi";
+"a11y.freedive_timer_running" = "Çalışıyor";
+"a11y.freedive_timer_stopped" = "Durduruldu";
+"a11y.freedive_timer_hint" = "Başlatmak için iki kez dokunun";
+"a11y.freedive_end" = "Oturumu bitir";
+"a11y.freedive_end_hint" = "Oturumu kaydeder ve menüye döner";
+"a11y.freedive_cancel_hint" = "Oturumu iptal eder ve menüye döner";
+
+/* Logbook (v3.4) */
+"logbook.empty.title" = "Dalış Kaydı Yok";
+"logbook.empty.body" = "Kaydınızı oluşturmak için\nilk dalışınızı başlatın";
+"logbook.start_dive_button" = "DALIŞI BAŞLAT";
+"logbook.unsaved.title" = "%d dalış kaydedilmedi";
+"logbook.unsaved.body" = "Depolama kullanılabilir olduğunda tekrar denenecek";
+"logbook.unsaved.retry_now" = "Şimdi tekrar denemek için dokunun";
+/* v1.1.2 (2026-06): 워치 로그북 단건 삭제 확인 */
+"logbook.delete.confirm_title" = "Bu dalış kaydı silinsin mi?";
+"logbook.delete.failed_title" = "Silinemedi";
+"logbook.delete.failed_body" = "Kayıt hâlâ bu saatte. Depolamayı kontrol edip tekrar deneyin.";
+
+/* v1.2 (2026-06 실사용 잔여): SwiftData 스토어 격리 1회 고지 */
+"logbook.quarantine.notice" = "Önceki kayıtlar arşivlendi — iPhone'unuzda bir yedek olabilir";
+
+/* Ready Mode water type indicator (v4.0.3) */
+"ready.water_sea" = "DENİZ";
+"ready.water_fresh" = "TATLI SU";
+
+/* Auth Gate retry (v3.4) */
+"authgate.retry_button" = "Bağlantıyı Yeniden Dene";
+
+/* v4.0.8 (audit fixes U2/U4/U5/U6/U7/U8/M9) */
+"label.depth" = "DERİNLİK";
+"label.ndl" = "NDL";
+"compass.unavailable" = "Pusula yok";
+"compass.permission_needed" = "Konum izni gerekli";
+"label.ascent_rate" = "ÇIKIŞ HIZI";
+"label.breathing_gas" = "SOLUNUM GAZI";
+"label.compass" = "PUSULA";
+"label.lockout" = "KİLİT";
+"label.deco_violation" = "DEKO İHLALİ";
+"label.dive_blocked" = "Dalış engellendi";
+"label.depth_profile" = "DERİNLİK PROFİLİ";
+"label.ppo2_dive" = "PPO₂ Dalış";
+"label.ppo2_deco" = "PPO₂ Deko";
+"label.ndl_warning" = "DÜŞÜK NDL";
+"label.ndl_critical" = "TEHLİKE";
+
+/* v5 p (2026-05-28): V5 design labels */
+"label.tts" = "TTS";
+"label.stop_at" = "DURAK";
+"label.max" = "MAKS";
+"label.temp" = "SICAKLIK";
+"label.gas" = "GAZ";
+"label.safety_stop" = "GÜVENLİK DURAĞI";
+"label.deco_stop" = "DEKO DURAĞI";
+"label.bearing" = "YÖN";
+"label.tank" = "TÜP";
+"label.surface" = "YÜZEY";
+"label.no_fly_time" = "UÇMA YASAĞI SÜRESİ";
+"label.desat" = "DESAT";
+"ready.action_button_hint" = "Eylem Düğmesi → Dalış";
+"ready.crown_unlock_hint" = "Kilidi açıp Hazır'dan çıkmak için Digital Crown'u basılı tutun";
+"recovery.no_sensor_title" = "DERİNLİK SENSÖRÜ YOK";
+"recovery.no_sensor_ascend" = "Yedek dalış bilgisayarına geç ve duraklar dahil onu izle.";
+"recovery.no_sensor_end_hint" = "Kilidi açmak için Digital Crown'u basılı tutun, sonra bitirmek için dokunun.";
+"alarm.safety_stop_incomplete" = "GÜVENLİK DURAĞI EKSİK";
+"settings.gf_locked_during_dive" = "GF dalış sırasında kilitli — sonraki dalışa uygulanır";
+"watch.auth_gate.pro_subscription" = "Pro Abonelik";
+"watch.auth_gate.pro_active" = "Etkin";
+"watch.auth_gate.pro_required" = "Gerekli (iPhone'da abone olun)";
+"watch.auth_gate.pro_expired" = "Süresi doldu (iPhone'da yenileyin)";
+"watch.action_button_onboarding_required" = "Önce kurulumu tamamlayın";
+"watch.action_button_pro_required" = "Pro abonelik gerekli";
+"lockout.long_press_override" = "Geçersiz kılmak için 5 sn basılı tutun (yalnızca hatalı tetikleme durumunda kullanın)";
+
+/* PPO₂ onboarding step (M3) */
+"onboarding.ppo2.title" = "Oksijen Limitleri";
+"onboarding.ppo2.desc" = "Yüksek PPO₂, derinlikte izin verilen oksijen maruziyet süresini kısaltır. NOAA, 1,40 çalışma / 1,60 deko ihtiyat önerir.";
+"onboarding.ppo2.working_default" = "1,40 bar — normal dalış için önerilir";
+"onboarding.ppo2.deco_default" = "1,60 bar — dekompresyon gazı için ihtiyat";
+
+"gas.pressure" = "Basınç";
+
+/* Permission / sensor overlay (v5 r 2026-05-29) */
+"permission.denied.title" = "Sağlık İzinleri Gerekli";
+"permission.unsupported.title" = "Derinlik Sensörü Desteklenmiyor";
+"permission.status.title" = "Sensör Durumu";
+"permission.denied.guidance" = "Ayarlar → Sağlık → DiveCore →\nDerinlik, Kalp Atış Hızı ve Antrenman erişimine izin verin";
+"permission.unsupported.guidance" = "Apple Watch Ultra'ya özel özellik\nDiğer modeller yalnızca simülasyonu destekler";
+"permission.denied.blocked" = "Dalış modu engellendi";
+"permission.unsupported.blocked" = "Gerçek dalış kullanılamıyor";
+"permission.row.depth_cm" = "Derinlik algılama (CM)";
+"permission.row.hr" = "Kalp atış hızı izleme";
+"permission.row.depth_hk" = "Derinlik kaydı (HK)";
+"permission.row.workout" = "Antrenman kaydetme";
+"permission.row.depth_sensor" = "Derinlik sensörü";
+"permission.row.temp_sensor" = "Su sıcaklığı sensörü";
+"permission.row.hr_hk" = "Kalp atış hızı (HK)";
+/* v1.2 (2026-06 판정): permission-denied recovery — retry + iPhone-side guidance (watchOS has no Settings deep-link) */
+"permission.denied.open_settings_hint" = "iPhone'da: Watch uygulaması -> Sağlık -> DiveCore (veya Sağlık -> Paylaşım) ile erişime izin verin";
+"permission.denied.retry" = "Tekrar Dene";
+"sensor.status.ready" = "Tüm sensörler hazır — dalış etkin";
+"sensor.status.permission_pending" = "İzinler isteniyor...";
+"sensor.status.permission_denied" = "Sağlık uygulaması izni gerekli";
+"sensor.status.debug" = "Hata ayıklama modu — simülasyon";
+"sensor.status.unsupported" = "Bu cihazda derinlik sensörü desteklenmiyor";
+
+/* v1.2 (2026-06 실사용 점검): Motion & Fitness denied — auto dive detection unavailable toast */
+"permission.motion.denied.toast" = "Hareket ve Fitness kapalı — otomatik dalış algılaması devre dışı. Eylem Düğmesiyle başlayın.";
+
+/* v1.2 (2026-06 점검9): Altitude detected at Ready entry — conservative-mode notice toast */
+"toast.altitude_conservative" = "Yükselti algılandı — tutucu mod";
+
+/* v1.2 (2026-06 P0): HealthKit required to start a scuba dive — CM water submersion caps ~6m, deeper depth needs the .underwaterDiving HK workout */
+"toast.healthkit_required_scuba" = "HealthKit gerekli — %@ ötesindeki derinlik için iPhone'da (Ayarlar) etkinleştirin";
+"label.dive_complete" = "DALIŞ TAMAMLANDI";
+"label.diving" = "DALIŞTA";
+"label.water_lock_on" = "SU KİLİDİ AÇIK";
+"label.unlocked" = "KİLİT AÇILDI";
+"label.still_submerged" = "HÂLÂ SU ALTINDA";
+"predive.healthkit_off_hint" = "HealthKit kapalı — dalış başlatılamaz";
+
+/* Alarm banner messages (v5 r 2026-05-29) */
+"alarm.ascent_caution" = "YAVAŞLAYIN";
+"alarm.ascent_warning" = "ÇIKIŞ ÇOK HIZLI";
+"alarm.ascent_critical" = "TEHLİKE: HIZLI ÇIKIŞ";
+"alarm.ndl_low" = "NDL DÜŞÜK";
+"alarm.ndl_critical_msg" = "NDL KRİTİK";
+"alarm.ndl_zero" = "NDL 0 — DEKO BAŞLIYOR · DURAKLARA UYUN";
+"alarm.ndl_dropping" = "NDL DÜŞÜYOR";
+"alarm.deco_required" = "DEKO GEREKLİ";
+"alarm.ceiling_violation" = "TAVAN — ÇIKMAYIN";
+"alarm.sensor_delay" = "SENSÖR GECİKMESİ";
+"alarm.sensor_lost" = "SENSÖR KAYBI";
+"alarm.depth_sensor_limit_near" = "%@ GÖSTERGE SINIRINA YAKIN";
+"alarm.depth_sensor_limit" = "SINIR %@ — DERİNLİĞİ AZALTIN · YEDEK";
+
+/* Onboarding — Safety disclaimer & How to dive (v5 r 2026-05-29) */
+"onboarding.disclaimer.title" = "Önce Güvenlik";
+"onboarding.disclaimer.body" = "DiveCore bir YEDEK araçtır, sertifikalı bir dalış bilgisayarının yerini tutmaz. Her zaman sertifikalı bir birincil bilgisayar ve eş dalgıçla, eğitim sınırlarınız dahilinde, tutucu profiller kullanarak dalın.";
+"onboarding.disclaimer.agree_hint" = "Devam etmek için aşağıdan kabul edin";
+"onboarding.disclaimer.agree_button" = "Kabul Et ve Devam Et";
+"onboarding.howto.title" = "Dalış Nasıl Başlatılır";
+"onboarding.howto.start_title" = "Eylem Düğmesi → Hazır";
+"onboarding.howto.start_desc" = "Hazır Moda girmek için Eylem Düğmesine basın (veya Başlat'a dokunun). %@ altına inmek dalışı otomatik başlatır.";
+"onboarding.howto.waterlock_title" = "Su Kilidi açılır";
+"onboarding.howto.waterlock_desc" = "Suya girince ekran suya karşı kilitlenir. Kilidi açmak için Digital Crown'u basılı tutun.";
+"onboarding.howto.end_title" = "Dalışı bitirme";
+"onboarding.howto.end_desc" = "Yüzeye çık ve sığ kal — dalış otomatik biter ve kaydedilir.";
+"ready.auto_cancel" = "OTOMATİK İPTAL";
+"ready.auto_start_fmt" = "OTOMATİK BAŞLATMA %d/%d sn";
+"label.tank_start" = "BAŞLANGIÇ BAR";
+"label.tank_no_transmitter" = "Yapılandırılmış başlangıç — canlı gösterge yok";
+
+/* v1.2 (2026-06 P1) — Localize hardcoded in-dive deco/stop instructions (KO locale was showing English) */
+"label.total_to_surface" = "YÜZEYE TOPLAM";
+"label.surface_interval" = "YÜZEY ARALIĞI";
+"instr.ascend_to_5m" = "5M'YE ÇIKIN";
+"instr.descend_to_5m" = "5M'YE İNİN";
+"instr.above_ceiling" = "TAVANIN ÜSTÜNDE! ŞİMDİ İNİN";
+"instr.ceiling_violation" = "TAVAN İHLALİ!";
+"instr.ascend_to_fmt" = "%@M'YE ÇIKIN";
+"instr.descend_to_fmt" = "%@M'YE İNİN";
+
+/* v1.2 (2026-06 P1) — in-dive DECO bottom-card labels (KO locale was showing English). Format keys take pre-built depth+unit string (m/ft) as %@. */
+"deco.ascend_to_fmt" = "%@'YE ÇIKIN";
+"deco.descend_to_fmt" = "%@'YE İNİN";
+"deco.hold_at_fmt" = "%@ TUTUN";
+"deco.at" = "KONUM";
+"deco.remaining" = "KALAN";
+"deco.stops" = "DURAKLAR";
+"deco.more_stops_fmt" = "+%d daha";
+"deco.total_fmt" = "Yüzeye toplam %d dk";
+"a11y.ascent_rate_mps_fmt" = "Çıkış hızı %@ metre/saniye";
+
+/* v1.1.4 logbook relative date */
+"logbook.today" = "Bugün";
+"logbook.yesterday" = "Dün";
+
+
+/* v1.1.x — 예상 잔여 가스(GTR) / estimated gas-time-remaining */
+"label.gas_est_time" = "GAZ SÜRESİ";
+"label.gas_est_reserve" = "50 bar rezerv dahil · tahmini";
+"label.gas_est_verify" = "Her zaman manometrenizle doğrulayın";
+
+/* v2.0 — 프리다이빙 완성(DNF/스타일/랩 거리/길게 누르기/세션 시간) */
+"freedive.discipline.dnf" = "Paletsiz dinamik (DNF)";
+"freedive.status.dnf" = "Dinamik DNF";
+"freedive.dnf.label" = "Yatay dalış süresi";
+"freedive.style.cwt" = "CWT — Constant Weight";
+"freedive.style.cwtb" = "CWTB — Bi-Fins";
+"freedive.style.fim" = "FIM — Free Immersion";
+"freedive.set.depth_style" = "Derinlik stili";
+"freedive.set.pool_length" = "Havuz uzunluğu";
+"freedive.hold.stop" = "Durdurmak için basılı tutun";
+"freedive.hold.end_session" = "Bitirmek için basılı tutun";
+"freedive.lap.label" = "Tur";
+"freedive.lap.target_ref" = "Hedef %1$d %2$@";
+"a11y.freedive_stop_action" = "Durdur";
+"a11y.freedive_end_action" = "Oturumu bitir";
+"a11y.freedive_laps" = "Tur sayısı";
+"freedive.alert.sensor_lost" = "Sensör sinyali yok — derinlik donduruldu";
+"a11y.freedive_timer_hint_running" = "Durdurmak için Durdur eylemini kullanın";
+"a11y.freedive_lap_minus" = "Turu azalt";
+"a11y.freedive_lap_plus" = "Turu artır";
+"toast.healthkit_required_freedive_depth" = "Derinlik için HealthKit gerekli — iPhone'da etkinleştirin";
+"logbook.dive_count_one" = "1 dalış";
+"logbook.dive_count_other" = "%d dalış";
+
+// ── Phase 4 (Pressure Slate): VNext 종료·요약 ──
+"vnext.hold_to_end" = "Bitirmek için basılı tutun";
+"vnext.saving" = "Kaydediliyor…";
+"vnext.saved" = "Kaydedildi";
+"vnext.not_saved" = "Kaydedilmedi";
+"vnext.done" = "Bitti";
+
+// ── Phase 6 (Pressure Slate): VNext 조작 온보딩 ──
+"onboarding.howto.controls_title" = "Dalış sırasında kontroller";
+"onboarding.howto.controls_desc" = "Aksiyon Düğmesi = işaret bırakır (saat ve derinlik, kayda yazılır) · Digital Crown = kilit açıldıktan sonra sayfa değiştirir. Su kilidi açıkken ekran dokunuşu yok sayar; kilidi açmak için tacı basılı tutun.";
+"onboarding.howto.manual_end_title" = "Elle bitirme";
+"onboarding.howto.manual_end_desc" = "Yüzeyde su kilidini kapatmak için Digital Crown'u basılı tutun; dalış biter. Sudan çıktıktan 2 dakika sonra da kendiliğinden biter.";
+
+// ── P2: VNext VoiceOver 로케일 ──
+"a11y.vnext.depth_format" = "Derinlik %@%@";
+"a11y.vnext.gas_format" = "Gaz tahmini %d dk — SPG'yi doğrulayın";
+"a11y.vnext.brief_format" = "Brifing: %@, %d dk, %@, GF %@ — yalnızca görüntüleme, uygulanmadı";
+
+// ── P2 재검증: VoiceOver 로케일 ──
+"a11y.vnext.status_ok" = "Tamam — etkin alarm yok";
+"a11y.dive_ended_unlock" = "Dalış bitti — kilidi açmak için Digital Crown'u basılı tutun";
+
+// 2026-07-25: VNext 센서 신선도 칩 VoiceOver (표시 텍스트는 계기 영문 고정 — 낭독만 로컬라이즈)
+"a11y.vnext.sensor_lost" = "Sensör kayboldu — derinlik güncellenmiyor";
+"a11y.vnext.sensor_stale" = "Sensör %d saniye gecikmeli";
+
+// ── v1.1.7 (2026-08): 최초 실행 권한 사전 허용 시트 (PermissionPrimer) ──
+"permission.primer.title" = "İzinleri şimdi verin";
+"permission.primer.desc" = "Su kilidi açıkken ekrana dokunulamaz; dalış sırasında izin isteklerini yanıtlamak zordur. Şimdi izin verin, dalışınız hemen başlasın.";
+"permission.primer.row_health" = "Sağlık — antrenman, derinlik, nabız, su sıcaklığı";
+"permission.primer.row_motion" = "Hareket ve Fitness — derinlik sensörü ve otomatik dalış algılama";
+"permission.primer.row_location" = "Konum — günlükte giriş/çıkış noktaları";
+"permission.primer.allow" = "Şimdi izin ver";
+"permission.primer.requesting" = "İsteniyor…";
+"permission.primer.later" = "Daha sonra";
+"permission.primer.footnote" = "İstediğiniz zaman iPhone’da değiştirebilirsiniz: Watch uygulaması → Gizlilik / Sağlık.";
+
+// ── v1.1.7 (2차 감사): 하드코딩 영어/미터 제거 (안전정지 카드·수심한계 알람 칩) ──
+"label.complete" = "TAMAM";
+"label.holding" = "BEKLE";
+"alarm.depth_limit_fmt" = "%@ DAHA SIĞ";
+
+/* v2.0 전체 감사: 지도 카드 하드코딩 영어 정정 */
+"map.dive_location" = "DALIŞ YERİ";
+"log.entry" = "Giriş";
+"log.exit" = "Çıkış";
+"map.in" = "GİRİŞ";
+"map.out" = "ÇIKIŞ";
+
+/* v2.0.1 (감사): 오버레이 LAST 로컬라이즈 · 워크아웃 시작 실패 알림 · SURFACE 접근성 */
+"label.last_depth_fmt" = "SON %@";
+"toast.workout_unavailable_depth_fmt" = "%@ altında yeni derinlik verisi yok — yedek bilgisayarını kullan.";
+"a11y.surface_mode_fmt" = "Yüzey modu. Uçuş yasağı %@";
+
+
+/* v2.0.1 (감사 3라운드): 프리다이브 계기 페이지 **전용** 축약 라벨.
+   일반 문구 키(log.dive_time / log.max_depth 등)를 그대로 쓰면 78~88pt 셀에서
+   minimumScaleFactor(0.75)가 걸려 렌더가 8pt 아래로 떨어진다(마스크 너머로 읽히지 않는 크기).
+   그래서 계기 전용으로 분리한다 — 설명 문구까지 짧아지지 않게 하려는 것이다. */
+"freedive.compact.dive_time" = "DALIŞ SÜR.";
+"freedive.compact.surface" = "YÜZEY";
+"freedive.compact.max_depth" = "MAKS. DER.";
+"freedive.compact.avg_depth" = "ORT. DER.";
+"freedive.compact.last_dive" = "SON DALIŞ";
+"freedive.compact.last_max" = "SON MAKS.";
+"freedive.compact.last_avg" = "SON ORT.";
+"freedive.compact.hr" = "NABIZ";
+// 프리다이브 계기 전용 축약 라벨(폭 실측 검증) — 일반 설명 문구와 분리한다.
+"freedive.compact.depth" = "DERİNLİK";
+"freedive.compact.dives" = "DALIŞLAR";
+// 프리다이브 정지·다이나믹 계기 전용 축약 라벨(폭 실측 검증) — 일반 설명 문구와 분리한다.
+"freedive.compact.start_hr" = "İLK NABIZ";
+"freedive.compact.lowest_hr" = "MİN. NABIZ";
+"freedive.compact.avg_hr" = "ORT. NABIZ";
+"freedive.compact.holds" = "TUTMA SAYISI";
+"freedive.compact.rest_time" = "DİNLENME";
+"freedive.compact.total_time" = "TOPLAM SÜRE";
+"freedive.compact.hold_time" = "TUTMA SÜR.";
+"freedive.compact.last_hold" = "SON TUTMA";
+"freedive.compact.rep_dist" = "MESAFE";
+"freedive.compact.last_rep" = "SON MESAFE";
+"freedive.compact.last_time" = "SON SÜRE";
+"freedive.compact.avg_pace" = "ORT. TEMPO";
+"freedive.compact.laps" = "TURLAR";
+"freedive.compact.last_laps" = "SON TUR";
+"freedive.compact.pace" = "TEMPO";
+"freedive.compact.session" = "SEANS";
+"freedive.compact.best_rep" = "EN UZUN";
+"freedive.compact.total_laps" = "TOPLAM TUR";
+// v2.0.1 (오너 결정 #2): 센서 상실 hold 오버레이 — 액션 버튼은 오버레이만 접는다(경고는 계속).
+"recovery.no_sensor_action_hint" = "Eylem Düğmesi: göstergeleri gör. Uyarı devam eder.";
+
+/* 2.2 lane D */
+/* 테크니컬 히어로 하단 바 — VoiceOver 낭독(화면에는 MAX·AVG·GTR 코드와 값만 그린다) */
+"a11y.bar.gas_mix" = "Solunum gazı";
+"a11y.bar.avg_depth" = "Ortalama derinlik";
+"a11y.bar.gtr_unavailable" = "Tahmini gaz süresi kullanılamıyor";
+
+/* 2.2 lane C */
+// 프리다이빙 정보 알림 — 한 줄 배너 라벨(FreediveAlertCue, 폭은 FreediveAlertCueTests가 잰다)과 워치 설정 토글.
+// 휴식 배너는 계기의 휴식 경과 칸과 같은 freedive.compact.rest_time을 쓴다('REST 2:00'이 남은 시간으로 읽혔다).
+"freedive.cue.depth" = "DERİNLİK";
+"freedive.cue.target" = "HEDEF";
+"freedive.cue.time" = "SÜRE";
+"freedive.alerts.depth" = "Derinlik uyarıları";
+"freedive.alerts.time" = "Dalış süresi uyarıları";
+"freedive.alerts.rest" = "Dinlenme süresi uyarısı";
+
+/* 2.2 lane B */
+"alarm.cns_warning" = "CNS 80% · ERKEN UYARI";
+"alarm.cns_critical" = "CNS 100% · GÜVENLİ OLUNCA PPO₂ DÜŞÜR";
+"a11y.cns_exposure" = "Oksijen maruziyeti (CNS)";
+"a11y.otu_24h" = "Oksijen tolerans birimleri, son 24 saat";
+
+/* v2.2 cns 레인 (오너 결정 2026-09-27 §3) — CNS/OTU */
+"a11y.o2_insufficient_data" = "Kullanılamıyor — önceki dalışlardan yeterli veri yok";
+"a11y.o2_model_range_exceeded" = "PPO₂ 1,6 değerini aştı — CNS model aralığının dışında";
+"o2.insufficient_data_explanation" = "Yakın zamandaki bir dalışın tam derinlik profili veya gaz kaydı olmadığı için önceki dalışların CNS değeri geri yüklenemiyor. DiveCore 0 varsaymak yerine — gösterir. Bu durum o dalıştan 24 saat sonra kalkar.";
+
+/* 2.2 wave1 watchui (오너 결정 2026-09-27 §12 — 워크아웃 복구 캡슐) */
+"toast.dive_session_restored" = "Derinlik verisi geri geldi";
+
+/* ==== 2.2 deviceaudit §15 — scuba device gate — begin ==== */
+"device.scuba_unavailable.title" = "Scuba kullanılamıyor";
+"device.scuba_unavailable.card" = "Apple Watch Ultra gerekir";
+"device.scuba_unavailable.body" = "Bu Apple Watch scuba derinliklerini ölçemez, bu yüzden scuba dalış bilgisayarı kapalıdır. Bunun için Apple Watch Ultra gerekir. Bu saatin desteklediği serbest dalış modları kullanılmaya devam eder.";
+"device.scuba_unavailable.use_freedive" = "Serbest dalış kullan";
+"device.scuba_unavailable.hint" = "Scuba için Apple Watch Ultra gerekir";
+/* ==== 2.2 deviceaudit §15 — scuba device gate — end ==== */
+
+/* 2.3 Datum (datum-watch 레인, 오너 결정 2026-09-27 §1.9) — Ready 점검표. 라벨은 워치 폰트로 폭을 잰다(DatumReadyOverlayTests). ready.alert.motion_off는 안전 문구 — pl/de/nl 원어민 검토 대상. */
+"ready.check.mode" = "MOD";
+"ready.check.water" = "SU";
+"ready.alert.motion_off" = "Hareket ve Fitness kapalı — otomatik başlatma yok";

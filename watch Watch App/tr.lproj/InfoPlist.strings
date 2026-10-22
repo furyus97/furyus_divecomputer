@@ -1,0 +1,6 @@
+/* Watch permission usage descriptions — English override (v5 r 2026-05-29) */
+"NSHealthShareUsageDescription" = "Dalışlarınız sırasında kalp atış hızını ve derinliği kaydetmek için Sağlık verilerine erişim gereklidir.";
+"NSHealthUpdateUsageDescription" = "Dalış antrenmanı verilerinizi Sağlık uygulamasına kaydetmek için gereklidir.";
+"NSLocationWhenInUseUsageDescription" = "Dalış giriş/çıkış konumlarınızı kaydetmek ve pusula yönünü göstermek için konum ve sensör erişimi gereklidir.";
+"NSMotionUsageDescription" = "Su altı rotanızı tahmin etmek için ivmeölçer ve jiroskopa erişim gereklidir.";
+"CMWaterSubmersionUsageDescription" = "Otomatik suya dalma algılaması ve derinlik/sıcaklık verileri için su altı sensörüne erişim gereklidir.";

@@ -1,0 +1,92 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00B3F0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0080CC;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="waveGradient1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0.1" />
+    </linearGradient>
+    
+    <linearGradient id="waveGradient2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.25" />
+      <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0.05" />
+    </linearGradient>
+    
+    <linearGradient id="waveGradient3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#FFFFFF;stop-opacity:0.03" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1024" height="1024" rx="225" fill="url(#bgGradient)"/>
+  
+  <!-- Wave Layers (Ocean waves) -->
+  <path d="M 0 600 Q 128 580, 256 600 T 512 600 T 768 600 T 1024 600 L 1024 1024 L 0 1024 Z" 
+        fill="url(#waveGradient1)"/>
+  
+  <path d="M 0 650 Q 150 630, 300 650 T 600 650 T 900 650 T 1024 650 L 1024 1024 L 0 1024 Z" 
+        fill="url(#waveGradient2)"/>
+  
+  <path d="M 0 700 Q 170 680, 340 700 T 680 700 T 1024 700 L 1024 1024 L 0 1024 Z" 
+        fill="url(#waveGradient3)"/>
+  
+  <!-- Diver Silhouette -->
+  <g transform="translate(512, 350)">
+    <!-- Body -->
+    <ellipse cx="0" cy="0" rx="50" ry="70" fill="#FFFFFF" opacity="0.9"/>
+    
+    <!-- Head -->
+    <circle cx="0" cy="-90" r="55" fill="#FFFFFF" opacity="0.9"/>
+    
+    <!-- Mask/Goggles -->
+    <ellipse cx="0" cy="-90" rx="45" ry="30" fill="#1A1A1A" opacity="0.3"/>
+    
+    <!-- Air Tank -->
+    <rect x="-25" y="-10" width="50" height="100" rx="8" fill="#FFFFFF" opacity="0.85"/>
+    
+    <!-- Left Arm -->
+    <ellipse cx="-60" cy="10" rx="20" ry="60" fill="#FFFFFF" opacity="0.9" 
+             transform="rotate(-30 -60 10)"/>
+    
+    <!-- Right Arm -->
+    <ellipse cx="60" cy="10" rx="20" ry="60" fill="#FFFFFF" opacity="0.9" 
+             transform="rotate(30 60 10)"/>
+    
+    <!-- Left Leg -->
+    <ellipse cx="-30" cy="90" rx="18" ry="65" fill="#FFFFFF" opacity="0.9" 
+             transform="rotate(-10 -30 90)"/>
+    
+    <!-- Right Leg -->
+    <ellipse cx="30" cy="90" rx="18" ry="65" fill="#FFFFFF" opacity="0.9" 
+             transform="rotate(10 30 90)"/>
+    
+    <!-- Left Fin -->
+    <ellipse cx="-35" cy="155" rx="25" ry="40" fill="#FFFFFF" opacity="0.85" 
+             transform="rotate(-15 -35 155)"/>
+    
+    <!-- Right Fin -->
+    <ellipse cx="35" cy="155" rx="25" ry="40" fill="#FFFFFF" opacity="0.85" 
+             transform="rotate(15 35 155)"/>
+  </g>
+  
+  <!-- Bubbles -->
+  <circle cx="350" cy="300" r="15" fill="#FFFFFF" opacity="0.4"/>
+  <circle cx="380" cy="250" r="12" fill="#FFFFFF" opacity="0.35"/>
+  <circle cx="400" cy="200" r="18" fill="#FFFFFF" opacity="0.3"/>
+  <circle cx="420" cy="150" r="10" fill="#FFFFFF" opacity="0.25"/>
+  
+  <circle cx="650" cy="320" r="13" fill="#FFFFFF" opacity="0.4"/>
+  <circle cx="620" cy="270" r="16" fill="#FFFFFF" opacity="0.35"/>
+  <circle cx="600" cy="210" r="11" fill="#FFFFFF" opacity="0.3"/>
+  
+  <!-- Small Bubbles -->
+  <circle cx="450" cy="400" r="8" fill="#FFFFFF" opacity="0.3"/>
+  <circle cx="580" cy="420" r="6" fill="#FFFFFF" opacity="0.3"/>
+  <circle cx="370" cy="380" r="7" fill="#FFFFFF" opacity="0.25"/>
+  <circle cx="680" cy="400" r="9" fill="#FFFFFF" opacity="0.3"/>
+</svg>

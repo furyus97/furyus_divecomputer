@@ -1,0 +1,6 @@
+/* Watch permission usage descriptions — German (v5 r 2026-05-29) */
+"NSHealthShareUsageDescription" = "Der Zugriff auf Health-Daten ist erforderlich, um während deiner Tauchgänge Herzfrequenz und Tiefe aufzuzeichnen.";
+"NSHealthUpdateUsageDescription" = "Erforderlich, um deine Tauch-Workout-Daten in der Health-App zu sichern.";
+"NSLocationWhenInUseUsageDescription" = "Der Zugriff auf Standort und Sensoren ist erforderlich, um deine Ein- und Ausstiegsorte zu protokollieren und die Kompassrichtung anzuzeigen.";
+"NSMotionUsageDescription" = "Der Zugriff auf Beschleunigungsmesser und Gyroskop ist erforderlich, um deine Unterwasserroute zu schätzen.";
+"CMWaterSubmersionUsageDescription" = "Der Zugriff auf den Unterwassersensor ist erforderlich für die automatische Eintaucherkennung sowie Tiefen- und Temperaturdaten.";

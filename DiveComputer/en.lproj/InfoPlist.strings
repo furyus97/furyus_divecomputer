@@ -1,0 +1,5 @@
+/* iPhone permission usage descriptions — English override (v5 r 2026-05-29) */
+"NSLocationWhenInUseUsageDescription" = "Used to label your dive sites with nearby place names.";
+"NSPhotoLibraryAddUsageDescription" = "Access is required to save enhanced underwater photos to your Photos library.";
+/* v1.2 (2026-06 audit fix): was missing → English users saw the Korean base string for the profile-photo picker. */
+"NSPhotoLibraryUsageDescription" = "Access is required to choose a profile photo from your photo library.";

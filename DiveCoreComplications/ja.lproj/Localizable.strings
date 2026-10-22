@@ -1,0 +1,27 @@
+/* DiveCore watch complications — minimum wait / surface interval / launcher */
+
+/* 2.2 lane E */
+"widget.min_wait.title" = "最小待機";
+"widget.min_wait.ends_fmt" = "%@に終了予定";
+"widget.min_wait.ended" = "最小待機が終了";
+"widget.min_wait.ended_at_fmt" = "%@に終了";
+"widget.min_wait.none" = "待機の記録なし";
+"widget.min_wait.gallery_name" = "禁飛行の最小待機";
+"widget.min_wait.gallery_desc" = "記録したダイビングの禁飛行最小待機が終わるまでの残り時間を表示します。長く待つほど保守的です。";
+"widget.inline.min_wait" = "最小待機";
+"widget.inline.min_wait_ended" = "最小待機終了";
+"widget.inline.min_wait_none" = "記録された最小待機なし";
+"widget.si.title" = "水面休息";
+"widget.si.none" = "ダイブ記録なし";
+"widget.si.over_48h" = "48時間以上";
+"widget.si.gallery_name" = "水面休息";
+"widget.si.gallery_desc" = "最後のスクーバダイビングからの経過時間と、そのダイブの概要を表示します。";
+"widget.inline.si" = "水面休息";
+"widget.last_dive" = "前回のダイブ";
+"widget.compact.hours_fmt" = "%d時間";
+"widget.compact.under_hour" = "<1時間";
+"widget.compact.over_48h" = ">48時間";
+"widget.duration_min_fmt" = "%d分";
+"widget.launcher.gallery_name" = "DiveCoreを開く";
+"widget.launcher.gallery_desc" = "文字盤からDiveCoreをすぐに開けます。ダイビング前に便利です。";
+"widget.launcher.subtitle" = "ダイブコンピュータ";
